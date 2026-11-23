@@ -18,8 +18,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "groups with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "groups, congregations and teams" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "groups with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "groups, congregations and teams" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "celebrations and special occasions" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -67,7 +67,7 @@ export const MARYLAND_BATCH15 = [
       {
         h2: "Groups, School Trips, and Camps",
         paragraphs: [
-          "The aquarium is a common destination for school field trips, camp groups, and family reunions, and a Mercedes Sprinter van keeps a group of up to 14 together for the ride in and out rather than coordinating several personal vehicles and separate parking. For chaperones managing a group of kids, one coordinated drop-off and pickup point is considerably easier to manage than a parking lot full of separately parked cars.",
+          "The aquarium is a common destination for school field trips, camp groups, and family reunions, and a Mercedes Sprinter van keeps a group of up to 13 together for the ride in and out rather than coordinating several personal vehicles and separate parking. For chaperones managing a group of kids, one coordinated drop-off and pickup point is considerably easier to manage than a parking lot full of separately parked cars.",
         ],
       },
       {
@@ -81,7 +81,7 @@ export const MARYLAND_BATCH15 = [
     faqs: [
       { q: "Can you drop us directly at the National Aquarium entrance?", a: "Yes. Your chauffeur drops you at the Pier 3 entrance and arranges a pickup point nearby for when you are ready to leave." },
       { q: "How much does National Aquarium transportation cost?", a: "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through your visit, we quote an hourly rate instead. Call 877-609-1919 for a quote." },
-      { q: "Can you handle a school or camp group trip to the aquarium?", a: "Yes. A Mercedes Sprinter van seats up to 14, keeping a group together for both the ride and a single coordinated drop-off and pickup point." },
+      { q: "Can you handle a school or camp group trip to the aquarium?", a: "Yes. A Mercedes Sprinter van seats up to 13, keeping a group together for both the ride and a single coordinated drop-off and pickup point." },
       { q: "Can we combine the aquarium with other Inner Harbor stops?", a: "Yes. Hourly, as-directed service lets you add Harborplace, the Maryland Science Center, or Camden Yards to the same booking without a separate ride for each stop." },
       { q: "Is parking really difficult near the National Aquarium?", a: "On busy weekends, touring-exhibit days, and anytime a nearby Orioles or Ravens game overlaps, yes — nearby garages fill and the one-way grid slows a search for a spot. A chauffeured drop-off avoids it entirely." },
     ],
@@ -111,7 +111,7 @@ export const MARYLAND_BATCH15 = [
       { label: "Availability", value: "24 / 7" },
     ],
     intro: [
-      "Churches, ministries, and faith-based organizations across Maryland regularly need coordinated group transportation that a single rideshare booking cannot cover well: airport runs for a visiting pastor or guest speaker, a choir or youth group heading to a regional convention, or Sunday morning transportation for members who no longer drive themselves. BWI Chauffeur provides licensed, background-checked chauffeurs and a fleet that scales from a single sedan to a 14-passenger Sprinter van, with the same flat-rate, no-surge pricing standard on every trip.",
+      "Churches, ministries, and faith-based organizations across Maryland regularly need coordinated group transportation that a single rideshare booking cannot cover well: airport runs for a visiting pastor or guest speaker, a choir or youth group heading to a regional convention, or Sunday morning transportation for members who no longer drive themselves. BWI Chauffeur provides licensed, background-checked chauffeurs and a fleet that scales from a single sedan to a 13-passenger Sprinter van, with the same flat-rate, no-surge pricing standard on every trip.",
       "We regularly coordinate recurring Sunday service transportation, one-time convention and retreat trips, and airport transfers for visiting ministry staff, treating each the same way we would any other corporate or group account — reliable, scheduled, and billed clearly. Whether your congregation needs a single ride this week or a standing weekly schedule for the rest of the year, the booking process and pricing standard stay exactly the same.",
     ],
     highlights: [
@@ -138,7 +138,7 @@ export const MARYLAND_BATCH15 = [
       {
         h2: "Choirs, Youth Groups, and Conventions",
         paragraphs: [
-          "A choir heading to a regional performance, a youth ministry traveling to a conference, or a congregation attending a denominational convention all benefit from one coordinated Sprinter van rather than a caravan of personal vehicles or a church-owned van that someone on staff has to drive themselves. Our Sprinter vans seat up to 14, keeping a group together for the full trip with a professional chauffeur handling the driving.",
+          "A choir heading to a regional performance, a youth ministry traveling to a conference, or a congregation attending a denominational convention all benefit from one coordinated Sprinter van rather than a caravan of personal vehicles or a church-owned van that someone on staff has to drive themselves. Our Sprinter vans seat up to 13, keeping a group together for the full trip with a professional chauffeur handling the driving.",
         ],
       },
       {
@@ -158,7 +158,7 @@ export const MARYLAND_BATCH15 = [
     faqs: [
       { q: "Can you set up recurring Sunday transportation for members?", a: "Yes. We regularly set up standing weekly or biweekly pickup schedules for congregation members, with a consistent chauffeur whenever possible." },
       { q: "Do you handle airport pickups for visiting pastors or speakers?", a: "Yes. Flight tracking is included on every airport pickup, timed from actual touchdown, so a travel delay does not disrupt the visit you have planned around them." },
-      { q: "Can you transport a choir or youth group to a convention?", a: "Yes. A Mercedes Sprinter van seats up to 14, keeping a group together for the full trip rather than coordinating multiple personal vehicles." },
+      { q: "Can you transport a choir or youth group to a convention?", a: "Yes. A Mercedes Sprinter van seats up to 13, keeping a group together for the full trip rather than coordinating multiple personal vehicles." },
       { q: "Can our church set up an account for regular billing?", a: "Yes. A corporate-style account consolidates trips onto one invoice, which works well for a finance committee or treasurer tracking transportation spending." },
       { q: "Is pricing the same as any other booking?", a: "Yes. Every trip is quoted the same flat rate with gratuity, tolls, and parking disclosed before confirmation — there is no different pricing structure for church or ministry bookings." },
     ],
@@ -231,11 +231,11 @@ export const MARYLAND_BATCH15 = [
         ],
       },
     ],
-    vehicles: [ECLASS, BMW7, ESCALADE, SUBURBAN],
+    vehicles: FLEET_ALL,
     faqs: [
       { q: "Can you take a resident to a medical appointment outside the facility shuttle route?", a: "Yes. We regularly arrange one-time or recurring medical appointment transportation for residents whose needs fall outside a facility's regular shuttle schedule." },
       { q: "Do you provide airport pickups for residents or visiting family?", a: "Yes, with the same flight tracking and complimentary waiting time included on any airport pickup, plus assistance with luggage and getting to the door." },
-      { q: "Can facility staff book on behalf of a resident?", a: "Yes. We coordinate directly with activities coordinators, social workers, or concierge staff when that is easier than booking through the resident or family each time." },
+      { q: "Can facility staff book on behalf of a resident?", a: "Yes. We coordinate directly with activities coordinators, social workers, or concierge staff when that is easier than booking through the resident or family each time. Staff can call 877-609-1919 to book or set up recurring trips." },
       { q: "Is the pace of the ride adjusted for residents with mobility needs?", a: "Yes. Chauffeurs allow unhurried time getting in and out of the vehicle rather than operating on a tight shared-shuttle schedule." },
       { q: "Can a facility set up recurring billing for resident trips?", a: "Yes. Account billing consolidates trips onto one invoice, which many facilities and families find easier to track than individually booked rides." },
     ],

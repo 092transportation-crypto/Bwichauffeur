@@ -7,8 +7,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -56,7 +56,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Weddings, reunions and corporate travel",
         paragraphs: [
-          "Randallstown's churches and banquet halls host a steady calendar of weddings and family celebrations, and a 14-passenger Sprinter van keeps a wedding party or a reunion group together for the day instead of splitting across several cars. For the business community along Liberty Road and the Security Boulevard office corridor, we also run standing corporate accounts with consolidated billing for recurring airport and client travel.",
+          "Randallstown's churches and banquet halls host a steady calendar of weddings and family celebrations, and a 13-passenger Sprinter van keeps a wedding party or a reunion group together for the day instead of splitting across several cars. For the business community along Liberty Road and the Security Boulevard office corridor, we also run standing corporate accounts with consolidated billing for recurring airport and client travel.",
         ],
       },
     ],
@@ -65,7 +65,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from Randallstown to BWI?", a: "It is a single flat rate based on your pickup address and vehicle choice, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "How long does the drive from Randallstown to BWI take?", a: "Typically 30 to 40 minutes via I-695 and the BW Parkway, depending on traffic around the Security Boulevard and Reisterstown Road interchanges. We back-time pickups from your flight." },
       { q: "Do you serve Deer Park and Johnnycake as well as central Randallstown?", a: "Yes. We cover the full Liberty Road corridor through Randallstown, including Deer Park, Johnnycake and the Oakfield area, with the quote based on your exact address." },
-      { q: "Can you provide a Sprinter van for a wedding or family reunion?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for Randallstown weddings and reunions, keeping the whole group together instead of splitting across multiple cars." },
+      { q: "Can you provide a Sprinter van for a wedding or family reunion?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for Randallstown weddings and reunions, keeping the whole group together instead of splitting across multiple cars." },
       { q: "Do you offer corporate accounts for Randallstown businesses?", a: "Yes. We set up standing accounts with consolidated billing for companies along Liberty Road and the Security Boulevard corridor with recurring airport or client travel." },
     ],
     related: [
@@ -131,7 +131,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from Kensington to Reagan National?", a: "It is a single flat rate based on your pickup address and vehicle type, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "How long does the drive from Kensington to BWI take?", a: "Typically 50 to 65 minutes via the Capital Beltway and BW Parkway, depending on traffic. We back-time pickups from your flight so you arrive with margin, not in a rush." },
       { q: "Do you serve the Kensington Row antique district?", a: "Yes. We regularly pick up and drop off around Howard Avenue and Fawcett Street, coordinating around the antique district's limited parking." },
-      { q: "Can you provide a Sprinter van for a wedding at a Kensington church?", a: "Yes. Our 14-passenger Sprinter vans are a common choice for Kensington wedding parties, and our stretch limousine is available for the couple." },
+      { q: "Can you provide a Sprinter van for a wedding at a Kensington church?", a: "Yes. Our 13-passenger Sprinter vans are a common choice for Kensington wedding parties, and our stretch limousine is available for the couple." },
       { q: "Do you cover Rock Creek Hills and Kensington Heights as well as the town center?", a: "Yes. Our Kensington coverage includes Rock Creek Hills, Kensington Heights and Warner Circle, with the quote based on your exact address." },
     ],
     related: [
@@ -194,7 +194,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Weddings, proms and corporate travel along US-29",
         paragraphs: [
-          "Burtonsville's banquet halls and the churches along US-29 host weddings and proms throughout the spring and summer, and a 14-passenger Sprinter van is the standard choice for keeping a wedding party or a group of prom-goers together. The office parks near the ICC interchange also generate steady demand for corporate airport transfers, which we run on standing accounts with consolidated billing.",
+          "Burtonsville's banquet halls and the churches along US-29 host weddings and proms throughout the spring and summer, and a 13-passenger Sprinter van is the standard choice for keeping a wedding party or a group of prom-goers together. The office parks near the ICC interchange also generate steady demand for corporate airport transfers, which we run on standing accounts with consolidated billing.",
         ],
       },
     ],
@@ -260,7 +260,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Farm weddings and estate events",
         paragraphs: [
-          "Poolesville's barns, farms and riverside estates host a steady calendar of weddings, and a 14-passenger Sprinter van is the practical choice for moving a wedding party across a rural property or between a ceremony site and a reception barn a short drive away. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Poolesville's barns, farms and riverside estates host a steady calendar of weddings, and a 13-passenger Sprinter van is the practical choice for moving a wedding party across a rural property or between a ceremony site and a reception barn a short drive away. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
     ],
@@ -269,7 +269,7 @@ export const MARYLAND_BATCH7 = [
       { q: "Is Dulles really closer to Poolesville than BWI?", a: "Yes. Dulles is roughly 25 miles and 35 to 45 minutes from Poolesville, compared with about 70 to 85 minutes to BWI. We will recommend the fastest airport for your specific flight." },
       { q: "Can you pick up at a farm or estate without a standard street address?", a: "Yes. We regularly serve horse farms and estate properties around Poolesville — just give us gate codes and directions when you book and the chauffeur will have them in advance." },
       { q: "How much is a car service from Poolesville to the airport?", a: "It is a single flat rate based on your pickup address, destination airport and vehicle choice, confirmed before you book. Call 877-609-1919 for an exact quote." },
-      { q: "Do you provide Sprinter vans for farm weddings?", a: "Yes. A 14-passenger Sprinter van is our most common booking for Poolesville-area farm and estate weddings, moving the wedding party between ceremony and reception sites." },
+      { q: "Do you provide Sprinter vans for farm weddings?", a: "Yes. A 13-passenger Sprinter van is our most common booking for Poolesville-area farm and estate weddings, moving the wedding party between ceremony and reception sites." },
       { q: "How far in advance should I book a Poolesville airport transfer?", a: "As early as you can, especially for early-morning departures. Because the drive is longer than most in our service area, we build real schedule margin into every booking rather than treating it as routine." },
     ],
     related: [
@@ -342,7 +342,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How long does the drive from Lanham to BWI take?", a: "Typically 25 to 35 minutes via the BW Parkway, depending on traffic. It is one of the faster BWI trips in our Prince George's County coverage area." },
       { q: "Do you provide transportation to FedEx Field game days?", a: "Yes. FedEx Field in Landover is just next to Lanham, and we regularly handle game-day pickups and drop-offs so you can skip stadium parking entirely." },
       { q: "Do you offer corporate accounts for Lanham businesses?", a: "Yes. We set up standing accounts with consolidated billing for companies near Lanham and New Carrollton with recurring airport or client travel." },
-      { q: "Can you pick up a larger group arriving at BWI or DCA together?", a: "Yes. Our Sprinter vans seat up to 14 and are a common choice for visiting delegations or groups landing together at either airport." },
+      { q: "Can you pick up a larger group arriving at BWI or DCA together?", a: "Yes. Our Sprinter vans seat up to 13 and are a common choice for visiting delegations or groups landing together at either airport." },
     ],
     related: [
       { label: "New Carrollton Limo Service", to: "/new-carrollton-limo-service" },
@@ -414,7 +414,7 @@ export const MARYLAND_BATCH7 = [
       { q: "Is Reagan National the fastest airport from Bladensburg?", a: "Usually, yes. Reagan National is about 12 miles and 20 to 30 minutes away, the shortest of the three major airports we serve from Bladensburg. We will confirm the fastest option for your flight." },
       { q: "Do you serve the area near Bladensburg Waterfront Park?", a: "Yes. Our Bladensburg coverage includes the neighborhoods around the Waterfront Park, US-1 and Annapolis Road, with the quote based on your exact address." },
       { q: "Do you offer corporate accounts for businesses in Bladensburg?", a: "Yes. We set up standing accounts with consolidated billing for companies along the US-1 corridor with recurring airport or client travel." },
-      { q: "Can you pick up a group for a conference venue near Bladensburg?", a: "Yes. Our Sprinter vans seat up to 14 and are a common choice for groups moving between Bladensburg and nearby conference or event venues." },
+      { q: "Can you pick up a group for a conference venue near Bladensburg?", a: "Yes. Our Sprinter vans seat up to 13 and are a common choice for groups moving between Bladensburg and nearby conference or event venues." },
     ],
     related: [
       { label: "Hyattsville Limo Service", to: "/limo-service-hyattsville-md" },
@@ -470,7 +470,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Airport transfers and family events",
         paragraphs: [
-          "Reagan National is the closest major airport at about 18 miles, with BWI and Dulles both a somewhat longer but still flat-rate trip. For family events — reunions, military homecomings, milestone celebrations — a 14-passenger Sprinter van keeps the group together, and special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Reagan National is the closest major airport at about 18 miles, with BWI and Dulles both a somewhat longer but still flat-rate trip. For family events — reunions, military homecomings, milestone celebrations — a 13-passenger Sprinter van keeps the group together, and special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
       {
@@ -542,7 +542,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Family events and church group transportation",
         paragraphs: [
-          "District Heights' churches and community halls host a regular calendar of family celebrations, and a 14-passenger Sprinter van is a practical choice for moving a church group or extended family between a ceremony and a reception without splitting into several cars. Special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "District Heights' churches and community halls host a regular calendar of family celebrations, and a 13-passenger Sprinter van is a practical choice for moving a church group or extended family between a ceremony and a reception without splitting into several cars. Special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
       {
@@ -557,7 +557,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from District Heights to BWI?", a: "It is a single flat rate based on your pickup address and vehicle type, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "Do you serve Forestville and Marlow Heights as well as District Heights?", a: "Yes. We cover District Heights and the immediately surrounding Forestville, Marlow Heights and Walker Mill communities, with the quote based on your exact address." },
       { q: "How long does the drive from District Heights to Reagan National take?", a: "Typically 22 to 32 minutes via the Suitland Parkway or Pennsylvania Avenue, depending on traffic. We back-time pickups from your flight." },
-      { q: "Can you provide a Sprinter van for a church or family event?", a: "Yes. Our 14-passenger Sprinter vans are a common choice for District Heights church groups and family celebrations moving between venues." },
+      { q: "Can you provide a Sprinter van for a church or family event?", a: "Yes. Our 13-passenger Sprinter vans are a common choice for District Heights church groups and family celebrations moving between venues." },
       { q: "Is there a surge charge for early-morning or late-night pickups?", a: "No. Your flat rate is confirmed before you book and does not change based on the time of day." },
     ],
     related: [
@@ -686,7 +686,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Airport transfers and riverside events",
         paragraphs: [
-          "Reagan National is the closest major airport at about 18 miles via MD-210, with BWI and Dulles both reachable as longer but still flat-rate trips. Fort Washington's riverside venues also host weddings and family events that benefit from a 14-passenger Sprinter van, and special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Reagan National is the closest major airport at about 18 miles via MD-210, with BWI and Dulles both reachable as longer but still flat-rate trips. Fort Washington's riverside venues also host weddings and family events that benefit from a 13-passenger Sprinter van, and special-event bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
       {
@@ -702,7 +702,7 @@ export const MARYLAND_BATCH7 = [
       { q: "Can you take us to National Harbor from Fort Washington?", a: "Yes. National Harbor and the MGM resort are a short, flat-rate drive north via MD-210 — one of our most common Fort Washington bookings for dinner or an evening out." },
       { q: "Do you serve the neighborhoods near Fort Washington Park?", a: "Yes. Our coverage includes the riverside neighborhoods near Fort Washington Park and Piscataway Park as well as the Indian Head Highway corridor." },
       { q: "How long does the drive from Fort Washington to BWI take?", a: "Typically 45 to 55 minutes via MD-210 and the Beltway, depending on traffic. We back-time pickups from your flight to build in margin." },
-      { q: "Can you provide a Sprinter van for a riverside wedding venue?", a: "Yes. A 14-passenger Sprinter van is a common choice for Fort Washington-area riverside weddings, moving the wedding party between venues." },
+      { q: "Can you provide a Sprinter van for a riverside wedding venue?", a: "Yes. A 13-passenger Sprinter van is a common choice for Fort Washington-area riverside weddings, moving the wedding party between venues." },
     ],
     related: [
       { label: "National Harbor Transportation", to: "/national-harbor-transportation" },
@@ -830,7 +830,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Government, contractor and family travel",
         paragraphs: [
-          "The proximity to NASA Goddard and the federal contractor offices nearby generates steady demand for reliable, on-time airport transfers, and we run standing accounts with consolidated billing for companies with recurring travel. For family events, a 14-passenger Sprinter van keeps a larger group together for the day.",
+          "The proximity to NASA Goddard and the federal contractor offices nearby generates steady demand for reliable, on-time airport transfers, and we run standing accounts with consolidated billing for companies with recurring travel. For family events, a 13-passenger Sprinter van keeps a larger group together for the day.",
         ],
       },
       {
@@ -846,7 +846,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from Seabrook to BWI?", a: "It is a single flat rate based on your pickup address and vehicle type, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "Do you serve the area near NASA Goddard?", a: "Yes. Seabrook's proximity to NASA Goddard Space Flight Center makes airport and local transfers for contractors and employees a regular part of our coverage here." },
       { q: "Do you offer corporate accounts for Seabrook-area businesses?", a: "Yes. We set up standing accounts with consolidated billing for companies near Seabrook with recurring airport or client travel." },
-      { q: "Can you provide a Sprinter van for a family event in Seabrook?", a: "Yes. Our 14-passenger Sprinter vans are a practical choice for Seabrook family gatherings and reunions, keeping the group together for the day." },
+      { q: "Can you provide a Sprinter van for a family event in Seabrook?", a: "Yes. Our 13-passenger Sprinter vans are a practical choice for Seabrook family gatherings and reunions, keeping the group together for the day." },
     ],
     related: [
       { label: "New Carrollton Limo Service", to: "/new-carrollton-limo-service" },
@@ -974,7 +974,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Waterfront weddings and celebrations",
         paragraphs: [
-          "Joppatowne's riverfront venues and the marina itself host weddings that take full advantage of the Gunpowder River setting, and a 14-passenger Sprinter van is the practical choice for moving a wedding party between a ceremony site and a reception nearby. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Joppatowne's riverfront venues and the marina itself host weddings that take full advantage of the Gunpowder River setting, and a 13-passenger Sprinter van is the practical choice for moving a wedding party between a ceremony site and a reception nearby. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
       {
@@ -989,7 +989,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from Joppatowne to BWI?", a: "It is a single flat rate based on your pickup address and vehicle type, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "How long does the drive from Joppatowne to BWI take?", a: "Typically 28 to 35 minutes via I-95 and MD-40, depending on traffic. We back-time pickups from your flight." },
       { q: "Do you serve the marina and waterfront neighborhoods?", a: "Yes. Our Joppatowne coverage includes the marina area and all of the waterfront neighborhoods around Watersedge Park." },
-      { q: "Can you provide a Sprinter van for a waterfront wedding?", a: "Yes. A 14-passenger Sprinter van is a common choice for Joppatowne waterfront weddings, and our stretch limousine is available for the couple." },
+      { q: "Can you provide a Sprinter van for a waterfront wedding?", a: "Yes. A 13-passenger Sprinter van is a common choice for Joppatowne waterfront weddings, and our stretch limousine is available for the couple." },
       { q: "Do you also serve Edgewood and Aberdeen from Joppatowne?", a: "Yes. Joppatowne, Edgewood and Aberdeen are all part of the same Harford County coverage, with pricing based on your exact pickup and drop-off addresses." },
     ],
     related: [
@@ -1046,7 +1046,7 @@ export const MARYLAND_BATCH7 = [
       {
         h2: "Farm weddings and the railroad's special events",
         paragraphs: [
-          "Walkersville's farms and barns host weddings that benefit from a 14-passenger Sprinter van to move the wedding party between a ceremony site and a reception a short drive away, and the Walkersville Southern Railroad's seasonal events — pumpkin patch trains, holiday excursions — occasionally call for group transportation of their own. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Walkersville's farms and barns host weddings that benefit from a 13-passenger Sprinter van to move the wedding party between a ceremony site and a reception a short drive away, and the Walkersville Southern Railroad's seasonal events — pumpkin patch trains, holiday excursions — occasionally call for group transportation of their own. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
       {
@@ -1061,7 +1061,7 @@ export const MARYLAND_BATCH7 = [
       { q: "How much is a car service from Walkersville to BWI?", a: "It is a single flat rate based on your pickup address and vehicle choice, confirmed before you book and unaffected by the length of the drive. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "Is Dulles closer than BWI from Walkersville?", a: "Yes, generally. Dulles is roughly 40 miles via US-15, compared with about 55 miles to BWI. We will recommend the faster option for your specific flight." },
       { q: "Do you serve Woodsboro and Creagerstown as well as Walkersville?", a: "Yes. Our Walkersville coverage extends to the nearby Woodsboro and Creagerstown communities, with the quote based on your exact address." },
-      { q: "Can you provide a Sprinter van for a farm wedding near Walkersville?", a: "Yes. A 14-passenger Sprinter van is our most common booking for Walkersville-area farm and barn weddings, keeping the wedding party together between venues." },
+      { q: "Can you provide a Sprinter van for a farm wedding near Walkersville?", a: "Yes. A 13-passenger Sprinter van is our most common booking for Walkersville-area farm and barn weddings, keeping the wedding party together between venues." },
       { q: "How far in advance should I book an airport transfer from Walkersville?", a: "As early as possible, especially for early-morning flights. Because this is one of the longer drives in our coverage area, we build real schedule margin into every booking." },
     ],
     related: [

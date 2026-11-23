@@ -20,7 +20,7 @@ BWI Marshall to downtown Washington, DC is about 32 miles — 45 minutes in ligh
 
 ### Flat-Rate Chauffeured Car Service
 
-A professional chauffeured sedan on the BWI to DC route starts around **$85–$110** depending on your exact destination inside the District, with SUVs running **$120–$150** and a 14-passenger Sprinter van typically **$175–$220**. That price is locked when you book — tolls, 45 minutes of complimentary flight-tracked wait time, and gratuity guidance are disclosed up front, and it does not change no matter how long the drive actually takes. [Get an exact quote](/booking) or see the full [BWI to Washington DC](/bwi-to-washington-dc) route page for current rates by vehicle class.
+A professional chauffeured sedan on the BWI to DC route starts around **$85–$110** depending on your exact destination inside the District, with SUVs running **$120–$150** and a 13-passenger Sprinter van typically **$175–$220**. That price is locked when you book — tolls, 45 minutes of complimentary flight-tracked wait time, and gratuity guidance are disclosed up front, and it does not change no matter how long the drive actually takes. [Get an exact quote](/booking) or see the full [BWI to Washington DC](/bwi-to-washington-dc) route page for current rates by vehicle class.
 
 ### Rideshare (Uber/Lyft)
 
@@ -71,7 +71,7 @@ If your schedule has zero flexibility — a flight to catch, a meeting to make, 
       },
       {
         question: 'Can I book a Sprinter van for a group trip from BWI to DC?',
-        answer: 'Yes. Our Mercedes Sprinter vans seat up to 14 passengers with luggage room, typically running $175–$220 flat rate for the BWI-to-DC trip — far simpler and often cheaper than multiple rideshare cars.',
+        answer: 'Yes. Our Mercedes Sprinter vans seat up to 13 passengers with luggage room, typically running $175–$220 flat rate for the BWI-to-DC trip — far simpler and often cheaper than multiple rideshare cars.',
       },
     ],
     relatedPosts: [23, 19, 29],

@@ -48,7 +48,7 @@ const FAQPage = () => {
         },
         {
           question: 'What payment methods do you accept?',
-          answer: 'We accept all major credit cards (Visa, MasterCard, American Express, Discover), corporate accounts with approved credit, and can arrange direct billing for established business clients. Payment is typically collected after the service is completed.'
+          answer: 'We accept all major credit cards (Visa, MasterCard, American Express, Discover), corporate accounts with approved credit, and can arrange direct billing for established business clients. Your card is charged once your reservation and flat rate are confirmed with you, never at the moment you submit an online request.'
         },
         {
           question: 'Do you have surge pricing like ride-share apps?',
@@ -86,7 +86,7 @@ const FAQPage = () => {
       faqs: [
         {
           question: 'What types of vehicles do you have?',
-          answer: 'Our luxury fleet includes: the Business Sedan (Mercedes-Benz E-Class), First Class Sedan (BMW 7 Series / Mercedes S-Class), Midsize SUV (Lincoln Nautilus), Luxury SUV (Chevrolet Suburban), Premium SUV (Lincoln Navigator), Mercedes Sprinter Shuttle and Sprinter Executive vans — all 2023+ or similar, meticulously maintained, and fully insured.'
+          answer: 'Our sedans are the Business Sedan (Mercedes-Benz E-Class) and the First Class Sedan (BMW 7 Series / Mercedes S-Class). SUVs come as the Midsize SUV (Lincoln Nautilus), Luxury SUV (Chevrolet Suburban) and Premium SUV (Lincoln Navigator), and groups ride in the Mercedes Sprinter Shuttle or Sprinter Executive. Every vehicle is 2023+ or similar, carefully maintained and fully insured.'
         },
         {
           question: 'Can I request a specific vehicle?',

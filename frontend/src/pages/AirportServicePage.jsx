@@ -38,7 +38,6 @@ const AirportServicePage = ({ airport }) => {
       <Helmet>
         <title>{airport.metaTitle}</title>
         <meta name="description" content={airport.metaDescription} />
-        <meta name="keywords" content={airport.keywords} />
         <link rel="canonical" href={`https://www.bwichauffeur.com/${airport.slug}`} />
         <script type="application/ld+json">
           {JSON.stringify({

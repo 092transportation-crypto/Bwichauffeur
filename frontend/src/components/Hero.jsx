@@ -40,7 +40,7 @@ const Hero = () => {
         <div className="flex justify-center mb-8 animate-fade-in">
           <img
             src="/logo.jpeg"
-            alt="BWI Chauffeur Service Logo - Premier Private Car Service and Executive Airport Transportation in Maryland, Washington DC, and Virginia"
+            alt="BWI Chauffeur logo: a black Mercedes sedan inside a gold shield"
             width="128"
             height="128"
             loading="eager"

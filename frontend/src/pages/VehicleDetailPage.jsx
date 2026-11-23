@@ -92,7 +92,7 @@ const VehicleDetailPage = () => {
                 <img
                   key={gallery[activeImage]}
                   src={gallery[activeImage]}
-                  alt={`${vehicle.name} — ${vehicle.category} interior and exterior, BWI Chauffeur fleet`}
+                  alt={`${vehicle.name} — ${vehicle.category}`}
                   loading="eager"
                   decoding="async"
                   className="w-full h-full object-cover"

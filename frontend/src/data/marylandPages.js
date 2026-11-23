@@ -50,7 +50,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Rockville Town Square, the Montgomery County Circuit Court and the back way around the I-270 spur merge at the Beltway and the Rockville Pike crawl between Twinbrook and White Flint",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Nuclear Regulatory Commission and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -106,13 +106,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -137,7 +137,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Rockville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Rockville for a wedding, prom or night out?",
@@ -224,7 +224,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the National Institutes of Health campus, Walter Reed National Military Medical Center and the back way around the Wisconsin Avenue and Old Georgetown Road bottlenecks at rush hour and the Beltway approach to the American Legion Bridge",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for NIH and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -280,13 +280,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -311,7 +311,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Bethesda?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Bethesda for a wedding, prom or night out?",
@@ -394,7 +394,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Rio Lakefront, Downtown Crown and the back way around the I-270 local-express lane merges south of Shady Grove and the Sam Eig Highway loop around Rio",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for NIST and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -443,13 +443,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -474,7 +474,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Gaithersburg?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Gaithersburg for a wedding, prom or night out?",
@@ -557,7 +557,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Downtown Silver Spring on Ellsworth Drive, the AFI Silver Theatre and the back way around the Colesville Road and Georgia Avenue merges downtown and the Beltway inner loop between Georgia Avenue and I-95",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for NOAA and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -613,13 +613,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -644,7 +644,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Silver Spring?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Silver Spring for a wedding, prom or night out?",
@@ -727,7 +727,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Bowie Town Center, Bowie State University and the back way around the US-50 and MD-3 interchange and the Beltway approach at Landover on the way to DCA",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Bowie State University and the Prince George's County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -776,13 +776,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -807,7 +807,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Bowie?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Bowie for a wedding, prom or night out?",
@@ -890,7 +890,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Laurel Park racetrack, Montpelier Mansion and the back way around the I-95 and MD-198 interchange at rush hour and the BW Parkway merge at MD-197",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Johns Hopkins APL and the Prince George's, Howard and Anne Arundel counties business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -939,13 +939,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -970,7 +970,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Laurel?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Laurel for a wedding, prom or night out?",
@@ -1061,7 +1061,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know NASA's Goddard Space Flight Center, Roosevelt Center and the back way around the Beltway–BW Parkway–I-95 interchange, one of the busiest merges in Maryland",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for NASA Goddard and the Prince George's County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1110,13 +1110,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1141,7 +1141,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Greenbelt?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Greenbelt for a wedding, prom or night out?",
@@ -1224,7 +1224,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know St. Charles Towne Center, Regency Furniture Stadium, home of the Southern Maryland Blue Crabs and the back way around the US-301 and MD-5 split at Waldorf and the Branch Avenue backup at the Beltway",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Charles County government in La Plata and the Charles County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1273,13 +1273,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1304,7 +1304,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Waldorf?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Waldorf for a wedding, prom or night out?",
@@ -1387,7 +1387,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Carroll Creek Linear Park, Fort Detrick and the back way around the I-270 and I-70 interchange and the US-15 crawl through downtown",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Fort Detrick and the Frederick County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1443,13 +1443,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1474,7 +1474,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Frederick?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Frederick for a wedding, prom or night out?",
@@ -1565,7 +1565,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Fort George G. Meade and the NSA campus, the Odenton MARC station on the Penn Line and the back way around the MD-32 gate backups at Fort Meade and the MD-175 corridor at shift change",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the NSA and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1614,13 +1614,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1645,7 +1645,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Odenton?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Odenton for a wedding, prom or night out?",
@@ -1732,7 +1732,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Baltimore & Annapolis Trail, Kinder Farm Park and the back way around Ritchie Highway backups at Jumpers Hole Road and the I-97 merge at MD-100",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Anne Arundel Medical Center and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1781,13 +1781,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1812,7 +1812,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Severna Park?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Severna Park for a wedding, prom or night out?",
@@ -1899,7 +1899,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Crofton Country Club, the Crofton Parkway and the back way around the MD-3 and US-50 interchange and the Davidsonville Road bottleneck at Route 450",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Fort Meade and the NSA to the north and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -1948,13 +1948,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1979,7 +1979,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Crofton?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Crofton for a wedding, prom or night out?",
@@ -2062,7 +2062,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know The Mall at Prince George's, the Hyattsville Crossing Metro station and the back way around the Route 1 crawl through College Park and the East-West Highway merge at Adelphi Road",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the University of Maryland and the Prince George's County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2111,13 +2111,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2142,7 +2142,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Hyattsville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Hyattsville for a wedding, prom or night out?",
@@ -2225,7 +2225,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the BlackRock Center for the Arts, the Maryland SoccerPlex and the back way around the I-270 lane drop at MD-118 and the Middlebrook Road merge in the afternoon",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Hughes Network Systems and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2274,13 +2274,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2305,7 +2305,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Germantown?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Germantown for a wedding, prom or night out?",
@@ -2388,7 +2388,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Marley Station Mall, Harundale Plaza and the back way around the I-97 and I-695 interchange and Ritchie Highway at Marley Station on weekends",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for UM Baltimore Washington Medical Center and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2437,13 +2437,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2468,7 +2468,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Glen Burnie?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Glen Burnie for a wedding, prom or night out?",
@@ -2559,7 +2559,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Anne Arundel Community College, Broadneck High School and the back way around Ritchie Highway at College Parkway and the Severn River Bridge into Annapolis on event days",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Anne Arundel Community College and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2608,13 +2608,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2639,7 +2639,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Arnold?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Arnold for a wedding, prom or night out?",
@@ -2722,7 +2722,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the South River waterfront, Riva Festival shopping center and the back way around the Riva Road and US-50 interchange at Parole and the Solomons Island Road crawl on summer Fridays",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Anne Arundel County government on Riva Road and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2771,13 +2771,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2802,7 +2802,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Riva?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Riva for a wedding, prom or night out?",
@@ -2885,7 +2885,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Cape St. Claire Beach on the Magothy, the Cape St. Claire Shopping Center and the back way around the US-50 Bay Bridge backup that spills onto Cape St. Claire Road on summer weekends",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Naval Academy and state government in Annapolis and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -2934,13 +2934,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2965,7 +2965,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Cape St. Claire?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Cape St. Claire for a wedding, prom or night out?",
@@ -3048,7 +3048,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Clarksville Commons, the River Hill Village Center and the back way around the MD-108 and MD-32 interchange and Clarksville Pike at school dismissal",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Johns Hopkins APL in Laurel and the Howard County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3097,13 +3097,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3128,7 +3128,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Clarksville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Clarksville for a wedding, prom or night out?",
@@ -3211,7 +3211,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Towson Town Center, Towson University and the back way around the I-695 and I-83 interchange and York Road through the Towson Circle on game nights",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for Baltimore County government and the Baltimore County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3260,13 +3260,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3291,7 +3291,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Towson?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Towson for a wedding, prom or night out?",
@@ -3374,7 +3374,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Maryland State Fairgrounds, the Timonium light-rail station and the back way around the I-83 merge at Padonia Road and York Road during Fair week",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the corporate campuses of Timonium Business Park and Hunt Valley and the Baltimore County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3423,13 +3423,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3454,7 +3454,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Timonium?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Timonium for a wedding, prom or night out?",
@@ -3537,7 +3537,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Greenspring Station, the Lutherville light-rail station and the back way around the York Road and I-695 interchange and Falls Road at Greenspring Station in the afternoon",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the medical practices at Greenspring Station and the Baltimore County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3586,13 +3586,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3617,7 +3617,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Lutherville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Lutherville for a wedding, prom or night out?",
@@ -3700,7 +3700,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Loch Raven Reservoir, Ladew Topiary Gardens in Monkton and the back way around the two-lane Jarrettsville Pike at school hours and the Shawan Road merge onto I-83",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Hunt Valley corporate corridor and the Baltimore County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3749,13 +3749,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3780,7 +3780,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Phoenix?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Phoenix for a wedding, prom or night out?",
@@ -3863,7 +3863,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Music Center at Strathmore, Pike & Rose and the back way around Rockville Pike between Montrose and Old Georgetown Road and the I-270 spur merge at the Beltway",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Nuclear Regulatory Commission and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -3912,13 +3912,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3943,7 +3943,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in North Bethesda?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in North Bethesda for a wedding, prom or night out?",
@@ -4026,7 +4026,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Muddy Branch Park, Thomas S. Wootton High School and the back way around Darnestown Road at Quince Orchard Road in the morning and the I-270 spur in the afternoon",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the I-270 biotech corridor and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -4075,13 +4075,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4106,7 +4106,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in North Potomac?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in North Potomac for a wedding, prom or night out?",
@@ -4189,7 +4189,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Gibson Island Club and its golf course, the Gibson Island Yacht Squadron and the back way around the two-lane Mountain Road corridor through Pasadena and the gatehouse check-in, which we clear in advance with your name",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Baltimore and Annapolis firms whose principals live on the island and the Anne Arundel County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -4238,13 +4238,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4269,7 +4269,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Gibson Island?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Gibson Island for a wedding, prom or night out?",
@@ -4352,7 +4352,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Chesapeake Bay Beach Club, Kent Narrows and its crab houses and the back way around Bay Bridge backups on summer weekends and the Kent Narrows drawbridge on boating days",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Queen Anne's County government in Centreville and the Queen Anne's County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -4401,13 +4401,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4432,7 +4432,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Stevensville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Stevensville for a wedding, prom or night out?",
@@ -4523,7 +4523,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know the Friendship Heights Metro station, the Collection at Chevy Chase and the back way around Connecticut Avenue at Chevy Chase Circle and Wisconsin Avenue through Friendship Heights at rush hour",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for GEICO and the Montgomery County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -4572,13 +4572,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4603,7 +4603,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Chevy Chase?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Chevy Chase for a wedding, prom or night out?",
@@ -4686,7 +4686,7 @@ export const MARYLAND_PAGES = [
       "Flat rate to BWI, DCA or Dulles — quoted before you book, never surged",
       "Real-time flight tracking with 45 minutes of free wait time on domestic arrivals and 60 on international",
       "Chauffeurs who know Sykesville's Main Street and the restored B&O station, Patapsco Valley State Park and the back way around MD-32 at the I-70 interchange and Liberty Road through Eldersburg at rush hour",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Corporate accounts for the Springfield Hospital Center and the Carroll County business community",
       "Maryland PSC Carrier No. 6325 — fully licensed, commercially insured, background-checked chauffeurs"
     ],
@@ -4735,13 +4735,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4766,7 +4766,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Which vehicles are available in Sykesville?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans and stretch limousines. Child seats are available on request."
       },
       {
         "q": "Can I book a chauffeur in Sykesville for a wedding, prom or night out?",
@@ -4849,7 +4849,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for BWI to Ocean City — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Ocean City: Assateague Island and Berlin, Fenwick Island and Bethany Beach just over the Delaware line and Sunset Marina and the West Ocean City charter docks",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -4870,7 +4870,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the BWI–Ocean City run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the BWI–Ocean City run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -4896,13 +4896,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4927,7 +4927,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from BWI to Ocean City?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Ocean City to BWI?",
@@ -5006,7 +5006,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for BWI to Frederick — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Frederick: the Riverside Research Park, Ceresville Mansion and the Hilton Garden Inn and Courtyard Frederick",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5027,7 +5027,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the BWI–Frederick run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the BWI–Frederick run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5053,13 +5053,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5084,7 +5084,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from BWI to Frederick?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Frederick to BWI?",
@@ -5163,7 +5163,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for DCA to Bethesda — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Bethesda: the Hyatt Regency Bethesda, Congressional Country Club and Strathmore and North Bethesda",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5184,7 +5184,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the DCA–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the DCA–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5210,13 +5210,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5241,7 +5241,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from DCA to Bethesda?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Bethesda to DCA?",
@@ -5320,7 +5320,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for DCA to Rockville — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Rockville: the Shady Grove Road biotech campuses, Twinbrook and the Cambria Rockville and Montgomery College",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5341,7 +5341,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the DCA–Rockville run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the DCA–Rockville run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5367,13 +5367,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5398,7 +5398,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from DCA to Rockville?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Rockville to DCA?",
@@ -5477,7 +5477,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for IAD to Rockville — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Rockville: Adventist HealthCare Shady Grove, the Hilton and Cambria Rockville and Montgomery College",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5498,7 +5498,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the IAD–Rockville run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the IAD–Rockville run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5524,13 +5524,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5555,7 +5555,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from IAD to Rockville?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Rockville to IAD?",
@@ -5634,7 +5634,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for IAD to Bethesda — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Bethesda: the Hyatt Regency Bethesda, Congressional Country Club and Strathmore and Pike & Rose",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5655,7 +5655,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the IAD–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the IAD–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5681,13 +5681,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5712,7 +5712,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from IAD to Bethesda?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Bethesda to IAD?",
@@ -5791,7 +5791,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for Baltimore to Washington DC — tolls disclosed up front, no meter, no surge",
       "Pickups timed to your meeting or train, with live rerouting around BW Parkway backups at MD-197 and the New York Avenue crawl",
       "Drop-off anywhere in Washington DC: Navy Yard and Nationals Park, the Convention Center and Penn Quarter hotels and the embassies of Massachusetts Avenue",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5812,7 +5812,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the Baltimore–Washington DC run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the Baltimore–Washington DC run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5838,13 +5838,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5869,7 +5869,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from Baltimore to Washington DC?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Washington DC to Baltimore?",
@@ -5948,7 +5948,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for Baltimore to Annapolis — tolls disclosed up front, no meter, no surge",
       "Pickups timed to your meeting or train, with live rerouting around I-97 and MD-100 merges at rush hour and Rowe Boulevard on session days",
       "Drop-off anywhere in Annapolis: the Westin and Graduate Annapolis, Anne Arundel Medical Center and the Bay Bridge and Kent Island",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -5969,7 +5969,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the Baltimore–Annapolis run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the Baltimore–Annapolis run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5995,13 +5995,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6026,7 +6026,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from Baltimore to Annapolis?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Annapolis to Baltimore?",
@@ -6105,7 +6105,7 @@ export const MARYLAND_PAGES = [
       "One flat rate for Baltimore to Bethesda — tolls disclosed up front, no meter, no surge",
       "Pickups timed to your meeting or train, with live rerouting around the I-95 to Beltway merge at College Park and the inner loop toward the I-270 spur",
       "Drop-off anywhere in Bethesda: Strathmore and North Bethesda, Congressional Country Club and Lockheed Martin on Rockledge Drive",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked"
     ],
@@ -6126,7 +6126,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Why book a chauffeur instead of rideshare",
         "paragraphs": [
-          "Rideshare on the Baltimore–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 14."
+          "Rideshare on the Baltimore–Bethesda run surges when you need it most and cancels when the trip is inconvenient for the driver. A BWI Chauffeur reservation commits a specific vehicle and chauffeur to you at a written rate, with 24/7 dispatch behind it. Choose a Mercedes E-Class or BMW 7 Series for one or two travelers, an Navigator or Suburban for families and luggage, or a Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -6152,13 +6152,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6183,7 +6183,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you take a group from Baltimore to Bethesda?",
-        "a": "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers. For larger parties we coordinate multiple vehicles arriving together."
+        "a": "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers. For larger parties we coordinate multiple vehicles arriving together."
       },
       {
         "q": "Do you run the return trip from Bethesda to Baltimore?",
@@ -6260,7 +6260,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Chauffeurs who have worked Belmont Manor in Elkridge and the Elkridge Furnace Inn before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around getting-ready pickups and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -6282,7 +6282,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
@@ -6314,13 +6314,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6429,7 +6429,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Chauffeurs who have worked NIH and Walter Reed in Bethesda and Fort Meade and the NSA before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around airport meets for visiting executives and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -6451,7 +6451,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
@@ -6490,13 +6490,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6625,7 +6625,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Chauffeurs who have worked Martin's West and Martin's Valley Mansion and Turf Valley Resort before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around the pre-prom photo stop and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -6647,7 +6647,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
@@ -6679,13 +6679,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6790,7 +6790,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Chauffeurs who have worked Merriweather Post Pavilion in Columbia and CFG Bank Arena in Baltimore before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around the pickup from home or hotel and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -6812,7 +6812,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
@@ -6844,13 +6844,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6951,7 +6951,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Chauffeurs who have worked Linganore Winecellars in Mount Airy and Black Ankle Vineyards before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around a morning pickup and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -6973,7 +6973,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
@@ -7005,13 +7005,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7112,7 +7112,7 @@ export const MARYLAND_PAGES = [
     ],
     "highlights": [
       "Meet and greet inside the PHL baggage hall, or curbside at your terminal",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around pre-dawn pickups for international departures and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
       "24/7 dispatch and a named chauffeur the day before",
@@ -7134,13 +7134,13 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Choosing the right vehicle",
         "paragraphs": [
-          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator and Chevrolet Suburban seat six with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 14, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
+          "A Mercedes-Benz E-Class or BMW 7 Series suits couples and executives. The Lincoln Navigator seats six and the Chevrolet Suburban seats five with room for gowns, garment bags or golf clubs. Mercedes Sprinter vans carry up to 13, and stretch limousines add the occasion. Mix vehicles across one reservation and we coordinate arrivals together."
         ]
       },
       {
         "h2": "Group day trips and sports excursions",
         "paragraphs": [
-          "A Philadelphia day trip is a common group booking out of Maryland — a Phillies or Eagles game, a day at the outlets, or a family visiting relatives in the city. A Sprinter van keeps a group of eight to fourteen together for the whole round trip rather than splitting into multiple cars, and the flat rate is quoted for the vehicle, not per seat, which usually makes it the better value once a group gets past four or five people. Round trips can be booked together or as two separate one-way legs, whichever fits your schedule better and your return date."
+          "A Philadelphia day trip is a common group booking out of Maryland — a Phillies or Eagles game, a day at the outlets, or a family visiting relatives in the city. A Sprinter van keeps a group of eight to thirteen together for the whole round trip rather than splitting into multiple cars, and the flat rate is quoted for the vehicle, not per seat, which usually makes it the better value once a group gets past four or five people. Round trips can be booked together or as two separate one-way legs, whichever fits your schedule better and your return date."
         ]
       }
     ],
@@ -7166,13 +7166,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7276,7 +7276,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the M&T Bank Stadium entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work M&T Bank Stadium regularly and know the closures on I-95 exit 52 to Russell Street",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -7329,13 +7329,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7360,7 +7360,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to M&T Bank Stadium?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at M&T Bank Stadium?",
@@ -7442,7 +7442,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Pimlico Race Course entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work Pimlico Race Course regularly and know the closures on Northern Parkway from I-83 or I-695",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -7495,13 +7495,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7526,7 +7526,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to Pimlico Race Course?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Pimlico Race Course?",
@@ -7608,7 +7608,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Maryland State Fair entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work the Maryland State Fair regularly and know the closures on I-83 exits 16 and 17",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -7661,13 +7661,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7692,7 +7692,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to the Maryland State Fair?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Maryland State Fair?",
@@ -7774,7 +7774,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Oriole Park at Camden Yards entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work Oriole Park at Camden Yards regularly and know the closures on I-395 to Conway Street",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -7827,13 +7827,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7858,7 +7858,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to Oriole Park at Camden Yards?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Oriole Park at Camden Yards?",
@@ -7940,7 +7940,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the University of Maryland entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work the University of Maryland regularly and know the closures on US-1 (Baltimore Avenue)",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -7993,13 +7993,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8024,7 +8024,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to the University of Maryland?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the University of Maryland?",
@@ -8110,7 +8110,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Navy-Marine Corps Memorial Stadium entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work Navy-Marine Corps Memorial Stadium regularly and know the closures on Rowe Boulevard from US-50 exit 24",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -8163,13 +8163,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8194,7 +8194,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to Navy-Marine Corps Memorial Stadium?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Navy-Marine Corps Memorial Stadium?",
@@ -8276,7 +8276,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the National Harbor entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work National Harbor regularly and know the closures on I-295 and the Beltway (I-495) exit 2 at the Woodrow Wilson Bridge",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -8329,13 +8329,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8360,7 +8360,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to National Harbor?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at National Harbor?",
@@ -8450,7 +8450,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Chesapeake Bay Events entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work Chesapeake Bay Events regularly and know the closures on US-50/301 across the Bay Bridge",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -8503,13 +8503,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8534,7 +8534,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to Chesapeake Bay Events?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Chesapeake Bay Events?",
@@ -8616,7 +8616,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Annapolis Boat Shows entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work the Annapolis Boat Shows regularly and know the closures on Rowe Boulevard from US-50",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -8669,13 +8669,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8700,7 +8700,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to the Annapolis Boat Shows?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Annapolis Boat Shows?",
@@ -8782,7 +8782,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Maryland Renaissance Festival entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work the Maryland Renaissance Festival regularly and know the closures on I-97 exit 5 to Crownsville Road (MD-178)",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -8835,13 +8835,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8866,7 +8866,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to the Maryland Renaissance Festival?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Maryland Renaissance Festival?",
@@ -8948,7 +8948,7 @@ export const MARYLAND_PAGES = [
       "Drop-off at the Preakness Stakes entrance, pickup at a pre-set corner outside the crowd",
       "Flat-rate or hourly pricing — no surge on event nights, no parking fees",
       "Chauffeurs who work the Preakness Stakes regularly and know the closures on For Laurel Park",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Pre-show dinner stops and hotel pickups on request",
       "Maryland PSC Carrier No. 6325"
     ],
@@ -9001,13 +9001,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9032,7 +9032,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you carry a group to the Preakness Stakes?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 14 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six and Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Preakness Stakes?",
@@ -9150,8 +9150,8 @@ export const MARYLAND_PAGES = [
       { "name": "Mercedes-Benz E-Class", "cls": "Business sedan", "seats": 3, "best": "solo travelers and couples" },
       { "name": "BMW 7 Series", "cls": "First-class sedan", "seats": 3, "best": "VIP and executive travel" },
       { "name": "Lincoln Navigator", "cls": "Premium SUV", "seats": 6, "best": "families and small groups with luggage" },
-      { "name": "Chevrolet Suburban", "cls": "Luxury SUV", "seats": 6, "best": "airport runs with extra luggage" },
-      { "name": "Mercedes Sprinter van", "cls": "Executive van", "seats": 14, "best": "groups, teams and events" },
+      { "name": "Chevrolet Suburban", "cls": "Luxury SUV", "seats": 5, "best": "airport runs with extra luggage" },
+      { "name": "Mercedes Sprinter van", "cls": "Executive van", "seats": 13, "best": "groups, teams and events" },
       { "name": "Stretch limousine", "cls": "Limousine", "seats": 8, "best": "celebrations and special occasions" }
     ],
     "faqs": [
@@ -9253,8 +9253,8 @@ export const MARYLAND_PAGES = [
       { "name": "Mercedes-Benz E-Class", "cls": "Business sedan", "seats": 3, "best": "solo executives and couples" },
       { "name": "BMW 7 Series", "cls": "First-class sedan", "seats": 3, "best": "VIP and executive travel" },
       { "name": "Lincoln Navigator", "cls": "Premium SUV", "seats": 6, "best": "families and small groups with luggage" },
-      { "name": "Chevrolet Suburban", "cls": "Luxury SUV", "seats": 6, "best": "airport runs with extra luggage" },
-      { "name": "Mercedes Sprinter van", "cls": "Executive van", "seats": 14, "best": "corporate teams and groups" },
+      { "name": "Chevrolet Suburban", "cls": "Luxury SUV", "seats": 5, "best": "airport runs with extra luggage" },
+      { "name": "Mercedes Sprinter van", "cls": "Executive van", "seats": 13, "best": "corporate teams and groups" },
       { "name": "Stretch limousine", "cls": "Limousine", "seats": 8, "best": "celebrations and special occasions" }
     ],
     "faqs": [
@@ -9272,7 +9272,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "What vehicles are available for BWI car service?",
-        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 14-passenger Mercedes Sprinter vans, and stretch limousines. Child car seats are available on request in any vehicle."
+        "a": "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, 13-passenger Mercedes Sprinter vans, and stretch limousines. Child car seats are available on request in any vehicle."
       },
       {
         "q": "Do you still provide dedicated BWI Airport pickup service?",

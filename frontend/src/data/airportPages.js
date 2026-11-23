@@ -359,14 +359,14 @@ export const AIRPORT_PAGES = [
     stats: [
       { value: '3', label: 'Airports Linked: IAD · BWI · DCA' },
       { value: '24/7', label: 'Connection Scheduling' },
-      { value: '14', label: 'Seats in Our Largest Sprinter' },
+      { value: '13', label: 'Seats in Our Largest Sprinter' },
     ],
     aboutHeading: 'Built for the',
     aboutHeadingGold: 'Connecting Traveler',
     about: [
       'Plenty of itineraries treat Dulles as a waypoint rather than a destination. An international carrier brings you into IAD, but your onward domestic leg departs from BWI on Southwest. A conference splits your team between hotels in Reston and Bethesda. A transatlantic arrival needs to reach a cruise ship boarding in Baltimore the next morning. These journeys fail at their weakest link — the ground segment between airports — and that segment is precisely what this service exists to strengthen. We treat an airport-to-airport transfer as a scheduled connection with its own margins, monitoring both flights and building the drive around the realistic clock, not the optimistic one.',
       'The IAD-to-BWI run is our most requested transfer, and experience has taught us its rhythms: which Beltway crossings clog first, how much buffer a checked-bag re-check at BWI truly demands, and when an early departure beats a risky tight window. IAD-to-DCA moves are shorter but no less deadline-driven, often carrying travelers who repositioned onto a shuttle flight at the last minute. Beyond airports, we shuttle arriving passengers from Dulles out to Rockville, Gaithersburg, Silver Spring, Columbia, and Annapolis — the Maryland suburbs that Dulles-based transportation companies quietly consider out of range. For us, that corridor is home ground.',
-      'Groups are where transfers become logistics, and logistics is where we enjoy showing off. Our Mercedes Sprinter vans move sports teams, wedding parties, student groups, and corporate delegations from the Dulles arrivals level in a single vehicle instead of a convoy of rideshares, with luggage space to match. Cruise connections get special care: for Royal Caribbean and Carnival sailings out of the Port of Baltimore, we time the Dulles pickup against boarding windows and keep documents, terminals, and traffic all in one plan. Everything, from a solo transfer to a fourteen-passenger group move, is priced as one locked-in flat rate, quoted before you ride.',
+      'Groups are where transfers become logistics, and logistics is where we enjoy showing off. Our Mercedes Sprinter vans move sports teams, wedding parties, student groups, and corporate delegations from the Dulles arrivals level in a single vehicle instead of a convoy of rideshares, with luggage space to match. Cruise connections get special care: for Royal Caribbean and Carnival sailings out of the Port of Baltimore, we time the Dulles pickup against boarding windows and keep documents, terminals, and traffic all in one plan. Everything, from a solo transfer to a thirteen-passenger group move, is priced as one locked-in flat rate, quoted before you ride.',
     ],
     logisticsHeading: 'How We Run a',
     logisticsHeadingGold: 'Dulles Connection',
@@ -386,7 +386,7 @@ export const AIRPORT_PAGES = [
       },
       {
         q: 'Can one vehicle carry my whole group from IAD?',
-        a: 'Our Sprinter vans seat up to fourteen passengers with substantial luggage capacity, which covers most teams, wedding parties, and delegations in a single vehicle. Larger groups can be split across coordinated vehicles departing together. Send dispatch your headcount and bag estimate and we will configure the right combination.',
+        a: 'Our Sprinter vans seat up to thirteen passengers with substantial luggage capacity, which covers most teams, wedding parties, and delegations in a single vehicle. Larger groups can be split across coordinated vehicles departing together. Send dispatch your headcount and bag estimate and we will configure the right combination.',
       },
       {
         q: 'What if my inbound flight to Dulles is late and threatens the connection?',

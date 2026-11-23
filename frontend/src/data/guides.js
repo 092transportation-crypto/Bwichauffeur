@@ -1023,7 +1023,7 @@ These are the general bands we quote for this specific route — call 877-609-19
 
 - **Mercedes-Benz E-Class or BMW 7 Series sedan** (1–3 passengers): the baseline rate for this route, and the most common booking for solo business travelers and couples.
 - **Lincoln Navigator or Chevrolet Suburban SUV** (up to 6 passengers with luggage): a moderate step up from the sedan rate, worth it for families or anyone checking bags for a longer stay.
-- **Mercedes Sprinter van** (up to 14 passengers): priced per vehicle, not per seat, which usually makes it the better per-person value for a group of five or more making the trip together.
+- **Mercedes Sprinter van** (up to 13 passengers): priced per vehicle, not per seat, which usually makes it the better per-person value for a group of five or more making the trip together.
 - **Stretch limousine**: typically booked hourly rather than as a flat one-way rate for this distance, and usually reserved for a specific event rather than a standard airport transfer.
 
 ### What Is Included in the Quoted Price
@@ -1148,7 +1148,7 @@ Avoid these nine, and the choice of "best" car service from BWI becomes a lot si
     content: `
 ## Lead Time Is a Vehicle Question, Not Just a Date Question
 
-Most advice on booking airport transportation talks about traffic and TSA timing — useful, but it answers a different question than the one most people are actually asking: how far ahead do I need to reserve before my preferred vehicle sells out? The honest answer changes dramatically depending on whether you need a sedan or a 14-passenger Sprinter van, and depending on what else is happening in Maryland that weekend.
+Most advice on booking airport transportation talks about traffic and TSA timing — useful, but it answers a different question than the one most people are actually asking: how far ahead do I need to reserve before my preferred vehicle sells out? The honest answer changes dramatically depending on whether you need a sedan or a 13-passenger Sprinter van, and depending on what else is happening in Maryland that weekend.
 
 ### Sedans and SUVs: Same-Day Is Usually Fine
 
@@ -1156,7 +1156,7 @@ For a single traveler or small group needing a sedan or SUV, [BWI Chauffeur](/bw
 
 ### Sprinter Vans: Book at Least a Week Out for Weekends
 
-A 14-passenger Sprinter van is a smaller slice of our fleet than sedans, and it is in high demand for weddings, group airport arrivals, and sports outings. For a weekend booking, a week of lead time is a reasonable minimum, and two to three weeks is safer during busy stretches. A weekday airport transfer for a business group usually has more flexibility.
+A 13-passenger Sprinter van is a smaller slice of our fleet than sedans, and it is in high demand for weddings, group airport arrivals, and sports outings. For a weekend booking, a week of lead time is a reasonable minimum, and two to three weeks is safer during busy stretches. A weekday airport transfer for a business group usually has more flexibility.
 
 ### Stretch Limousines: Book Weeks, Not Days, Ahead for Peak Season
 
@@ -1353,7 +1353,7 @@ These are the general bands we quote for this specific route — call 877-609-19
 
 - **Mercedes-Benz E-Class or BMW 7 Series sedan** (1–3 passengers): the baseline rate, and the most common booking for a couple or a solo traveler heading to a hotel.
 - **Lincoln Navigator or Chevrolet Suburban SUV** (up to 6 passengers with luggage): a moderate step up from the sedan rate, worth it for a family checking bags and beach gear for a longer stay.
-- **Mercedes Sprinter van** (up to 14 passengers): priced per vehicle, not per seat, which usually makes it the better per-person value for a bachelorette trip, family reunion or shared rental-house group of five or more.
+- **Mercedes Sprinter van** (up to 13 passengers): priced per vehicle, not per seat, which usually makes it the better per-person value for a bachelorette trip, family reunion or shared rental-house group of five or more.
 - **Stretch limousine**: occasionally booked for a specific celebration tied to the trip, but most Rehoboth bookings are sedans, SUVs or Sprinters rather than a stretch limo for this distance.
 
 ### What Is Included in the Quoted Price
@@ -1667,7 +1667,7 @@ BWI to Virginia Beach is a genuine long-distance trip — about 195 miles and ty
 
 A chauffeured car service, unlike a taxi meter, does not charge by the minute stuck in Hampton Roads Bridge-Tunnel traffic. Instead, the rate is built from a few concrete inputs:
 
-1. **Vehicle class.** A Mercedes-Benz E-Class or BMW 7 Series sedan for one or two travelers costs less than a Lincoln Navigator or Chevrolet Suburban for a family with luggage, which in turn costs less than a 14-passenger Sprinter van for a group.
+1. **Vehicle class.** A Mercedes-Benz E-Class or BMW 7 Series sedan for one or two travelers costs less than a Lincoln Navigator or Chevrolet Suburban for a family with luggage, which in turn costs less than a 13-passenger Sprinter van for a group.
 2. **One-way versus round trip.** A one-way transfer has to account for the chauffeur's return drive with no fare, which is reflected in the price. Booking both legs together, even on different days, is usually more efficient than booking two separate one-way trips.
 3. **Tolls.** This route crosses toll facilities depending on the exact path taken, and a transparent quote discloses them up front rather than adding them as a surprise line item at drop-off.
 4. **Time of day and day of week.** A pre-dawn pickup for an early flight or a Friday-afternoon departure during peak summer beach traffic can affect scheduling, though — unlike rideshare — the price itself does not surge once it is quoted.
@@ -1896,12 +1896,12 @@ A restored 18th-century plantation house with formal gardens just southwest of t
 
 ### Getting Your Wedding Party There, Whichever Venue You Choose
 
-Whether the day moves between two Mount Vernon buildings a few blocks apart or out to a Harford County estate an hour from downtown, the planning principle is the same: the itinerary is confirmed the day before, the chauffeur stages early, and a 14-passenger Sprinter van keeps the wedding party together for photos instead of splitting into multiple cars hunting for the same parking spot. See our full [Maryland Wedding Limo](/maryland-wedding-limo) page for how we structure a complete wedding day, or [request a quote online](/booking) and call **877-609-1919** to start planning yours.
+Whether the day moves between two Mount Vernon buildings a few blocks apart or out to a Harford County estate an hour from downtown, the planning principle is the same: the itinerary is confirmed the day before, the chauffeur stages early, and a 13-passenger Sprinter van keeps the wedding party together for photos instead of splitting into multiple cars hunting for the same parking spot. See our full [Maryland Wedding Limo](/maryland-wedding-limo) page for how we structure a complete wedding day, or [request a quote online](/booking) and call **877-609-1919** to start planning yours.
     `,
     faqs: [
       { question: 'Do you serve all ten of these Baltimore-area wedding venues?', answer: 'Yes. Our chauffeurs regularly work all ten, from downtown Mount Vernon locations to Belmont Manor in Elkridge and Liriodendron Mansion in Bel Air.' },
       { question: 'How do you handle Mount Vernon\'s limited parking for a venue like the Belvedere or the Peabody Library?', answer: 'We schedule a drop-off directly at the entrance in advance rather than leaving the wedding party to find street parking in a historic district with limited metered spaces.' },
-      { question: 'Can a Sprinter van handle a wedding party for photos at these venues?', answer: 'Yes. Our 14-passenger Sprinter vans are a common booking for keeping a wedding party together for venue photos instead of splitting into several cars.' },
+      { question: 'Can a Sprinter van handle a wedding party for photos at these venues?', answer: 'Yes. Our 13-passenger Sprinter vans are a common booking for keeping a wedding party together for venue photos instead of splitting into several cars.' },
       { question: 'Is Belmont Manor or Liriodendron Mansion too far from downtown Baltimore for a day trip?', answer: 'Both are a genuine drive from downtown — Belmont Manor is in Elkridge, Howard County, and Liriodendron is in Bel Air, Harford County — and we build that drive time into the day\'s schedule rather than treating it as an afterthought.' },
       { question: 'Can you coordinate a wedding day that uses two different venues, like a ceremony and a separate reception?', answer: 'Yes. We regularly plan multi-venue wedding days, confirming the full itinerary with your planner the day before so the move between locations is already timed out.' },
     ],
@@ -2008,7 +2008,7 @@ We quote this route as a flat rate, confirmed before you book, not a metered far
 
 - **Sedan** (Mercedes-Benz E-Class or BMW 7 Series, up to 3 passengers): the lowest-cost option for a solo traveler or couple with standard luggage.
 - **Luxury SUV** (Lincoln Navigator or Chevrolet Suburban, up to 6 passengers): a modest step up from the sedan rate, worth it for families, extra luggage, golf clubs or a stroller.
-- **Mercedes Sprinter van** (up to 14 passengers): priced for groups — bachelorette parties, wedding guests arriving together, or a corporate team landing on the same flight — and often cheaper per person than multiple sedans.
+- **Mercedes Sprinter van** (up to 13 passengers): priced for groups — bachelorette parties, wedding guests arriving together, or a corporate team landing on the same flight — and often cheaper per person than multiple sedans.
 - **Stretch limousine** (up to 8 passengers): the highest tier, reserved mostly for celebrations rather than a standard airport run.
 
 Call **877-609-1919** or [request a quote online](/booking) for the exact current rate to your Baltimore destination — Inner Harbor, Fells Point, Canton, Federal Hill, Mount Vernon and the stadium district are all routine drop-offs for us.
@@ -2039,7 +2039,7 @@ Ready to lock in your BWI-to-Baltimore rate? [Get an instant quote](/booking) or
       { question: 'How long does the drive from BWI to Baltimore take?', answer: 'About 15 to 20 minutes with clear roads. Weekday rush hour, game days at Camden Yards or M&T Bank Stadium, and cruise departures from the Port of Baltimore can stretch that to 35 to 40 minutes.' },
       { question: 'Is the rate different for Inner Harbor versus a Baltimore neighborhood?', answer: 'Rarely in a meaningful way — the trip is short enough that most Baltimore neighborhoods fall within the same vehicle-class rate. Call for your specific address if you want it confirmed before booking.' },
       { question: 'Do you charge more during Orioles or Ravens games?', answer: 'No surge pricing, ever. Game days can add drive time, so flag your trip when booking so your chauffeur builds in the right buffer — the flat rate itself does not change.' },
-      { question: 'Is it cheaper to book a Sprinter van for a group than multiple sedans?', answer: 'Often, yes, on a per-person basis. A Sprinter van seats up to 14, which usually beats booking several separate sedans or SUVs for a group arriving on the same flight.' },
+      { question: 'Is it cheaper to book a Sprinter van for a group than multiple sedans?', answer: 'Often, yes, on a per-person basis. A Sprinter van seats up to 13, which usually beats booking several separate sedans or SUVs for a group arriving on the same flight.' },
     ],
     relatedPosts: [],
     relatedLinks: [
@@ -2282,7 +2282,7 @@ Before calling anyone, write down the day as it will actually happen: getting-re
 Most weddings need more than one vehicle type:
 
 - A **sedan or small SUV** for the couple, especially for a private getaway car at the end of the night.
-- A **Sprinter van (up to 14 passengers)** for the wedding party moving between getting-ready, ceremony and photo locations together.
+- A **Sprinter van (up to 13 passengers)** for the wedding party moving between getting-ready, ceremony and photo locations together.
 - **Hotel-block guest shuttles**, sized to the group staying at your host hotel, running on a scheduled loop rather than individual pickups.
 
 Oversizing is a minor cost; undersizing means someone is left finding their own way to the reception.

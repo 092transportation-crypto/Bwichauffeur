@@ -16,7 +16,8 @@ const Fleet = () => {
       passengers: '3',
       luggage: '2',
       description:
-        'Perfect for solo executives and business travelers. Ideal for airport transfers and corporate travel. Mercedes E-Class or similar.'
+        'Our everyday choice for a solo traveler or a pair heading to BWI from Columbia, Laurel or downtown Baltimore — quiet, polished and right for a client meeting. Mercedes E-Class or similar.',
+      alt: 'Black Mercedes-Benz E-Class sedan, front three-quarter view'
     },
     {
       slug: 'first-class-sedan',
@@ -26,7 +27,8 @@ const Fleet = () => {
       passengers: '3',
       luggage: '2',
       description:
-        'The pinnacle of sedan luxury for discerning travelers who accept nothing less. BMW 7 Series, Mercedes S-Class or similar.'
+        'Our top sedan for executive BWI arrivals, Annapolis board dinners and VIP guests who want the most refined ride on the I-295 corridor. BMW 7 Series, Mercedes S-Class or similar.',
+      alt: 'Black BMW 7 Series sedan parked outside a hotel entrance at dusk'
     },
     {
       slug: 'midsize-suv',
@@ -36,27 +38,30 @@ const Fleet = () => {
       passengers: '3',
       luggage: '4',
       description:
-        'The perfect balance of comfort and practicality for families and travelers with extra luggage. Lincoln Nautilus or similar.'
+        'Extra cargo room without moving up to a full-size SUV — a good fit for a family flying out of BWI from Ellicott City or Glen Burnie with a few checked bags. Lincoln Nautilus or similar.',
+      alt: 'Dark gray Lincoln Nautilus midsize SUV, front three-quarter view'
     },
     {
       slug: 'luxury-suv',
       category: 'Luxury SUV',
-      name: 'GMC Yukon XL Denali 2023+ or similar',
-      image: '/images/chevy-suburban.webp',
+      name: 'Chevrolet Suburban 2023+ or similar',
+      image: '/fleet/chevrolet-suburban.webp',
       passengers: '5',
       luggage: '5',
       description:
-        'Maximum space without compromising luxury. Ideal for larger groups and extended journeys. GMC Yukon XL Denali or similar.'
+        'A full-size SUV with room for five riders and their luggage, popular for BWI pickups after long trips and for longer drives to DC, Northern Virginia or the Eastern Shore. Chevrolet Suburban or similar.',
+      alt: 'Black Chevrolet Suburban full-size SUV, front three-quarter view'
     },
     {
       slug: 'premium-suv',
       category: 'Premium SUV',
       name: 'Lincoln Navigator 2026+ or similar',
-      image: '/images/cadillac-escalade.webp',
+      image: '/images/lincoln-navigator.webp',
       passengers: '6',
       luggage: '5',
       description:
-        "America's premier luxury SUV with commanding presence. Lincoln Navigator or similar."
+        'Our flagship SUV for six riders, booked for executive arrivals at BWI, wedding parties in Annapolis and anyone who wants a bigger cabin with first-class finish. Lincoln Navigator or similar.',
+      alt: 'Black Lincoln Navigator full-size SUV, front three-quarter view'
     },
     {
       slug: 'sprinter-shuttle',
@@ -66,7 +71,8 @@ const Fleet = () => {
       passengers: '13',
       luggage: '13',
       description:
-        'Comfortable group transportation for airport runs, corporate events, and group outings. Mercedes Sprinter or similar.'
+        'Keeps a whole group and its bags in one vehicle — team arrivals at BWI, conference shuttles to Baltimore hotels and family trips from Howard and Anne Arundel counties. Mercedes Sprinter or similar.',
+      alt: 'Interior of a Mercedes Sprinter shuttle van showing rows of gray passenger seats'
     },
     {
       slug: 'sprinter-executive',
@@ -76,7 +82,8 @@ const Fleet = () => {
       passengers: '13',
       luggage: '13',
       description:
-        'Premium executive van with upgraded interior, mood lighting, and luxury amenities. Perfect for corporate groups, weddings, proms, and special occasions that deserve a grand entrance. Mercedes Sprinter or similar.'
+        'A Sprinter with an upgraded executive cabin and mood lighting, booked for corporate groups, Baltimore and Annapolis weddings, proms and nights out where the ride is part of the event. Mercedes Sprinter or similar.',
+      alt: 'Front view of a black Mercedes-Benz Sprinter executive van'
     }
   ];
 
@@ -128,7 +135,7 @@ const Fleet = () => {
                   {/* Actual image (sits on top of placeholder) */}
                   <img
                     src={vehicle.image}
-                    alt={`${vehicle.name} — ${vehicle.category} for BWI airport car service and Baltimore black car service, seats ${vehicle.passengers}`}
+                    alt={vehicle.alt}
                     loading="lazy"
                     decoding="async"
                     width="800"

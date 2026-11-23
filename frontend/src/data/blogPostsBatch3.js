@@ -36,7 +36,7 @@ Not every trip needs the same car, and matching vehicle to purpose is where firs
 - **Sedan (Mercedes E-Class, BMW 7 Series)** — best for 1–3 travelers with standard luggage; the default choice for a solo business trip or a couple
 - **Luxury sedan (Mercedes S-Class)** — for VIP arrivals, client pickups, or anyone who wants the extra legroom and presentation
 - **SUV (Lincoln Navigator, Chevrolet Suburban)** — 4–6 passengers with golf clubs, extra bags, or car seats; also the right call for uneven road conditions during winter weather
-- **Sprinter van (up to 14 passengers)** — wedding parties, sports teams, conference groups, and family reunions arriving on the same or staggered flights
+- **Sprinter van (up to 13 passengers)** — wedding parties, sports teams, conference groups, and family reunions arriving on the same or staggered flights
 
 If you're unsure, call and describe your group and luggage — a dispatcher who books BWI runs daily will steer you to the right size faster than any online calculator. You can browse the full lineup on our [luxury fleet page](/luxury-fleet).
 
@@ -70,7 +70,7 @@ Once you're in the vehicle, the experience is intentionally low-key: bottled wat
 
 ## Ready to Book
 
-BWI Chauffeur has run flat-rate limo service out of BWI Marshall since 2014, with a fleet ranging from executive sedans to 14-passenger Sprinters and chauffeurs who know the lower-level curb, the Concourse E international arrivals process, and every Maryland exit off I-295 by heart. [Reserve your BWI airport transfer online](/booking) or call **(877) 609-1919** anytime — we run 24/7, including the 4 a.m. departures nobody else wants to staff.
+BWI Chauffeur has run flat-rate limo service out of BWI Marshall since 2014, with a fleet ranging from executive sedans to 13-passenger Sprinters and chauffeurs who know the lower-level curb, the Concourse E international arrivals process, and every Maryland exit off I-295 by heart. [Reserve your BWI airport transfer online](/booking) or call **(877) 609-1919** anytime — we run 24/7, including the 4 a.m. departures nobody else wants to staff.
     `,
     faqs: [
       {
@@ -128,7 +128,7 @@ If transportation is part of a wedding, a Naval Academy Commissioning Week, or a
 
 ### Large Groups and Multi-Vehicle Bookings
 
-Sprinter vans and multi-car convoys — for corporate roadshows, sports teams, or family reunions — have less flexible inventory than single sedans. If your trip needs more than one vehicle, or a 14-passenger van specifically, book at least a week ahead; two weeks is safer during graduation season or conference weeks downtown.
+Sprinter vans and multi-car convoys — for corporate roadshows, sports teams, or family reunions — have less flexible inventory than single sedans. If your trip needs more than one vehicle, or a 13-passenger van specifically, book at least a week ahead; two weeks is safer during graduation season or conference weeks downtown.
 
 ## When Same-Day or Last-Minute Booking Still Works
 
@@ -319,7 +319,7 @@ Wedding transportation rarely means one car. A typical Maryland wedding uses som
 
 - **A luxury sedan (Mercedes S-Class)** for the couple's getaway car or the bride's arrival
 - **An SUV (Lincoln Navigator or Suburban)** for the wedding party or immediate family
-- **A Sprinter van (up to 14 passengers)** for the full bridal party or as a guest shuttle between a hotel block and the venue
+- **A Sprinter van (up to 13 passengers)** for the full bridal party or as a guest shuttle between a hotel block and the venue
 
 Guest shuttles deserve special attention if your venue has limited parking or you want to keep guests from driving after an open bar — a single Sprinter running a loop between hotel and venue every 30–45 minutes solves both problems at once. Browse vehicle options on our [luxury fleet page](/luxury-fleet) before finalizing your count.
 
@@ -618,7 +618,7 @@ A dispatcher or the online booking form will walk you through vehicle options ba
 - **Sedan** (Mercedes E-Class, BMW 7 Series) for 1–3 passengers and standard luggage
 - **Luxury sedan** (Mercedes S-Class) for VIP or client-facing trips
 - **SUV** (Lincoln Navigator, Chevrolet Suburban) for 4–6 passengers or extra cargo
-- **Sprinter van** (up to 14 passengers) for groups, wedding parties, or team travel
+- **Sprinter van** (up to 13 passengers) for groups, wedding parties, or team travel
 
 If you're unsure, describe your group size and occasion — the [full fleet page](/luxury-fleet) shows every option, but a quick call gets you a specific recommendation faster than browsing alone.
 
@@ -666,7 +666,7 @@ Ask about the cancellation policy before you need it, not after. Most licensed o
 
 ## Payment and Receipts
 
-Most bookings are paid by credit card, either at the time of booking or charged after service is completed, with a receipt sent by email automatically. Corporate travelers can typically set up monthly invoicing instead of a card charge per trip — worth asking about directly if you expect to book more than a handful of trips a year through the same company. Keep your booking confirmation and receipt together if you're expensing the trip; a clean, itemized receipt with the date, route, and price makes expense reporting straightforward rather than something you have to reconstruct from memory later.
+Most bookings are paid by credit card, charged once the reservation and rate are confirmed with you, with a receipt sent by email automatically. Corporate travelers can typically set up monthly invoicing instead of a card charge per trip — worth asking about directly if you expect to book more than a handful of trips a year through the same company. Keep your booking confirmation and receipt together if you're expensing the trip; a clean, itemized receipt with the date, route, and price makes expense reporting straightforward rather than something you have to reconstruct from memory later.
 
 ## Booking Online vs. Calling Directly
 
@@ -722,13 +722,13 @@ Booking a car for one or two people is straightforward — pick a sedan, confirm
 
 ## Step One: Count Passengers AND Luggage Separately
 
-The single most common group-booking mistake is sizing the vehicle to passenger count alone. A Sprinter van rated for 14 passengers doesn't comfortably fit 14 people and 14 full-size suitcases plus carry-ons — cargo space competes with seating space. When you request a quote, give an honest luggage count (checked bags, carry-ons, golf clubs, equipment cases) alongside passenger count, and let the dispatcher recommend vehicle size rather than assuming the passenger number alone determines it.
+The single most common group-booking mistake is sizing the vehicle to passenger count alone. A Sprinter van rated for 13 passengers doesn't comfortably fit 13 people and 14 full-size suitcases plus carry-ons — cargo space competes with seating space. When you request a quote, give an honest luggage count (checked bags, carry-ons, golf clubs, equipment cases) alongside passenger count, and let the dispatcher recommend vehicle size rather than assuming the passenger number alone determines it.
 
 ## Vehicle Options by Group Size
 
 - **4–6 passengers, standard luggage:** a Lincoln Navigator or Chevrolet Suburban handles this comfortably with room for bags
 - **7–10 passengers:** typically requires a Sprinter van, even though passenger count alone might suggest an SUV would do — legroom and cargo space run out faster than seat count implies
-- **11–14 passengers:** a full-size Mercedes Sprinter van, the largest single vehicle in most Maryland fleets
+- **11–13 passengers:** a full-size Mercedes Sprinter van, the largest single vehicle in most Maryland fleets
 - **15+ passengers:** requires splitting across two vehicles — plan for this explicitly rather than trying to force one van to overcapacity
 
 ## Staggered Flight Arrivals

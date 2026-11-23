@@ -26,7 +26,7 @@ const servicesFaqs = [
   },
   {
     q: 'What vehicles can I choose from?',
-    a: 'Sedans include the Mercedes E-Class, S-Class, and BMW 7 Series. SUVs include the Lincoln Navigator and Chevrolet Suburban. Mercedes Sprinter vans fit up to 14 passengers.',
+    a: 'Sedans include the Mercedes E-Class, S-Class, and BMW 7 Series. SUVs include the Lincoln Navigator and Chevrolet Suburban. Mercedes Sprinter vans fit up to 13 passengers.',
   },
   {
     q: 'Do you serve DCA and Dulles in addition to BWI?',
@@ -151,7 +151,7 @@ const ServicesPage = () => {
 
           <h2 className="text-2xl font-bold text-[#D4AF37] mt-8 mb-4">Group Transportation Service</h2>
           <p>
-            Planning travel for a group? Our Mercedes Sprinter vans fit up to 14 passengers in comfort. They are perfect for corporate retreats, family gatherings, wedding parties, and sporting events. Every van has climate control, entertainment systems, and plenty of luggage space.
+            Planning travel for a group? Our Mercedes Sprinter vans fit up to 13 passengers in comfort. They are perfect for corporate retreats, family gatherings, wedding parties, and sporting events. Every van has climate control, entertainment systems, and plenty of luggage space.
           </p>
 
           <h2 className="text-2xl font-bold text-[#D4AF37] mt-8 mb-4">Wedding Transportation Service</h2>

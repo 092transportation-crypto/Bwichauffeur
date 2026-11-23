@@ -10,27 +10,27 @@ const HomeFAQ = () => {
     {
       question: 'How much does BWI airport car service cost?',
       answer:
-        'Rates are flat and quoted by vehicle class and distance — the price includes fuel, tolls, flight tracking, and the chauffeur, with no surge pricing and no overnight fees. Request a quote online or call 877-609-1919 for an exact all-inclusive rate for your address.'
+        'Every BWI transfer is quoted as a flat rate based on your vehicle class and the distance to or from the airport. That rate covers fuel, tolls, flight tracking and your chauffeur, with no surge pricing and no overnight fees. Request a quote online or call 877-609-1919 for the exact price from your address.'
     },
     {
       question: 'How far in advance should I book?',
       answer:
-        'Book by the night before at the latest — earlier for pre-dawn departures, holidays, and event weekends when vehicles sell out. We accommodate same-day and last-minute requests whenever a vehicle is available, and our phone line answers 24/7.'
+        'Reserve your BWI ride no later than the evening before you travel. For early-morning flights out of BWI, holiday travel and busy event weekends in Baltimore, book further ahead because vehicles fill up. Same-day requests are welcome when a car is free, and our dispatch line answers 24/7 at 877-609-1919.'
     },
     {
       question: 'Do you track flights?',
       answer:
-        'Yes. Every airport pickup includes real-time flight tracking with complimentary wait time built in. If your flight lands early or hours late, your chauffeur adjusts automatically — you never need to call from the tarmac.'
+        'Yes. We follow your flight in real time from departure to touchdown at BWI, so your chauffeur arrives for the actual landing instead of the time printed on your ticket. An early arrival or a long delay is handled on our end without a phone call from you. Pickups also include 45 minutes of free waiting time for domestic flights and 60 minutes for international flights.'
     },
     {
       question: 'What vehicles do you offer?',
       answer:
-        'Late-model Mercedes-Benz E-Class and S-Class sedans, BMW 7 Series, Lincoln Navigator and Chevrolet Suburban SUVs, and 14-passenger Mercedes Sprinter vans for groups. Every vehicle is detailed before your trip and driven by a professional, background-checked chauffeur.'
+        'Our sedans are late-model Mercedes-Benz E-Class and S-Class and BMW 7 Series cars. For more room we run Lincoln Navigator and Chevrolet Suburban SUVs, and Mercedes Sprinter vans carry larger groups. Each vehicle is detailed before your trip and driven by a professional, background-checked chauffeur.'
     },
     {
       question: 'Do you serve DCA and IAD airports too?',
       answer:
-        'Yes. In addition to BWI Marshall, we run flat-rate, flight-tracked transfers to and from Reagan National (DCA), Washington Dulles (IAD), and Philadelphia International (PHL) from anywhere in Maryland, DC, Virginia, and Delaware.'
+        'Yes. BWI Marshall is our home airport, but we also run flat-rate, flight-tracked transfers to and from Reagan National (DCA), Washington Dulles (IAD) and Philadelphia International (PHL). Pickups can start anywhere in Maryland, DC, Virginia or Delaware.'
     },
     {
       question: 'Do you offer corporate accounts for frequent business travel?',
@@ -40,22 +40,22 @@ const HomeFAQ = () => {
     {
       question: 'Can I book an hourly, as-directed chauffeur instead of a one-way trip?',
       answer:
-        'Yes. Hourly as-directed service keeps the same chauffeur and vehicle with you for a multi-stop day — roadshows, wedding timelines, campus tours, or a night out with several destinations — billed hourly with a set minimum.'
+        'Yes. Hourly, as-directed service keeps the same chauffeur and vehicle with you for a multi-stop day, such as a roadshow, a wedding timeline, campus tours or a night out with several stops. It is billed by the hour with a three- to four-hour minimum.'
     },
     {
       question: 'Do you serve Northern Virginia locations like Tysons Corner and Reston?',
       answer:
-        'Yes. Beyond Maryland, Washington DC and Delaware, we regularly serve Northern Virginia business hubs including Tysons Corner and Reston, both of which sit close to Dulles and Reagan National airports.'
+        'Yes. Along with Maryland, Washington DC and Delaware, we regularly drive to Northern Virginia business hubs such as Tysons Corner and Reston. Both sit close to Dulles and Reagan National, so they pair easily with an airport transfer.'
     },
     {
       question: 'Which Maryland cities do you serve most often?',
       answer:
-        'Baltimore, Annapolis, Columbia, Bethesda, Rockville and Silver Spring are our highest-volume cities, but our chauffeurs cover all 23 Maryland counties plus Baltimore City. See our service areas page for your specific town.'
+        'Baltimore, Annapolis, Columbia, Bethesda, Rockville and Silver Spring are our busiest cities, and we also serve Laurel, Ellicott City and Glen Burnie, all a short drive from BWI. Our chauffeurs cover all 23 Maryland counties plus Baltimore City. See our service areas page for your specific town.'
     },
     {
       question: 'What is your cancellation policy?',
       answer:
-        'Sedan and SUV reservations cancel free of charge up to 3 hours before pickup. Sprinter vans, limousines and special-event bookings cancel free of charge up to 12 hours before pickup.'
+        'You can cancel a sedan or SUV ride at no charge as long as you do it at least 3 hours before pickup. For Sprinter vans, limousines and special-event bookings, free cancellation runs until 12 hours before pickup. Call 877-609-1919 or reply to your confirmation to cancel.'
     }
   ];
 

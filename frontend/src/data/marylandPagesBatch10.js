@@ -11,8 +11,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -70,7 +70,7 @@ export const MARYLAND_BATCH10 = [
       { q: "How far is SECU Arena from BWI Airport?", a: "About 17 miles, typically 25 to 35 minutes depending on traffic. We run flat-rate, flight-tracked transfers for commencement and game-weekend travel." },
       { q: "Is parking difficult at SECU Arena on game nights?", a: "Yes, especially for a sellout or rivalry game and for commencement ceremonies, when the arena's own lot and nearby campus garages fill quickly. A pre-arranged drop-off and pickup avoids the search entirely." },
       { q: "Do you provide transportation for Towson University commencement?", a: "Yes. We regularly handle both airport transfers for out-of-town families and arena drop-off and pickup timed to the ceremony's schedule." },
-      { q: "Can you pick up a large family group after a game or ceremony?", a: "Yes. A 14-passenger Sprinter van keeps a larger family or group together for the pickup rather than splitting across multiple vehicles." },
+      { q: "Can you pick up a large family group after a game or ceremony?", a: "Yes. A 13-passenger Sprinter van keeps a larger family or group together for the pickup rather than splitting across multiple vehicles." },
       { q: "Do you charge more for a sold-out event night?", a: "No. Our flat rates do not change based on event demand, unlike rideshare pricing near a packed arena." },
     ],
     related: [
@@ -138,7 +138,7 @@ export const MARYLAND_BATCH10 = [
       { q: "How far is Nationals Park from BWI Airport?", a: "About 35 miles, typically 40 to 60 minutes depending on traffic and the time of day. We run flat-rate, flight-tracked transfers for game-day travel from BWI." },
       { q: "Is it hard to find a rideshare pickup after a Nationals game?", a: "Yes. The designated rideshare zone is often a long, crowded walk from most seating sections after a game. A chauffeured pickup is staged at a known location away from that crowd." },
       { q: "Do you provide transportation for corporate suites at Nationals Park?", a: "Yes. This is a regular booking for our Maryland and DC-area corporate clients entertaining visiting clients, with a pickup timed to the actual end of the game." },
-      { q: "Can you pick up a larger group after the game?", a: "Yes. A 14-passenger Sprinter van keeps a corporate group or larger party together rather than splitting across multiple rideshare vehicles in a crowded post-game lot." },
+      { q: "Can you pick up a larger group after the game?", a: "Yes. A 13-passenger Sprinter van keeps a corporate group or larger party together rather than splitting across multiple rideshare vehicles in a crowded post-game lot." },
       { q: "Do your rates increase for a sellout game or extra innings?", a: "No. Our flat rates do not change based on attendance or how long the game runs, unlike rideshare surge pricing near a packed stadium." },
     ],
     related: [
@@ -609,7 +609,7 @@ export const MARYLAND_BATCH10 = [
     ],
     highlights: [
       "Chauffeurs who know downtown Bethesda's valet and parking-garage patterns",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Hotel-block guest shuttles for Bethesda's dense cluster of downtown hotels",
       "Itineraries built around getting-ready pickups and every stop after it",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
@@ -641,7 +641,7 @@ export const MARYLAND_BATCH10 = [
       { q: "Is parking really a problem for a Bethesda wedding?", a: "Yes, particularly during peak hours near the Bethesda Row corridor. A chauffeur who already knows the garages and loading zones avoids the time lost circling for a spot." },
       { q: "Can you run a hotel-block shuttle for out-of-town guests?", a: "Yes. We coordinate a scheduled shuttle loop between your host hotel and the venue directly with your planner's timeline." },
       { q: "Do you serve ceremonies or receptions outside Bethesda itself?", a: "Yes. Many Bethesda-based weddings use a nearby Rockville, Chevy Chase or North Bethesda venue, and we run that connection as part of one coordinated reservation." },
-      { q: "What vehicles are available for a Bethesda wedding?", a: "Sedans and SUVs for the couple, a 14-passenger Sprinter van for the wedding party, and a stretch limousine for the getaway car, all under one reservation." },
+      { q: "What vehicles are available for a Bethesda wedding?", a: "Sedans and SUVs for the couple, a 13-passenger Sprinter van for the wedding party, and a stretch limousine for the getaway car, all under one reservation." },
     ],
     related: [
       { label: "Bethesda Corporate Car Service", to: "/bethesda-corporate-car-service" },
@@ -677,7 +677,7 @@ export const MARYLAND_BATCH10 = [
     ],
     highlights: [
       "Chauffeurs who have worked Glenview Mansion and Rockville Town Center before",
-      "Sedans, SUVs, 14-passenger Sprinter vans and stretch limousines under one reservation",
+      "Sedans, SUVs, 13-passenger Sprinter vans and stretch limousines under one reservation",
       "Itineraries built around getting-ready pickups, ceremony and reception timing",
       "Hotel-block guest shuttles coordinated with your planner's timeline",
       "Flat-rate or hourly pricing, confirmed before you book — no surge, no meter",
@@ -709,7 +709,7 @@ export const MARYLAND_BATCH10 = [
       { q: "Do you know Glenview Mansion specifically?", a: "Yes. Our chauffeurs regularly work Glenview Mansion's gardens for ceremonies and portraits and know the site's layout and parking considerations." },
       { q: "Can you run a hotel-block shuttle for guests staying in Rockville Town Center?", a: "Yes. We coordinate a scheduled shuttle loop between your host hotel and the venue directly with your planner's timeline." },
       { q: "Do you serve ceremonies or receptions outside Rockville itself?", a: "Yes. Many Rockville-area weddings split the day with a nearby Bethesda, Gaithersburg or North Bethesda venue, and we run that connection as part of one coordinated reservation." },
-      { q: "What vehicles are available for a Rockville wedding?", a: "Sedans and SUVs for the couple, a 14-passenger Sprinter van for the wedding party, and a stretch limousine for the getaway car, all under one reservation." },
+      { q: "What vehicles are available for a Rockville wedding?", a: "Sedans and SUVs for the couple, a 13-passenger Sprinter van for the wedding party, and a stretch limousine for the getaway car, all under one reservation." },
     ],
     related: [
       { label: "Rockville Corporate Car Service", to: "/rockville-corporate-car-service" },

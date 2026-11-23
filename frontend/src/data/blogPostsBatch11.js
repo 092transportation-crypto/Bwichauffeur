@@ -154,7 +154,7 @@ It is a fair, direct question to ask any car service before booking: "Do you own
 
 ### Our Fleet, Specifically
 
-BWI Chauffeur owns and maintains its own fleet — Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Nautilus midsize SUVs, Lincoln Navigator and GMC Yukon XL Denali premium SUVs, Chevrolet Suburban luxury SUVs, Mercedes Sprinter vans, and stretch limousines — and employs its own chauffeurs, who are licensed and background-checked. We have operated this way since 2014 under Maryland PSC Carrier No. 6325, from our own office at 9836 Lyon Ave, Laurel, MD 20723.
+BWI Chauffeur owns and maintains its own fleet — Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Nautilus midsize SUVs, Lincoln Navigator premium SUVs, Chevrolet Suburban luxury SUVs, Mercedes Sprinter vans, and stretch limousines — and employs its own chauffeurs, who are licensed and background-checked. We have operated this way since 2014 under Maryland PSC Carrier No. 6325, from our own office at 9836 Lyon Ave, Laurel, MD 20723.
 
 ### What That Means for a Backup Plan
 
@@ -247,7 +247,7 @@ If your reserved vehicle becomes unavailable due to a mechanical issue, a schedu
 
 ### Why a Real Fleet Makes This Easier to Honor
 
-This promise is only as good as the fleet behind it. A company with six vehicles across the sedan, SUV, and van classes has real options if one specific unit is out of service on a given day. A company with two cars total has, at best, one backup — and at worst, none, which is exactly the scenario where "or similar" quietly becomes "whatever we can scrape together." Our fleet spans Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Nautilus midsize SUVs, Lincoln Navigator and GMC Yukon XL Denali premium SUVs, Chevrolet Suburban luxury SUVs, Mercedes Sprinter vans, and stretch limousines — enough depth in every class to make a substitution a non-event rather than a scramble.
+This promise is only as good as the fleet behind it. A company with six vehicles across the sedan, SUV, and van classes has real options if one specific unit is out of service on a given day. A company with two cars total has, at best, one backup — and at worst, none, which is exactly the scenario where "or similar" quietly becomes "whatever we can scrape together." Our fleet spans Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Nautilus midsize SUVs, Lincoln Navigator premium SUVs, Chevrolet Suburban luxury SUVs, Mercedes Sprinter vans, and stretch limousines — enough depth in every class to make a substitution a non-event rather than a scramble.
 
 ### Requesting a Specific Make or Model
 
@@ -461,7 +461,7 @@ The I-95 corridor toward Philadelphia and the routes toward the Delaware beaches
 
 ### Groups Splitting a Long Drive Together
 
-For a group heading to the same destination — a shared beach house, a group trip to Philadelphia — one larger vehicle covering everyone is usually both cheaper and more pleasant than multiple personal cars making the same drive separately. A Mercedes Sprinter van keeps a group of up to 14 together for the entire trip, arriving and later departing together rather than splitting into a caravan of separate vehicles trying to stay within sight of each other on the highway.
+For a group heading to the same destination — a shared beach house, a group trip to Philadelphia — one larger vehicle covering everyone is usually both cheaper and more pleasant than multiple personal cars making the same drive separately. A Mercedes Sprinter van keeps a group of up to 13 together for the entire trip, arriving and later departing together rather than splitting into a caravan of separate vehicles trying to stay within sight of each other on the highway.
 
 ### What Happens if Plans Change the Day Of
 
@@ -566,7 +566,7 @@ Pick the vehicle by headcount, and leave a seat or two of room if friends might 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** up to three passengers.
 - **Lincoln Nautilus:** up to three passengers.
-- **GMC Yukon XL Denali:** up to five passengers. See our [Luxury SUV](/fleet/luxury-suv) page.
+- **Chevrolet Suburban:** up to five passengers. See our [Luxury SUV](/fleet/luxury-suv) page.
 - **Lincoln Navigator:** up to six passengers. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** up to thirteen passengers, for a full reunion group or a class get-together. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
@@ -598,7 +598,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us your group size, w
       },
       {
         question: 'What vehicle fits a reunion group?',
-        answer: 'A Mercedes Sprinter carries up to thirteen passengers. A GMC Yukon XL Denali seats five and a Lincoln Navigator seats six. Sedans and the Lincoln Nautilus seat three.',
+        answer: 'A Mercedes Sprinter carries up to thirteen passengers. A Chevrolet Suburban seats five and a Lincoln Navigator seats six. Sedans and the Lincoln Nautilus seat three.',
       },
       {
         question: 'What is the cancellation policy?',
@@ -661,7 +661,7 @@ If grandchildren are coming along, we provide car seats on request. Our [car sea
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** up to three passengers, a comfortable choice for one or two grandparents.
 - **Lincoln Nautilus:** up to three passengers.
-- **GMC Yukon XL Denali:** up to five passengers, with room for dishes, bags and a folding walker.
+- **Chevrolet Suburban:** up to five passengers, with room for dishes, bags and a folding walker.
 - **Lincoln Navigator:** up to six passengers.
 - **Mercedes Sprinter:** up to thirteen passengers, for an extended family traveling together. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
@@ -756,7 +756,7 @@ Holiday shopping takes up space, so choose the vehicle with the haul in mind as 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** up to three passengers, best for a small group with modest bags.
 - **Lincoln Nautilus:** up to three passengers, with more cargo room than a sedan.
-- **GMC Yukon XL Denali:** up to five passengers, with a large cargo area behind the third row. See our [Luxury SUV](/fleet/luxury-suv) page.
+- **Chevrolet Suburban:** up to five passengers, with a large cargo area behind the third row. See our [Luxury SUV](/fleet/luxury-suv) page.
 - **Lincoln Navigator:** up to six passengers. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** up to thirteen passengers, for a family group or friends' shopping tradition. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
@@ -794,7 +794,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us your group size, t
       },
       {
         question: 'Which vehicle has the most room for bags?',
-        answer: 'The GMC Yukon XL Denali and Lincoln Navigator have the most cargo space of our SUVs. A Mercedes Sprinter suits larger groups of up to thirteen passengers.',
+        answer: 'The Chevrolet Suburban and Lincoln Navigator have the most cargo space of our SUVs. A Mercedes Sprinter suits larger groups of up to thirteen passengers.',
       },
       {
         question: 'Do you know the Black Friday store hours?',

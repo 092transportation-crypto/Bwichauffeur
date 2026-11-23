@@ -5,7 +5,7 @@ import { Camera } from 'lucide-react';
 const photos = [
   {
     src: '/images/gallery/fleet-downtown-baltimore.webp',
-    alt: 'BMW 7 Series and Lincoln Navigator L chauffeur vehicles staged curbside in downtown Baltimore',
+    alt: 'Black BMW 7 Series sedan parked curbside ahead of a line of black SUVs in downtown Baltimore',
     caption: 'Executive fleet staged in downtown Baltimore',
     wide: true
   },
@@ -15,18 +15,18 @@ const photos = [
     caption: 'S-Class night pickup at a BWI airport hotel'
   },
   {
-    src: '/images/gallery/escalade-harbor-east.webp',
-    alt: 'Black Lincoln Navigator L parked at Harbor East on the Baltimore waterfront',
-    caption: 'Navigator L at Harbor East, Baltimore'
+    src: '/images/mercedes-sprinter.webp',
+    alt: 'Front view of a black Mercedes-Benz Sprinter executive van parked in a lot lined with trees',
+    caption: 'Sprinter Executive ready for a group pickup'
   },
   {
     src: '/images/gallery/yukon-denali-washington-dc.webp',
-    alt: 'Black luxury SUV parked curbside on a tree-lined street in downtown Washington, DC',
+    alt: 'Black GMC Yukon Denali parked curbside on a tree-lined street in downtown Washington, DC',
     caption: 'Luxury SUV curbside in Washington, DC'
   },
   {
     src: '/images/gallery/mercedes-s-class-morning-pickup.webp',
-    alt: 'Mercedes-Benz S-Class arriving for a morning pickup outside a country bakery',
+    alt: 'Black Mercedes-Benz S-Class parked outside a small white storefront on a sunny morning',
     caption: 'S-Class ready for a morning pickup'
   },
   {

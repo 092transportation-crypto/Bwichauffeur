@@ -16,7 +16,7 @@ const concertFaqs = [
   },
   {
     q: 'Can you handle a group going to a concert together?',
-    a: 'Yes. Our Mercedes Sprinter vans seat up to 14 passengers, and we can run multiple vehicles for larger parties. Everyone leaves together, arrives together, and nobody has to be the designated driver.',
+    a: 'Yes. Our Mercedes Sprinter vans seat up to 13 passengers, and we can run multiple vehicles for larger parties. Everyone leaves together, arrives together, and nobody has to be the designated driver.',
   },
   {
     q: 'How far in advance should I book concert transportation?',
@@ -145,10 +145,6 @@ const ConcertTransportationPage = () => {
           name="description"
           content="Luxury concert and event transportation across Baltimore, DC, and Virginia. CFG Bank Arena, Merriweather, Capital One Arena, Jiffy Lube Live. 877-609-1919."
         />
-        <meta
-          name="keywords"
-          content="concert transportation Baltimore, event limo service, CFG Bank Arena limo, Merriweather Post Pavilion transportation, Capital One Arena car service, Jiffy Lube Live limo, M&T Bank Stadium transportation, Camden Yards limo, concert car service DC"
-        />
         <link rel="canonical" href="https://www.bwichauffeur.com/concert-transportation" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -194,7 +190,7 @@ const ConcertTransportationPage = () => {
           <div className="absolute inset-0">
             <img
               src="/images/stock/pexels-1540406.webp"
-              alt="BWI Concert and Event Transportation - Luxury Chauffeur Service to Baltimore, Washington DC and Virginia Concert Venues"
+              alt="Concert crowd with raised hands under red stage lights and fireworks"
               loading="eager"
               fetchpriority="high"
               decoding="async"
@@ -358,7 +354,7 @@ const ConcertTransportationPage = () => {
                 {
                   icon: Users,
                   title: 'Whole-Group Rides',
-                  description: 'Sedans for date night, Navigators for friends, Sprinter vans for up to 14. Everyone rides together.',
+                  description: 'Sedans for date night, Navigators for friends, Sprinter vans for up to 13. Everyone rides together.',
                 },
                 {
                   icon: Shield,

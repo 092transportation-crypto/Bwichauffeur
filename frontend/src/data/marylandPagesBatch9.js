@@ -7,8 +7,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -31,7 +31,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Annapolis weddings move between a tight cluster of historic venues — City Dock, the brick streets around the Maryland State House, the Naval Academy's Chapel and Herndon Monument lawns, and waterfront reception halls on Spa Creek and the Severn River — all within a few blocks of each other but almost impossible to park near on a Saturday in peak season. BWI Chauffeur runs Annapolis wedding transportation built around that geography: a chauffeur who stages near the getting-ready suite, not a rideshare that has to find street parking twice.",
-      "We regularly serve the Historic Inns of Annapolis downtown and the Chesapeake Bay Beach Club across the Bay Bridge in Stevensville for couples splitting the ceremony and reception between the two shores. A 14-passenger Sprinter keeps a wedding party together for photos at City Dock and the Naval Academy seawall without a second car hunting for a spot on Prince George Street.",
+      "We regularly serve the Historic Inns of Annapolis downtown and the Chesapeake Bay Beach Club across the Bay Bridge in Stevensville for couples splitting the ceremony and reception between the two shores. A 13-passenger Sprinter keeps a wedding party together for photos at City Dock and the Naval Academy seawall without a second car hunting for a spot on Prince George Street.",
     ],
     highlights: [
       "Chauffeurs who know City Dock, Prince George Street and the Naval Academy's event-day traffic pattern",
@@ -97,7 +97,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Columbia's village layout — Wilde Lake, Harper's Choice, Long Reach, Owen Brown, River Hill and the rest — means a wedding day often moves between a village center, a lakefront ceremony spot near Lake Kittamaqundi, and a reception venue that could be anywhere from Town Center to neighboring Savage. BWI Chauffeur runs that kind of multi-stop day regularly, with a chauffeur who already knows which village road connects to which without a GPS detour.",
-      "We frequently serve receptions at the Historic Savage Mill complex just south of Columbia and lakefront event spaces near Lake Kittamaqundi and Symphony Woods, and a 14-passenger Sprinter keeps a wedding party together for portraits at Merriweather Park without splitting into two cars.",
+      "We frequently serve receptions at the Historic Savage Mill complex just south of Columbia and lakefront event spaces near Lake Kittamaqundi and Symphony Woods, and a 13-passenger Sprinter keeps a wedding party together for portraits at Merriweather Park without splitting into two cars.",
     ],
     highlights: [
       "Chauffeurs who know Columbia's village roads — Wilde Lake, Harper's Choice, Owen Brown, River Hill and the rest",
@@ -163,7 +163,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Towson's wedding calendar runs through its hotel ballrooms — the Sheraton Baltimore North and the properties along York Road and Towsontown Boulevard — with a steady stream of couples also booking photos on the grounds at Hampton National Historic Site, the 18th-century Ridgely family estate a short drive from downtown Towson. BWI Chauffeur serves both halves of that day: the hotel block and the photo stop.",
-      "A 14-passenger Sprinter keeps a wedding party together for a Hampton grounds photo session and the drive back to a Towson reception, and we coordinate guest shuttles for hotel blocks so nobody is left waiting at a ballroom entrance after midnight.",
+      "A 13-passenger Sprinter keeps a wedding party together for a Hampton grounds photo session and the drive back to a Towson reception, and we coordinate guest shuttles for hotel blocks so nobody is left waiting at a ballroom entrance after midnight.",
     ],
     highlights: [
       "Chauffeurs who know Towson's hotel ballroom circuit along York Road and Towsontown Boulevard",
@@ -229,7 +229,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Gaithersburg's wedding scene leans heavily on two backdrops: Kentlands Mansion, a city-owned historic estate inside the Kentlands' New Urbanist neighborhood, and the lakefront hotels and event spaces around Washingtonian Lake near RIO. BWI Chauffeur runs both, with a chauffeur who knows the difference between the Kentlands' narrow, pedestrian-friendly streets and the Washingtonian corridor's hotel valet lanes.",
-      "A 14-passenger Sprinter keeps the wedding party together for Kentlands Mansion portraits without hunting for parking on a residential block, and sedans and SUVs cover out-of-town guests staying at the RIO Washingtonian hotels.",
+      "A 13-passenger Sprinter keeps the wedding party together for Kentlands Mansion portraits without hunting for parking on a residential block, and sedans and SUVs cover out-of-town guests staying at the RIO Washingtonian hotels.",
     ],
     highlights: [
       "Chauffeurs who know Kentlands Mansion's narrow neighborhood streets and limited parking",
@@ -295,7 +295,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Bowie's best-known wedding backdrop is Belair Mansion, the restored 18th-century plantation house the city now operates as a historic site and event space near Belair at Bowie, just steps from Allen Pond Park's walking trails and amphitheater. BWI Chauffeur serves both the mansion grounds and the surrounding hotel and event venues along US-301 and MD-197.",
-      "A 14-passenger Sprinter keeps a wedding party together for Belair Mansion portraits and the drive to a reception venue, and sedans and SUVs handle out-of-town guests arriving from BWI, DCA or the Beltway.",
+      "A 13-passenger Sprinter keeps a wedding party together for Belair Mansion portraits and the drive to a reception venue, and sedans and SUVs handle out-of-town guests arriving from BWI, DCA or the Beltway.",
     ],
     highlights: [
       "Chauffeurs who know Belair Mansion's grounds and the Allen Pond Park area",
@@ -361,7 +361,7 @@ export const MARYLAND_BATCH9 = [
     ],
     intro: [
       "Ellicott City weddings split between two very different settings: the steep, cobblestone-adjacent streets of historic Main Street, with its 19th-century stone storefronts, and Turf Valley Resort's event spaces a few miles west on Route 40. BWI Chauffeur handles both, with a chauffeur who knows Main Street's single-lane traffic pattern and limited parking as well as Turf Valley's resort entrance and ballroom loading areas.",
-      "A 14-passenger Sprinter keeps a wedding party together for Main Street portraits without circling for parking, and sedans and SUVs carry guests between a historic-district ceremony and a Turf Valley reception.",
+      "A 13-passenger Sprinter keeps a wedding party together for Main Street portraits without circling for parking, and sedans and SUVs carry guests between a historic-district ceremony and a Turf Valley reception.",
     ],
     highlights: [
       "Chauffeurs who know historic Main Street's single-lane traffic and limited parking",
@@ -830,7 +830,7 @@ export const MARYLAND_BATCH9 = [
       "Every prom booking includes a licensed, background-checked chauffeur, a confirmed pickup and drop-off schedule shared with parents in advance, and a flat rate locked in before the night — no surprise charges added at drop-off.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -853,7 +853,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -862,7 +862,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Do you serve Annapolis High School and Broadneck High School prom groups?", a: "Yes. We regularly book prom transportation for both schools and know Annapolis's downtown traffic pattern on a prom weekend." },
       { q: "Can parents see the full schedule in advance?", a: "Yes. We confirm the pickup, dinner and drop-off schedule with a parent or group organizer before prom night." },
       { q: "Are your chauffeurs background-checked?", a: "Yes. Every chauffeur is licensed and background-checked, and every vehicle is commercially insured." },
-      { q: "How many people fit in a prom Sprinter van?", a: "Up to 14 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
+      { q: "How many people fit in a prom Sprinter van?", a: "Up to 13 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
       { q: "How far ahead should we book Annapolis prom transportation?", a: "Several weeks ahead is best — prom season books out quickly, especially for stretch limousines and Sprinter vans on peak weekends." },
     ],
     related: [
@@ -896,7 +896,7 @@ export const MARYLAND_BATCH9 = [
       "Every booking includes a licensed, background-checked chauffeur and a flat rate locked in before the night, so there is no surprise charge added at drop-off and no ambiguity about where the group is at any point in the evening.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -919,7 +919,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -962,7 +962,7 @@ export const MARYLAND_BATCH9 = [
       "Every booking includes a licensed, background-checked chauffeur and a flat rate locked in before the night, so families know exactly where the group is at every point in the evening and there is no surprise charge added at drop-off.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -985,7 +985,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -994,7 +994,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Do you serve Towson High School and Dulaney High School prom groups?", a: "Yes. We regularly book prom transportation for both schools and know the York Road and I-695 traffic pattern on a prom weekend." },
       { q: "Can parents see the full schedule in advance?", a: "Yes. We confirm the pickup, dinner and drop-off schedule with a parent or group organizer before prom night." },
       { q: "Are your chauffeurs background-checked?", a: "Yes. Every chauffeur is licensed and background-checked, and every vehicle is commercially insured." },
-      { q: "How many people fit in a prom Sprinter van?", a: "Up to 14 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
+      { q: "How many people fit in a prom Sprinter van?", a: "Up to 13 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
       { q: "How far ahead should we book Towson prom transportation?", a: "Several weeks ahead is best — prom season books out quickly, especially for stretch limousines and Sprinter vans on peak weekends." },
     ],
     related: [
@@ -1028,7 +1028,7 @@ export const MARYLAND_BATCH9 = [
       "Every booking includes a licensed, background-checked chauffeur and a flat rate locked in before the night, so families know exactly where the group is at every point in the evening and there is no surprise charge added at drop-off.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -1051,7 +1051,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -1060,7 +1060,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Do you serve Montgomery Blair and Springbrook High School prom groups?", a: "Yes. We regularly book prom transportation for both schools and know downtown Silver Spring's restaurant district and traffic pattern." },
       { q: "Can parents see the full schedule in advance?", a: "Yes. We confirm the pickup, dinner and drop-off schedule with a parent or group organizer before prom night." },
       { q: "Are your chauffeurs background-checked?", a: "Yes. Every chauffeur is licensed and background-checked, and every vehicle is commercially insured." },
-      { q: "How many people fit in a prom Sprinter van?", a: "Up to 14 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
+      { q: "How many people fit in a prom Sprinter van?", a: "Up to 13 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
       { q: "How far ahead should we book Silver Spring prom transportation?", a: "Several weeks ahead is best — prom season books out quickly, especially for stretch limousines and Sprinter vans on peak weekends." },
     ],
     related: [
@@ -1094,7 +1094,7 @@ export const MARYLAND_BATCH9 = [
       "Every booking includes a licensed, background-checked chauffeur and a flat rate locked in before the night, so families know exactly where the group is at every point in the evening.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -1117,7 +1117,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -1126,7 +1126,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Do you serve Bowie High School prom groups?", a: "Yes. We regularly book prom transportation for Bowie High School and often start with photos at Allen Pond Park." },
       { q: "Can parents see the full schedule in advance?", a: "Yes. We confirm the pickup, dinner and drop-off schedule with a parent or group organizer before prom night." },
       { q: "Are your chauffeurs background-checked?", a: "Yes. Every chauffeur is licensed and background-checked, and every vehicle is commercially insured." },
-      { q: "How many people fit in a prom Sprinter van?", a: "Up to 14 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
+      { q: "How many people fit in a prom Sprinter van?", a: "Up to 13 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
       { q: "How far ahead should we book Bowie prom transportation?", a: "Several weeks ahead is best — prom season books out quickly, especially for stretch limousines and Sprinter vans on peak weekends." },
     ],
     related: [
@@ -1160,7 +1160,7 @@ export const MARYLAND_BATCH9 = [
       "Every booking includes a licensed, background-checked chauffeur and a flat rate locked in before the night, so families know exactly where the group is at every point in the evening.",
     ],
     highlights: [
-      "Stretch limousines and 14-passenger Sprinter vans sized to your group",
+      "Stretch limousines and 13-passenger Sprinter vans sized to your group",
       "Licensed, background-checked chauffeurs and commercially insured vehicles",
       "Confirmed pickup, dinner and after-party schedule shared with parents in advance",
       "Flat rate locked in before the night — no hidden fees or surge pricing",
@@ -1183,7 +1183,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 14-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
+          "A stretch limousine suits a smaller group wanting a classic prom-night vehicle, while a 13-passenger Sprinter van keeps a larger friend group together in one ride instead of splitting across several cars and several separate schedules.",
         ],
       },
     ],
@@ -1192,7 +1192,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Do you serve Frederick High School and Thomas Johnson High School prom groups?", a: "Yes. We regularly book prom transportation for both schools and know downtown Frederick's Market Street area and traffic pattern." },
       { q: "Can parents see the full schedule in advance?", a: "Yes. We confirm the pickup, dinner and drop-off schedule with a parent or group organizer before prom night." },
       { q: "Are your chauffeurs background-checked?", a: "Yes. Every chauffeur is licensed and background-checked, and every vehicle is commercially insured." },
-      { q: "How many people fit in a prom Sprinter van?", a: "Up to 14 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
+      { q: "How many people fit in a prom Sprinter van?", a: "Up to 13 passengers, which keeps a larger friend group together in one vehicle instead of splitting into several cars." },
       { q: "How far ahead should we book Frederick prom transportation?", a: "Several weeks ahead is best — prom season books out quickly, especially for stretch limousines and Sprinter vans on peak weekends." },
     ],
     related: [
@@ -1231,7 +1231,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to Towson — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Towson: Towson University, Towson Town Center, GBMC and the York Road corridor",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1298,7 +1298,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to Owings Mills — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Owings Mills: Metro Centre, the CareFirst and T. Rowe Price office campuses and surrounding neighborhoods",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1364,7 +1364,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to White Marsh — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in White Marsh: the Avenue at White Marsh, White Marsh Town Center and Nottingham Square",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1430,7 +1430,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to Ellicott City — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Ellicott City: historic Main Street, Turf Valley Resort and the Route 40/Route 100 corridor",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1496,7 +1496,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to Gaithersburg — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Gaithersburg: Kentlands, Washingtonian Lake, RIO and the I-270 technology corridor",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1562,7 +1562,7 @@ export const MARYLAND_BATCH9 = [
       "One flat rate for BWI to Bowie — tolls disclosed up front, no meter, no surge",
       "Flight tracked pickups with 45 minutes of complimentary wait time (60 minutes international)",
       "Drop-off anywhere in Bowie: Bowie State University, Belair Mansion, Allen Pond Park and the US-301 corridor",
-      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 14 passengers and stretch limousines for celebrations",
+      "Mercedes-Benz E-Class and BMW 7 Series sedans, Lincoln Navigator and Chevrolet Suburban SUVs, Mercedes Sprinter vans for up to 13 passengers and stretch limousines for celebrations",
       "Reverse trips and same-day round trips booked together at a combined rate",
       "Maryland PSC Carrier No. 6325 — licensed, insured and background-checked",
     ],
@@ -1650,7 +1650,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Group and school tours",
         paragraphs: [
-          "Fort McHenry is a frequent stop for Maryland history classes and tour groups, and a 14-passenger Sprinter van keeps a class or group together for the visit instead of arriving in several separate cars with staggered timing.",
+          "Fort McHenry is a frequent stop for Maryland history classes and tour groups, and a 13-passenger Sprinter van keeps a class or group together for the visit instead of arriving in several separate cars with staggered timing.",
         ],
       },
     ],
@@ -1659,7 +1659,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Can you drop us off directly at the Fort McHenry visitor center?", a: "Yes. We drop off at the visitor center entrance, avoiding the search for parking in Locust Point on busy days." },
       { q: "How far is Fort McHenry from BWI Airport?", a: "About 10 miles, typically 15 to 20 minutes, depending on traffic." },
       { q: "Can you combine a Fort McHenry visit with other Baltimore stops?", a: "Yes. Fort McHenry sits close to Federal Hill, Fells Point and the Inner Harbor, and hourly as-directed service covers all of them on one booking." },
-      { q: "Do you handle school or group history tours?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for school and tour groups visiting Fort McHenry." },
+      { q: "Do you handle school or group history tours?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for school and tour groups visiting Fort McHenry." },
       { q: "Is parking really limited at Fort McHenry?", a: "Yes. The National Park Service site has a small on-site lot that fills quickly on weekends and around Flag Day and Defenders' Day events." },
     ],
     related: [
@@ -1710,7 +1710,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "Groups, reunions and company outings",
         paragraphs: [
-          "A 14-passenger Sprinter van is a practical way to move a family reunion or company outing to Sandy Point with all the coolers, chairs and beach gear in one trip, rather than coordinating several personal vehicles and separate parking spots.",
+          "A 13-passenger Sprinter van is a practical way to move a family reunion or company outing to Sandy Point with all the coolers, chairs and beach gear in one trip, rather than coordinating several personal vehicles and separate parking spots.",
         ],
       },
       {
@@ -1725,7 +1725,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Can you drop us off at Sandy Point even on a busy summer weekend?", a: "Yes. We schedule a drop-off time at the entrance in advance, which avoids the uncertainty of the lot filling and the entrance closing to additional cars." },
       { q: "How far is Sandy Point State Park from BWI Airport?", a: "About 20 miles, typically 25 to 30 minutes, depending on traffic." },
       { q: "Can you handle transportation for the annual Bay Bridge Walk?", a: "Yes. Our dispatch team tracks the event's road closures and plans pickup points around them rather than assuming normal traffic patterns." },
-      { q: "Can you provide a Sprinter van for a family reunion or company outing?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for beach days, reunions and company outings at Sandy Point." },
+      { q: "Can you provide a Sprinter van for a family reunion or company outing?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for beach days, reunions and company outings at Sandy Point." },
       { q: "Do you serve nearby Annapolis as well as Sandy Point?", a: "Yes. We regularly combine a Sandy Point visit with an Annapolis stop on the same booking." },
     ],
     related: [
@@ -1776,7 +1776,7 @@ export const MARYLAND_BATCH9 = [
       {
         h2: "School and group field trips",
         paragraphs: [
-          "The Maryland Zoo is a frequent destination for Baltimore-area and Maryland school field trips, and a 14-passenger Sprinter van keeps a class together for the visit rather than arriving in several personal vehicles with staggered timing and separate parking.",
+          "The Maryland Zoo is a frequent destination for Baltimore-area and Maryland school field trips, and a 13-passenger Sprinter van keeps a class together for the visit rather than arriving in several personal vehicles with staggered timing and separate parking.",
         ],
       },
       {
@@ -1790,7 +1790,7 @@ export const MARYLAND_BATCH9 = [
     faqs: [
       { q: "Can you drop us off directly at the Maryland Zoo entrance?", a: "Yes. We drop off at the zoo's main entrance inside Druid Hill Park, avoiding the park's internal road confusion for first-time visitors." },
       { q: "How far is the Maryland Zoo from BWI Airport?", a: "About 12 miles, typically 20 to 25 minutes, depending on traffic." },
-      { q: "Do you handle school field trips to the zoo?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for school groups visiting the Maryland Zoo." },
+      { q: "Do you handle school field trips to the zoo?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for school groups visiting the Maryland Zoo." },
       { q: "Can you provide transportation for evening Zoo Lights visits?", a: "Yes. We regularly run evening transportation for the zoo's seasonal Zoo Lights event in November and December." },
       { q: "Can you combine a zoo visit with other Baltimore stops?", a: "Yes. Hourly as-directed service lets you pair the zoo with the Inner Harbor, Fort McHenry or the Walters Art Museum on the same booking." },
     ],
@@ -1858,7 +1858,7 @@ export const MARYLAND_BATCH9 = [
       { q: "How far is Antietam National Battlefield from BWI Airport?", a: "About 78 miles, typically 85 to 100 minutes via I-70, depending on traffic." },
       { q: "Do your chauffeurs know the battlefield's driving tour route?", a: "Yes. Our chauffeurs plan the stop sequence — the visitor center, Burnside Bridge, the Sunken Road and the National Cemetery — in advance." },
       { q: "Can you add a Harpers Ferry or Frederick stop to the same trip?", a: "Yes. We regularly extend an Antietam booking to nearby Harpers Ferry or a Frederick stop under the same hourly reservation." },
-      { q: "Can you handle a school history group visiting Antietam?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for school and tour groups on this route." },
+      { q: "Can you handle a school history group visiting Antietam?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for school and tour groups on this route." },
     ],
     related: [
       { label: "Frederick Limo Service", to: "/frederick-limo-service" },
@@ -1924,7 +1924,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Can you drop us off at a specific mall entrance?", a: "Yes. We plan the drop-off at the entrance nearest your destination, avoiding a long walk across the surface parking fields." },
       { q: "Can you combine an Arundel Mills stop with Live! Casino or Topgolf?", a: "Yes. Both sit immediately adjacent, and hourly as-directed service covers all of them on one booking." },
       { q: "Is this a good option for a layover between flights?", a: "Yes. Given the short distance from BWI, Arundel Mills is a practical stop for travelers with several hours between flights." },
-      { q: "Can you provide a Sprinter van for a group shopping trip?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for group shopping trips and family outings to Arundel Mills." },
+      { q: "Can you provide a Sprinter van for a group shopping trip?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for group shopping trips and family outings to Arundel Mills." },
     ],
     related: [
       { label: "Live! Casino & Hotel Maryland Transportation", to: "/live-casino-hotel-maryland-transportation" },
@@ -1989,7 +1989,7 @@ export const MARYLAND_BATCH9 = [
       { q: "Can you drop us off directly at the Walters Art Museum?", a: "Yes. We drop off at the museum's Charles Street entrance, avoiding Mount Vernon's limited street parking." },
       { q: "How far is the Walters Art Museum from BWI Airport?", a: "About 12 miles, typically 20 to 25 minutes, depending on traffic." },
       { q: "Can you combine a museum visit with other Mount Vernon stops?", a: "Yes. The Washington Monument, the Peabody Institute and nearby restaurants are all a short walk away and easy to add to the same hourly booking." },
-      { q: "Do you handle school or group tours to the museum?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for school and tour groups visiting the Walters." },
+      { q: "Do you handle school or group tours to the museum?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for school and tour groups visiting the Walters." },
       { q: "Can I add a Walters visit to a Baltimore Convention Center trip?", a: "Yes. We regularly plan a museum stop around the rest of a conference or business-trip schedule." },
     ],
     related: [

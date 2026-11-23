@@ -199,7 +199,7 @@ When a group is deciding between one larger vehicle and several separate ridesha
 
 ### The Basic Formula
 
-For a single chauffeured vehicle, the per-person cost is simply the flat rate divided by the number of riders. A 14-passenger Sprinter van quoted at a flat rate, split across 10 travelers, gives a clean, fixed per-person number known before anyone books. For rideshare, the real per-person cost is the sum of however many separate cars the group actually needs (accounting for luggage and seatbelt limits, not just headcount), each potentially priced differently depending on demand at the moment of booking, divided by the group size.
+For a single chauffeured vehicle, the per-person cost is simply the flat rate divided by the number of riders. A 13-passenger Sprinter van quoted at a flat rate, split across 10 travelers, gives a clean, fixed per-person number known before anyone books. For rideshare, the real per-person cost is the sum of however many separate cars the group actually needs (accounting for luggage and seatbelt limits, not just headcount), each potentially priced differently depending on demand at the moment of booking, divided by the group size.
 
 ### A Worked Example
 
@@ -313,7 +313,7 @@ Prom gets most of the attention in limo-planning guides, but homecoming in the f
 
 ### Group Sizing for a Smaller Event
 
-Homecoming and winter formal groups tend to run smaller than prom groups — often four to eight students rather than a full prom-sized party. A stretch limousine or a smaller Sprinter van configuration both work well at this size; a full 14-passenger Sprinter is usually more capacity than a homecoming group needs, though it is available if a larger group wants to combine with another.
+Homecoming and winter formal groups tend to run smaller than prom groups — often four to eight students rather than a full prom-sized party. A stretch limousine or a smaller Sprinter van configuration both work well at this size; a full 13-passenger Sprinter is usually more capacity than a homecoming group needs, though it is available if a larger group wants to combine with another.
 
 ### The Parent Safety Conversation
 

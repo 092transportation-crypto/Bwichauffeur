@@ -5,8 +5,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with beach or golf luggage" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with beach or golf luggage" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -55,7 +55,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Choosing the right vehicle for your pickup",
         paragraphs: [
-          "A business traveller with a carry-on is comfortable in an E-Class or BMW 7 Series. A family returning from vacation with several checked bags, a stroller and a car seat request is better served by an Navigator or Suburban. Groups arriving together for a wedding, a cruise from the Port of Baltimore or a conference downtown can share a 14-passenger Sprinter and stay together from baggage claim to the hotel door. Whatever the vehicle, the black car service standard is the same: a clean, commercially insured car and a licensed, background-checked chauffeur who knows the airport roads. Sedan and SUV pickups may be cancelled free up to 3 hours ahead; Sprinters and limousines up to 12 hours.",
+          "A business traveller with a carry-on is comfortable in an E-Class or BMW 7 Series. A family returning from vacation with several checked bags, a stroller and a car seat request is better served by an Navigator or Suburban. Groups arriving together for a wedding, a cruise from the Port of Baltimore or a conference downtown can share a 13-passenger Sprinter and stay together from baggage claim to the hotel door. Whatever the vehicle, the black car service standard is the same: a clean, commercially insured car and a licensed, background-checked chauffeur who knows the airport roads. Sedan and SUV pickups may be cancelled free up to 3 hours ahead; Sprinters and limousines up to 12 hours.",
         ],
       },
     ],
@@ -121,7 +121,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Families, groups and international departures",
         paragraphs: [
-          "An Navigator or Suburban carries a family with checked bags and car seats, which we install on request. For a wedding party, a cruise group or a corporate team flying out together, a 14-passenger Sprinter means one vehicle, one pickup time and everyone at the counter at once. International departures get extra margin because check-in closes earlier and document checks take longer. Our chauffeur service also serves Reagan National, Dulles and Philadelphia International when BWI does not have the route you need. Sedan and SUV bookings can be cancelled free up to 3 hours before pickup; Sprinters and limousines up to 12 hours.",
+          "An Navigator or Suburban carries a family with checked bags and car seats, which we install on request. For a wedding party, a cruise group or a corporate team flying out together, a 13-passenger Sprinter means one vehicle, one pickup time and everyone at the counter at once. International departures get extra margin because check-in closes earlier and document checks take longer. Our chauffeur service also serves Reagan National, Dulles and Philadelphia International when BWI does not have the route you need. Sedan and SUV bookings can be cancelled free up to 3 hours before pickup; Sprinters and limousines up to 12 hours.",
         ],
       },
     ],
@@ -317,7 +317,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Why companies move from rideshare reimbursement",
         paragraphs: [
-          "The reasons repeat across accounts: unpredictable surge fares that make travel budgets guesswork, executives waiting in rideshare queues at BWI, drivers cancelling before an early flight, and finance teams reconciling stacks of individual receipts. A corporate chauffeur service answers all four with flat rates, a named chauffeur assigned in advance, a dispatcher who answers at any hour and one invoice a month. Vehicles come from our own commercially insured fleet, from E-Class and BMW 7 Series sedans through Navigators and Suburbans to 14-passenger Sprinters for teams. Sedan and SUV bookings can be cancelled free up to 3 hours before pickup; Sprinters up to 12 hours.",
+          "The reasons repeat across accounts: unpredictable surge fares that make travel budgets guesswork, executives waiting in rideshare queues at BWI, drivers cancelling before an early flight, and finance teams reconciling stacks of individual receipts. A corporate chauffeur service answers all four with flat rates, a named chauffeur assigned in advance, a dispatcher who answers at any hour and one invoice a month. Vehicles come from our own commercially insured fleet, from E-Class and BMW 7 Series sedans through Navigators and Suburbans to 13-passenger Sprinters for teams. Sedan and SUV bookings can be cancelled free up to 3 hours before pickup; Sprinters up to 12 hours.",
         ],
       },
     ],
@@ -392,7 +392,7 @@ export const MARYLAND_BATCH4 = [
       { q: "Do you serve the hotels next to BWI in Linthicum?", a: "Yes. Transfers between the terminal and the airport hotel district are one of our most frequent trips, at any hour. The chauffeur meets you at the lobby entrance or, for arrivals, on the lower level or inside baggage claim." },
       { q: "Can you take me from my hotel to the Port of Baltimore cruise terminal?", a: "Yes. We regularly pair a BWI-to-hotel transfer with a hotel-to-cruise-terminal ride the following morning, and meet you at the terminal again when the ship returns. Ask about all three legs when you call 877-609-1919." },
       { q: "How does pricing work for hotel transfers?", a: "Every transfer is a flat rate based on the pickup and drop-off addresses and the vehicle class, confirmed before you book. There is no surge pricing at busy times or late at night." },
-      { q: "Can you handle a group staying at the same hotel?", a: "Yes. A 14-passenger Sprinter carries a delegation or family group with luggage in one vehicle, and several vehicles can be coordinated to arrive together for larger parties." },
+      { q: "Can you handle a group staying at the same hotel?", a: "Yes. A 13-passenger Sprinter carries a delegation or family group with luggage in one vehicle, and several vehicles can be coordinated to arrive together for larger parties." },
       { q: "Will the chauffeur wait if my flight is late?", a: "Yes. Every airport pickup is flight-tracked, and 45 minutes of complimentary wait after domestic arrivals or 60 after international arrivals is included, counted from the actual arrival." },
     ],
     related: [
@@ -424,7 +424,7 @@ export const MARYLAND_BATCH4 = [
     ],
     intro: [
       "Baltimore weddings happen in some of the most photogenic rooms in Maryland: the ballrooms of Mount Vernon, the industrial spaces of Locust Point and Canton, museums on the harbour, historic churches in Federal Hill and Roland Park and the waterfront hotels of Harbor East and Fells Point. Getting the couple, the wedding party and the families between all of them on time, in the right order and without anyone parking is what BWI Chauffeur's wedding limo service is for.",
-      "We have driven Baltimore weddings since 2014 under Maryland PSC Carrier No. 6325, with a fleet that covers every part of the day: stretch limousines for the couple, 14-passenger Sprinters for the wedding party, sedans and SUVs for parents and grandparents, and airport transfers for guests flying into BWI. Every booking is a flat or hourly rate confirmed in advance.",
+      "We have driven Baltimore weddings since 2014 under Maryland PSC Carrier No. 6325, with a fleet that covers every part of the day: stretch limousines for the couple, 13-passenger Sprinters for the wedding party, sedans and SUVs for parents and grandparents, and airport transfers for guests flying into BWI. Every booking is a flat or hourly rate confirmed in advance.",
     ],
     highlights: [
       "Stretch limousines for the couple's ceremony-to-reception ride and grand exit",
@@ -444,7 +444,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Vehicles for every part of the day",
         paragraphs: [
-          "A stretch limousine seats eight and is the classic choice for the couple and their closest attendants, with a chauffeur who opens doors and manages the dress and train. For a larger wedding party, a Sprinter van carries up to 14 with room for garment bags and bouquets, and it doubles as a guest shuttle later in the evening. An Navigator or BMW 7 Series suits parents and grandparents, or a couple who prefer an understated black car service to a limousine. Guests flying into BWI can be met at baggage claim with a name sign and brought straight to the hotel, and car seats are available on request for young family members.",
+          "A stretch limousine seats eight and is the classic choice for the couple and their closest attendants, with a chauffeur who opens doors and manages the dress and train. For a larger wedding party, a Sprinter van carries up to 13 with room for garment bags and bouquets, and it doubles as a guest shuttle later in the evening. An Navigator or BMW 7 Series suits parents and grandparents, or a couple who prefer an understated black car service to a limousine. Guests flying into BWI can be met at baggage claim with a name sign and brought straight to the hotel, and car seats are available on request for young family members.",
         ],
       },
       {
@@ -552,7 +552,7 @@ export const MARYLAND_BATCH4 = [
     metaTitle: "Baltimore Prom Limo Service | BWI Chauffeur",
     metaDescription: "Prom limo service for Baltimore City and County high schools: stretch limousines and Sprinters, licensed chauffeurs, parent-approved rules. Call 877-609-1919.",
     stats: [
-      { label: "Vehicles", value: "Stretch limo (8) · Sprinter (14) · SUVs" },
+      { label: "Vehicles", value: "Stretch limo (8) · Sprinter (13) · SUVs" },
       { label: "Booking", value: "Hourly, pickup to drop-off" },
       { label: "Pricing", value: "Flat rate — call for quote" },
       { label: "Availability", value: "24 / 7" },
@@ -562,7 +562,7 @@ export const MARYLAND_BATCH4 = [
       "We have been running proms since 2014 under Maryland PSC Carrier No. 6325. The rate is hourly, confirmed before you book and the same whether your prom falls on the busiest Saturday of May or a quiet Friday.",
     ],
     highlights: [
-      "Stretch limousines seating eight and Sprinter vans seating 14 for larger friend groups",
+      "Stretch limousines seating eight and Sprinter vans seating 13 for larger friend groups",
       "Licensed, background-checked chauffeurs who follow the itinerary the parents approved",
       "Pickups from several homes, a photo stop, the venue and the agreed after-prom location",
       "No alcohol permitted in the vehicle for under-21 passengers, without exception",
@@ -579,7 +579,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Choosing between a stretch limousine and a Sprinter",
         paragraphs: [
-          "The stretch limousine is the traditional choice and seats eight comfortably in formal wear. For groups of nine to 14, a Sprinter van keeps everyone together in one vehicle with a high roof, easy entry in a gown and space for bags and corsage boxes. Both are chauffeured by the same licensed professionals. Groups larger than 14 travel in two vehicles coordinated to arrive together. Some families prefer a black car service in an Navigator for a couple or a small group, and that works just as well for arrivals in front of the venue.",
+          "The stretch limousine is the traditional choice and seats eight comfortably in formal wear. For groups of nine to 13, a Sprinter van keeps everyone together in one vehicle with a high roof, easy entry in a gown and space for bags and corsage boxes. Both are chauffeured by the same licensed professionals. Groups larger than 13 travel in two vehicles coordinated to arrive together. Some families prefer a black car service in an Navigator for a couple or a small group, and that works just as well for arrivals in front of the venue.",
         ],
       },
       {
@@ -594,7 +594,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a prom limo in Baltimore?", a: "Prom service is booked hourly with a minimum, and the rate is confirmed before you reserve. It does not rise on busy weekends. Call 877-609-1919 with the date, group size and itinerary for an exact quote." },
       { q: "Who can book the prom limo?", a: "A parent or guardian makes the booking and agrees the itinerary with us. The chauffeur follows that plan on the night and does not add stops at passengers' request." },
       { q: "What are the rules in the vehicle?", a: "No alcohol or illegal substances, no smoking or vaping, seat belts on and the agreed itinerary followed. These apply to every prom booking without exception." },
-      { q: "How many people fit in a prom limo?", a: "A stretch limousine seats eight, a Sprinter van seats 14 and SUVs seat six. Larger groups travel in two coordinated vehicles." },
+      { q: "How many people fit in a prom limo?", a: "A stretch limousine seats eight, a Sprinter van seats 13 and SUVs seat six. Larger groups travel in two coordinated vehicles." },
       { q: "When should we book for prom?", a: "As early as you know the date. Spring Saturdays are the busiest limousine nights of the year across the Baltimore area, and vehicles are reserved well ahead." },
     ],
     related: [
@@ -716,7 +716,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Vehicles, groups and Philadelphia",
         paragraphs: [
-          "An E-Class or BMW 7 Series suits a business traveller with a carry-on. Families use an Navigator or Suburban for checked bags, strollers and car seats, which we install on request. Groups leaving together for a cruise, a wedding or a conference share a 14-passenger Sprinter so one pickup time covers everyone. Philadelphia International, up I-95 through Delaware, is also a regular run for Baltimore travellers when the route or fare is better there. Sedan and SUV bookings cancel free up to 3 hours before pickup; Sprinters and limousines up to 12 hours.",
+          "An E-Class or BMW 7 Series suits a business traveller with a carry-on. Families use an Navigator or Suburban for checked bags, strollers and car seats, which we install on request. Groups leaving together for a cruise, a wedding or a conference share a 13-passenger Sprinter so one pickup time covers everyone. Philadelphia International, up I-95 through Delaware, is also a regular run for Baltimore travellers when the route or fare is better there. Sedan and SUV bookings cancel free up to 3 hours before pickup; Sprinters and limousines up to 12 hours.",
         ],
       },
     ],
@@ -858,7 +858,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car service from Ferndale to BWI?", a: "It is a flat rate based on your address and vehicle type, confirmed before you book. There is no surge pricing at any hour. Call 877-609-1919 or request a quote online." },
       { q: "Will you pick up in Ferndale for a very early flight?", a: "Yes. Early-morning airport runs are a specialty. The chauffeur is assigned the night before, the vehicle is positioned nearby and dispatch is staffed 24/7." },
       { q: "Do you go from Ferndale to Reagan National or Dulles?", a: "Yes. Both are regular runs at a flat rate, with flight tracking and complimentary wait time on the return." },
-      { q: "Can we book a limo for prom at a Glen Burnie area high school?", a: "Yes. A parent books, agrees the itinerary with us and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 14." },
+      { q: "Can we book a limo for prom at a Glen Burnie area high school?", a: "Yes. A parent books, agrees the itinerary with us and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 13." },
       { q: "What is your cancellation policy?", a: "Sedans and SUVs can be cancelled free up to 3 hours before pickup. Sprinter vans, limousines and special-event bookings can be cancelled free up to 12 hours before pickup." },
     ],
     related: [
@@ -923,7 +923,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car from Brooklyn Park to BWI?", a: "A flat rate set by your pickup address and vehicle class, confirmed before you book, with no surge pricing. Call 877-609-1919 for an exact quote." },
       { q: "Can you pick us up after a game at Camden Yards or M&T Bank Stadium?", a: "Yes. We pre-arrange a pickup spot and time, or you book hourly so the chauffeur is on call when the game ends. The price does not change with post-game demand." },
       { q: "Do you serve Curtis Bay and Brooklyn on the city side?", a: "Yes. We pick up across Brooklyn Park and the adjoining Baltimore City neighbourhoods of Brooklyn and Curtis Bay, with the quote based on your actual address." },
-      { q: "Do you provide limousines for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 14." },
+      { q: "Do you provide limousines for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 13." },
       { q: "Will the chauffeur wait if my flight is delayed?", a: "Yes. Airport pickups are flight-tracked and include 45 minutes of complimentary wait after domestic arrivals or 60 after international ones." },
     ],
     related: [
@@ -988,7 +988,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car service from Severn to BWI?", a: "It is a flat rate by pickup address and vehicle class, confirmed before you book, with no surge pricing at peak times. Call 877-609-1919 for an exact quote." },
       { q: "Do you pick up on or near Fort Meade?", a: "We pick up at residential and business addresses throughout Severn and the Fort Meade area. For addresses inside the installation, tell us in advance so the chauffeur can plan for gate access and timing." },
       { q: "Do you serve Severn for trips to Washington DC?", a: "Yes. Washington, Reagan National and Dulles are all regular flat-rate runs from Severn, via MD-295 or MD-32 to the Beltway." },
-      { q: "Can you provide a Sprinter for a wedding party?", a: "Yes. The 14-passenger Sprinter moves the whole wedding party between venues in one vehicle, and a stretch limousine or sedan carries the couple." },
+      { q: "Can you provide a Sprinter for a wedding party?", a: "Yes. The 13-passenger Sprinter moves the whole wedding party between venues in one vehicle, and a stretch limousine or sedan carries the couple." },
       { q: "Are car seats available?", a: "Yes. Car seats are installed on request. Tell us the children's ages when you book." },
     ],
     related: [
@@ -1186,7 +1186,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car service from Gambrills to BWI?", a: "It is a flat rate based on your pickup address and vehicle class, confirmed before you book. There is no surge pricing. Call 877-609-1919 for an exact quote." },
       { q: "Do you serve the Waugh Chapel area and the Crofton side of Gambrills?", a: "Yes. We pick up across Gambrills, including the neighbourhoods around Waugh Chapel, MD-424 and the Crofton and Odenton borders." },
       { q: "Do you go from Gambrills to Washington DC and the Washington airports?", a: "Yes. Washington, Reagan National and Dulles are regular flat-rate runs via MD-32 or US-50 to the Beltway." },
-      { q: "Can you provide a limo for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it on the night. Stretch limousines seat eight and Sprinters seat 14." },
+      { q: "Can you provide a limo for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it on the night. Stretch limousines seat eight and Sprinters seat 13." },
       { q: "Will you wait if my flight is late?", a: "Yes. Every arrival is flight-tracked and includes 45 minutes of complimentary wait after domestic flights or 60 after international ones." },
     ],
     related: [
@@ -1252,7 +1252,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car service from Arbutus to BWI?", a: "A flat rate based on your pickup address and vehicle class, confirmed before you book, with no surge pricing at any hour. Call 877-609-1919 for an exact quote." },
       { q: "Do you pick up at UMBC?", a: "Yes. We pick up at campus addresses, residence halls and hotels used by the university, and can meet arriving visitors at BWI with a name sign." },
       { q: "Do you serve Halethorpe and Lansdowne as well?", a: "Yes. Arbutus, Halethorpe, Lansdowne and Catonsville are all in our regular service area, and the quote is based on your actual address." },
-      { q: "Can we book a limo for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 14." },
+      { q: "Can we book a limo for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it. Stretch limousines seat eight and Sprinter vans seat 13." },
       { q: "Will you wait if my flight is delayed?", a: "Yes. Airport pickups are flight-tracked and include 45 minutes of complimentary wait after domestic arrivals or 60 after international ones." },
     ],
     related: [
@@ -1383,7 +1383,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car service from Lansdowne to BWI?", a: "A flat rate based on your pickup address and vehicle class, confirmed before you book, with no surge pricing. Call 877-609-1919 for an exact quote." },
       { q: "Do you serve Baltimore Highlands and the streets near the river?", a: "Yes. We pick up throughout Lansdowne, Baltimore Highlands, Halethorpe and Arbutus, with the quote based on your actual address." },
       { q: "Can you pick us up after a game or concert in Baltimore?", a: "Yes. We pre-arrange a pickup spot and time, or you book hourly so the chauffeur is on call when the event ends. The price does not change with post-event demand." },
-      { q: "Do you provide limousines for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it on the night. Stretch limousines seat eight and Sprinters seat 14." },
+      { q: "Do you provide limousines for prom?", a: "Yes. A parent books and agrees the itinerary, and the chauffeur follows it on the night. Stretch limousines seat eight and Sprinters seat 13." },
       { q: "Will you wait if my flight is late?", a: "Yes. Airport pickups are flight-tracked and include 45 minutes of complimentary wait after domestic arrivals or 60 after international ones." },
     ],
     related: [

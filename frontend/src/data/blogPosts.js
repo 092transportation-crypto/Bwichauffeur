@@ -59,7 +59,7 @@ We are far more than an airport car service. Our most-requested services include
 - **Airport transfers** to and from BWI, DCA, IAD, and PHL
 - **Corporate & executive travel** with monthly billing and dedicated account managers
 - **Weddings & special events** with bridal-party coordination and guest shuttles
-- **Group transportation** in 14-passenger Mercedes Sprinter vans
+- **Group transportation** in 13-passenger Mercedes Sprinter vans
 - **Cruise transfers** to the Port of Baltimore terminal, about 15 minutes from BWI
 - **Hourly chauffeur service** for multi-stop business days, city tours, and nights out
 
@@ -174,7 +174,7 @@ For clients requiring additional space or traveling in groups, our **luxury SUV 
 
 For larger groups attending conferences, weddings, or corporate events, our **Mercedes Sprinter Vans** provide executive-level transportation without compromise:
 
-- Seating for up to 14 passengers
+- Seating for up to 13 passengers
 - Forward-facing captain's chairs with premium upholstery
 - Climate-controlled cabin with individual vents
 - Entertainment system for long journeys
@@ -189,11 +189,11 @@ Every vehicle in our fleet undergoes rigorous daily inspections and regular prof
     faqs: [
       {
         question: 'What types of vehicles are in the BWI Chauffeur fleet?',
-        answer: 'Our fleet includes the Mercedes-Benz E-Class and flagship S-Class, the BMW 7 Series, the Lincoln Navigator and Chevrolet Suburban SUVs, and 14-passenger Mercedes Sprinter vans — covering solo executives, families, and large groups.',
+        answer: 'Our fleet includes the Mercedes-Benz E-Class and flagship S-Class, the BMW 7 Series, the Lincoln Navigator and Chevrolet Suburban SUVs, and 13-passenger Mercedes Sprinter vans — covering solo executives, families, and large groups.',
       },
       {
         question: 'How many passengers can your largest vehicle hold?',
-        answer: 'The Mercedes Sprinter van seats up to 14 passengers with dedicated luggage space, forward-facing captain-style seats, WiFi, and climate control — ideal for weddings, conferences, and group airport transfers.',
+        answer: 'The Mercedes Sprinter van seats up to 13 passengers with dedicated luggage space, forward-facing captain-style seats, WiFi, and climate control — ideal for weddings, conferences, and group airport transfers.',
       },
       {
         question: 'Can I request a specific vehicle when I book?',
@@ -288,7 +288,7 @@ Need a chauffeur for multiple stops or extended periods? Our hourly service prov
 
 For corporate events, conferences, or family gatherings, our group transportation services ensure everyone travels together in comfort:
 
-- Mercedes Sprinter Vans (up to 14 passengers)
+- Mercedes Sprinter Vans (up to 13 passengers)
 - Multiple vehicle coordination for large groups
 - Convention center and hotel transfers
 - Airport group pickups and drop-offs
@@ -330,7 +330,7 @@ Experience the best of the DMV region with our custom tour services:
       },
       {
         question: 'Can you handle large group and corporate events?',
-        answer: 'Absolutely. We coordinate multi-vehicle movements for conferences, weddings, and corporate offsites, including Sprinter vans for up to 14 passengers and on-site transportation coordination for larger events.',
+        answer: 'Absolutely. We coordinate multi-vehicle movements for conferences, weddings, and corporate offsites, including Sprinter vans for up to 13 passengers and on-site transportation coordination for larger events.',
       },
       {
         question: 'Do you offer hourly chauffeur service?',
@@ -1251,7 +1251,7 @@ Our chauffeurs are familiar with Maryland's premier wedding venues:
 | BMW 7 Series | 3 | VIP Family Members |
 | Lincoln Navigator | 5 | Bridal Party |
 | Chevrolet Suburban | 5 | Groomsmen |
-| Mercedes Sprinter | 14 | Guest Shuttles |
+| Mercedes Sprinter | 13 | Guest Shuttles |
 
 ### Wedding Day Timeline Example
 
@@ -1579,7 +1579,7 @@ Here is what we honestly recommend to people based on the situation:
 - **Business traveler with a 9 a.m. meeting downtown:** Pre-arranged chauffeur. Period. Predictable, professional, and you walk into the office calm instead of frazzled.
 - **Family of four with luggage heading to a hotel:** Pre-arranged Suburban or Navigator. Cheaper than two Ubers plus less hassle.
 - **College student on a budget, light bags:** Light Rail.
-- **Group of 6–14 returning from a wedding or conference:** Sprinter van. Everyone fits, luggage fits, one bill.
+- **Group of 6–13 returning from a wedding or conference:** Sprinter van. Everyone fits, luggage fits, one bill.
 
 ## Real Travel Times by Destination
 
@@ -1686,7 +1686,7 @@ Our most-requested executive vehicles:
 - **Mercedes-Benz S-Class:** C-suite, board members, client-facing arrivals. The classic executive sedan.
 - **BMW 7 Series:** Same role as S-Class — alternative for execs who prefer the BMW driving feel.
 - **Lincoln Navigator & Chevrolet Suburban:** Two to four executives traveling together, plus luggage. Or family travel for relocating execs.
-- **Mercedes Sprinter Van:** Board meetings, leadership offsites, recruiting events. Up to 14 passengers with WiFi, captain's chairs, and conference seating.
+- **Mercedes Sprinter Van:** Board meetings, leadership offsites, recruiting events. Up to 13 passengers with WiFi, captain's chairs, and conference seating.
 
 See the [full fleet](/services) for current vehicle specs.
 
@@ -1891,7 +1891,7 @@ If you are coming for a wedding, Ravens-related travel, or a corporate retreat w
 
 In our Mercedes E-Class or S-Class, the trip is genuinely pleasant. The cabin is quiet, climate-controlled, and there is enough legroom that you can stretch out. We pack a small cooler of bottled water for OC runs. There is WiFi. Phone chargers in every seat.
 
-For families heading to a beach week, our Lincoln Navigator or Chevrolet Suburban handles up to 5 passengers plus a week's worth of luggage. For larger groups — a 12-person wedding party, a corporate retreat — the Mercedes Sprinter handles 14 passengers comfortably with overhead bin space.
+For families heading to a beach week, our Lincoln Navigator or Chevrolet Suburban handles up to 5 passengers plus a week's worth of luggage. For larger groups — a 12-person wedding party, a corporate retreat — the Mercedes Sprinter handles 13 passengers comfortably with overhead bin space.
 
 We make one bathroom stop typically — usually at the **Royal Farms or Wawa just past Cambridge** (around the 90-minute mark). Long enough to grab coffee, short enough to keep moving.
 
@@ -1951,7 +1951,7 @@ We do BWI to Ocean City flat-rate transfers year-round. Off-season (October thro
     slug: 'group-transportation-bwi-airport',
     title: 'Group Transportation from BWI Airport — Mercedes Sprinter Van Service',
     seoTitle: 'Group Transportation from BWI Airport | BWI Chauffeur',
-    seoDescription: 'Group transportation from BWI Airport in Mercedes Sprinter vans for up to 14 passengers. Weddings, conferences, family travel. Call 877-609-1919.',
+    seoDescription: 'Group transportation from BWI Airport in Mercedes Sprinter vans for up to 13 passengers. Weddings, conferences, family travel. Call 877-609-1919.',
     excerpt: 'Moving a group from BWI is a different problem than moving one person. Here is how a Sprinter van service actually works — and how to plan it right.',
     date: '2026-02-10',
     author: 'Operations Team',
@@ -1968,7 +1968,7 @@ A single **Mercedes Sprinter van** solves the entire problem in one vehicle. Her
 
 Our Sprinters are configured for executive group travel — not the cattle-car shuttle vans you see at hotel parking lots. Each one seats:
 
-- **14 passengers** in forward-facing captain-style seats
+- **13 passengers** in forward-facing captain-style seats
 - Plus a dedicated luggage area at the rear that holds **12–14 standard checked bags**
 - Or **8–10 large bags plus oversized items** like golf clubs, ski equipment, or strollers
 
@@ -2006,7 +2006,7 @@ A single Sprinter from BWI to downtown Baltimore is **one flat quoted rate**. Th
 
 BWI to a wedding venue in Annapolis: **one flat quoted rate** in a Sprinter. Three Ubers: usually more, if you are lucky.
 
-BWI to Bethesda or DC for a corporate offsite: **one flat quoted rate** in a Sprinter for 8–14 execs. Split across the group, the per-person math works out to less than each of them would pay for a coffee plus an Uber, with a fraction of the friction.
+BWI to Bethesda or DC for a corporate offsite: **one flat quoted rate** in a Sprinter for 8–13 execs. Split across the group, the per-person math works out to less than each of them would pay for a coffee plus an Uber, with a fraction of the friction.
 
 [Get a custom group quote in 60 seconds](/booking).
 
@@ -2035,7 +2035,7 @@ For more on our group capabilities and other services, see our [full services pa
     faqs: [
       {
         question: 'How many passengers does the Mercedes Sprinter van hold?',
-        answer: 'Up to 14 passengers in forward-facing captain-style seats, plus dedicated luggage space for 12 to 14 standard checked bags. Overhead bins, WiFi, climate control, and phone chargers are standard.',
+        answer: 'Up to 13 passengers in forward-facing captain-style seats, plus dedicated luggage space for 12 to 14 standard checked bags. Overhead bins, WiFi, climate control, and phone chargers are standard.',
       },
       {
         question: 'How much does a Sprinter van from BWI to Baltimore cost?',
@@ -2299,7 +2299,7 @@ What you're picturing: a long Lincoln Town Car or Chrysler 300 stretch, polished
 
 ### The Modern Chauffeured Approach — SUV or Sprinter
 
-What you're picturing instead: a 2024+ Lincoln Navigator or Chevy Suburban for 5–6 kids, or a Mercedes Sprinter van with captain's chairs for 8–14 kids. Polished, modern, professionally driven.
+What you're picturing instead: a 2024+ Lincoln Navigator or Chevy Suburban for 5–6 kids, or a Mercedes Sprinter van with captain's chairs for 8–13 kids. Polished, modern, professionally driven.
 
 **Pros:**
 
@@ -2328,7 +2328,7 @@ For a typical 5-hour Maryland prom block (5 p.m. pickup, photos at homes, dinner
 | Stretch Chrysler 300 | 10 | Higher | Moderate |
 | Lincoln Navigator | 5 | Lower total | Higher per person |
 | Chevy Suburban | 5 | Lower total | Higher per person |
-| Mercedes Sprinter (luxury) | 14 | Highest total | Lowest per person |
+| Mercedes Sprinter (luxury) | 13 | Highest total | Lowest per person |
 
 Per-person, a fully-loaded **Sprinter is actually the cheapest** modern option. And it's a much nicer ride than a stretch.
 
@@ -2338,7 +2338,7 @@ In our experience working with Maryland families, the booking pattern that works
 
 **For 5–6 kids:** One Lincoln Navigator or Chevy Suburban. Splits to a reasonable per-kid share for a 5-hour block, vehicle is brand-new, chauffeur is professional, parents have a single point of contact for the night.
 
-**For 8–14 kids:** One Mercedes Sprinter van. Splits to the lowest per-kid share for a 5-hour block, with captain's chairs, USB charging, climate control, and Bluetooth audio.
+**For 8–13 kids:** One Mercedes Sprinter van. Splits to the lowest per-kid share for a 5-hour block, with captain's chairs, USB charging, climate control, and Bluetooth audio.
 
 **For 15+ kids:** Two Sprinters or a Sprinter + an Navigator. We coordinate the night as one booking with one bill that we split among families.
 
@@ -2799,7 +2799,7 @@ We quote one flat rate from BWI to Washington, DC — starting with the **Merced
 | Mercedes E-Class | 1–3 | Base flat rate |
 | Mercedes S-Class | 1–3 | Premium tier |
 | Lincoln Navigator / Suburban | 1–5 | SUV tier |
-| Mercedes Sprinter | up to 14 | Group tier |
+| Mercedes Sprinter | up to 13 | Group tier |
 
 Every rate includes tolls, fuel, flight tracking, and the chauffeur. [Get your exact quote here](/booking).
 
@@ -2845,7 +2845,7 @@ Lock in one price for the whole trip — no surge, no meter, no surprises. [Rese
     faqs: [
       {
         question: 'How much is a flat-rate car service from BWI to DC?',
-        answer: 'We quote one flat rate, starting with the Mercedes E-Class and scaling by vehicle — S-Class, Navigator or Suburban, and the 14-passenger Sprinter. Every rate includes tolls, fuel, flight tracking, and the chauffeur, with no surge or meter. Contact us for exact pricing.',
+        answer: 'We quote one flat rate, starting with the Mercedes E-Class and scaling by vehicle — S-Class, Navigator or Suburban, and the 13-passenger Sprinter. Every rate includes tolls, fuel, flight tracking, and the chauffeur, with no surge or meter. Contact us for exact pricing.',
       },
       {
         question: 'How long does the BWI to DC drive take?',
@@ -2967,7 +2967,7 @@ Before you think about limousines or Sprinters, map the day: getting-ready locat
 Most full weddings combine three layers:
 
 - **The couple's car** — a chauffeured luxury sedan or SUV for the ceremony arrival and the reception exit. An S-Class or Navigator photographs beautifully and keeps a wedding gown uncrushed.
-- **The wedding party vehicle** — a 14-passenger Mercedes Sprinter keeps the party together, on schedule, and out of a twelve-car caravan between photo locations.
+- **The wedding party vehicle** — a 13-passenger Mercedes Sprinter keeps the party together, on schedule, and out of a twelve-car caravan between photo locations.
 - **Guest shuttles** — looping vehicles between host hotels and the venue, timed to ceremony start and staggered at night's end so early-leavers and last-dancers both get home.
 
 You don't always need all three, but naming them separately prevents the most common mistake: booking a beautiful car for the couple and leaving eighty guests to solve rural-venue parking on their own.
@@ -3019,7 +3019,7 @@ Whether you're a couple planning your own day or a planner coordinating your ten
       },
       {
         question: 'What vehicles work best for a wedding party?',
-        answer: 'A 14-passenger Mercedes Sprinter is the modern standard — everyone rides together, gowns and suits stay uncrushed, and the group arrives on schedule. Couples typically add a luxury sedan or SUV, such as an S-Class or Navigator, for the ceremony arrival and reception send-off.',
+        answer: 'A 13-passenger Mercedes Sprinter is the modern standard — everyone rides together, gowns and suits stay uncrushed, and the group arrives on schedule. Couples typically add a luxury sedan or SUV, such as an S-Class or Navigator, for the ceremony arrival and reception send-off.',
       },
       {
         question: 'How much does wedding transportation cost in Maryland?',
@@ -3240,7 +3240,7 @@ Maryland proms cluster tightly across late April and May, and every school in th
 
 - **Couples and small groups (2–4):** a chauffeured luxury sedan — an S-Class arrival photographs as well as any stretch and costs less.
 - **Friend groups (6–10):** a luxury SUV like an Navigator or Suburban keeps a mid-size group together comfortably.
-- **The whole crew (up to 14):** the Mercedes Sprinter is the modern prom standard — room to stand, everyone together, one pickup order and one drop-off plan.
+- **The whole crew (up to 13):** the Mercedes Sprinter is the modern prom standard — room to stand, everyone together, one pickup order and one drop-off plan.
 
 Traditional stretch limousines still have their fans, and we compare the options honestly in our [prom limo versus chauffeur breakdown](/blog/maryland-prom-limo-vs-chauffeur). The short version: groups increasingly choose Sprinters for space and photos, sedans for elegance.
 
@@ -3286,7 +3286,7 @@ Prom should be memorable for the right reasons — the photos, the entrance, the
       },
       {
         question: 'What is the best vehicle for a prom group?',
-        answer: 'For groups up to 14, the Mercedes Sprinter is the modern favorite — everyone rides together with room for dresses and photos. Couples and small groups often choose a chauffeured S-Class or Navigator, which makes an elegant entrance at a lower cost than a stretch.',
+        answer: 'For groups up to 13, the Mercedes Sprinter is the modern favorite — everyone rides together with room for dresses and photos. Couples and small groups often choose a chauffeured S-Class or Navigator, which makes an elegant entrance at a lower cost than a stretch.',
       },
     ],
     relatedPosts: [18, 5, 2],
@@ -3313,7 +3313,7 @@ One important note before the numbers: when people search "BWI limo," they almos
 
 **Distance and route.** A trip from BWI to downtown Baltimore is roughly 10 miles; to Washington DC it's about 32; to Ocean City it's 145. Flat rates scale with mileage and expected drive time, including predictable toll segments like I-95 or the ICC.
 
-**Vehicle class.** A luxury sedan (Mercedes E-Class, BMW 5/7 Series) is the baseline. A premium SUV (Lincoln Navigator, Chevrolet Suburban) typically adds $30–$60 to the same route because of capacity and operating cost. A 14-passenger Mercedes Sprinter runs higher still, but divided among a group it's often the cheapest per-person option on the lot.
+**Vehicle class.** A luxury sedan (Mercedes E-Class, BMW 5/7 Series) is the baseline. A premium SUV (Lincoln Navigator, Chevrolet Suburban) typically adds $30–$60 to the same route because of capacity and operating cost. A 13-passenger Mercedes Sprinter runs higher still, but divided among a group it's often the cheapest per-person option on the lot.
 
 **What's bundled in.** This is where quotes stop being comparable. A true all-inclusive flat rate covers tolls, fuel, airport fees, and flight-tracked wait time. A teaser rate that adds those afterward can grow 25–40% by the time you're charged.
 
@@ -3685,7 +3685,7 @@ The second pillar is **hourly chauffeured service**: one vehicle and one chauffe
 
 ### Groups, Events, and the Convention Calendar
 
-Baltimore's corporate calendar runs through the Convention Center, Camden Yards corporate suites, board retreats on the Eastern Shore, and holiday events across Harbor East. For these, [Sprinter group transportation](/blog/group-transportation-bwi-airport) moves teams of 10–14 in one vehicle — conference shuttles from hotel blocks, client entertainment nights where nobody drives, all-hands offsites that start on time because everyone arrived together. Event coordinators get a single dispatch contact rather than a dozen ride confirmations.
+Baltimore's corporate calendar runs through the Convention Center, Camden Yards corporate suites, board retreats on the Eastern Shore, and holiday events across Harbor East. For these, [Sprinter group transportation](/blog/group-transportation-bwi-airport) moves teams of 10–13 in one vehicle — conference shuttles from hotel blocks, client entertainment nights where nobody drives, all-hands offsites that start on time because everyone arrived together. Event coordinators get a single dispatch contact rather than a dozen ride confirmations.
 
 ### The Chauffeur Standard — and Discretion
 
