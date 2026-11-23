@@ -48,7 +48,7 @@ const FAQPage = () => {
         },
         {
           question: 'What payment methods do you accept?',
-          answer: 'We accept all major credit cards (Visa, MasterCard, American Express, Discover), corporate accounts with approved credit, and can arrange direct billing for established business clients. Payment is typically collected after the service is completed.'
+          answer: 'We accept all major credit cards (Visa, MasterCard, American Express, Discover), corporate accounts with approved credit, and can arrange direct billing for established business clients. Your card is charged once your reservation and flat rate are confirmed with you, never at the moment you submit an online request.'
         },
         {
           question: 'Do you have surge pricing like ride-share apps?',

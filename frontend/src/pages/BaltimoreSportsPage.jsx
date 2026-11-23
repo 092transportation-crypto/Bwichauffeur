@@ -17,7 +17,7 @@ const baseSportsFaqs = [
   },
   {
     q: 'Can you take a group to the game?',
-    a: 'Yes. Our Mercedes Sprinter vans fit up to 14 passengers. Everyone rides together and arrives at the same time.',
+    a: 'Yes. Our Mercedes Sprinter vans fit up to 13 passengers. Everyone rides together and arrives at the same time.',
   },
   {
     q: 'How far in advance should I book game day transportation?',
@@ -154,8 +154,8 @@ const BaltimoreSportsPage = () => {
               </div>
               <div className="relative">
                 <img
-                  src="/images/stock/pexels-128457.webp"
-                  alt="Panoramic view of a packed football stadium during a game"
+                  src="https://images.unsplash.com/photo-1611706314453-9e1a6706b1a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxCYWx0aW1vcmUlMjBSYXZlbnMlMjBORkwlMjBmb290YmFsbCUyMHN0YWRpdW18ZW58MHx8fHwxNzY5MTI2MzYxfDA&ixlib=rb-4.1.0&q=70&w=1000&auto=format"
+                  alt="Overhead view of the field and seating bowl at M&T Bank Stadium in Baltimore"
                   loading="lazy"
                   decoding="async"
                   className="rounded-2xl shadow-2xl shadow-purple-900/30"
@@ -254,7 +254,7 @@ const BaltimoreSportsPage = () => {
                 {
                   icon: Users,
                   title: 'Group Transportation',
-                  description: 'Bring the whole crew in our Mercedes Sprinter vans. Up to 14 passengers per vehicle.'
+                  description: 'Bring the whole crew in our Mercedes Sprinter vans. Up to 13 passengers per vehicle.'
                 },
                 {
                   icon: Shield,
@@ -304,7 +304,7 @@ const BaltimoreSportsPage = () => {
                 {
                   name: 'Group',
                   vehicle: 'Mercedes Sprinter',
-                  passengers: '6-14 passengers',
+                  passengers: '6-13 passengers',
                   features: ['Round-trip transportation', 'Professional chauffeur', 'Entertainment system', 'Climate controlled', 'Perfect for tailgate groups']
                 }
               ].map((pkg, index) => (

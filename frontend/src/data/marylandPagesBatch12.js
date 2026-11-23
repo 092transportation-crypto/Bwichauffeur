@@ -34,8 +34,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -432,7 +432,7 @@ export const MARYLAND_BATCH12 = [
       { q: "How much does a transfer between BWI and DCA cost?", a: "It is one flat rate confirmed before you book, the same in either direction. Call 877-609-1919 or request a quote online." },
       { q: "How long does the drive between BWI and DCA take?", a: "About 35 miles and 40–55 minutes via the BW Parkway and the Capital Beltway, depending on traffic. Your chauffeur monitors conditions in real time." },
       { q: "Do you track my inbound flight for a connecting trip like this?", a: "Yes. The pickup is timed to your actual arriving flight, with 45 minutes of complimentary wait time on domestic arrivals and 60 minutes on international, so a delayed landing does not jeopardize the connection." },
-      { q: "Can you handle a group or an airline crew transfer between BWI and DCA?", a: "Yes. Lincoln Navigators and Suburbans seat six with luggage, and Mercedes Sprinter vans carry up to 14 passengers for larger groups or crews." },
+      { q: "Can you handle a group or an airline crew transfer between BWI and DCA?", a: "Yes. Lincoln Navigators seat six and Suburbans seat five with luggage, and Mercedes Sprinter vans carry up to 13 passengers for larger groups or crews." },
       { q: "What happens if my connecting flight changes after I book?", a: "A flight-tracked reservation adjusts automatically to a schedule change on the arriving leg. For a bigger change — a different day or airport — a quick confirmation call to dispatch is worth it." },
     ],
     related: [
@@ -874,7 +874,7 @@ export const MARYLAND_BATCH12 = [
     ],
     highlights: [
       "Round-trip shuttle runs between a hotel block and the venue on a schedule tied to your timeline",
-      "Mercedes Sprinter vans seating up to 14, with multiple vans available for larger guest counts",
+      "Mercedes Sprinter vans seating up to 13, with multiple vans available for larger guest counts",
       "A dedicated shuttle coordinator so the couple's own transportation runs independently",
       "Flat per-run pricing confirmed before the wedding, not an open-ended hourly guess",
       "Experience with limited-parking and rural Maryland venues where a shuttle solves a real logistics problem",
@@ -903,7 +903,7 @@ export const MARYLAND_BATCH12 = [
     vehicles: FLEET_ALL,
     faqs: [
       { q: "How is a guest shuttle different from booking the couple's wedding limo?", a: "A guest shuttle runs round trips for the full guest list between a hotel block and the venue on a repeating schedule, while the couple's car is a single ceremonial ride. We book and coordinate them separately so each runs smoothly." },
-      { q: "How many guests can one shuttle van carry?", a: "Each Mercedes Sprinter van seats up to 14 passengers, and we run multiple vans for larger guest counts or wider pickup windows." },
+      { q: "How many guests can one shuttle van carry?", a: "Each Mercedes Sprinter van seats up to 13 passengers, and we run multiple vans for larger guest counts or wider pickup windows." },
       { q: "Is shuttle pricing a flat rate or an hourly guess?", a: "We quote a flat rate per shuttle run based on your guest count, pickup locations and schedule, confirmed before the wedding." },
       { q: "Do you provide shuttles for venues with limited on-site parking?", a: "Yes. Limited-parking and rural Maryland venues are exactly where a guest shuttle solves the most real logistics problems, and we have experience running them at many such sites." },
       { q: "Can you run a continuous shuttle loop during a set arrival window rather than one scheduled trip?", a: "Yes. Many weddings use a continuous loop during a defined pickup window rather than a single timed run, and we plan either approach based on your guest list's needs." },
@@ -940,7 +940,7 @@ export const MARYLAND_BATCH12 = [
       "We run this as a dedicated service with Sprinter vans for group outings and sedans or SUVs for visiting clergy and individual airport transfers, priced the same flat, predictable way as every other BWI Chauffeur booking.",
     ],
     highlights: [
-      "Mercedes Sprinter vans seating up to 14 for choir trips, youth groups and congregational outings",
+      "Mercedes Sprinter vans seating up to 13 for choir trips, youth groups and congregational outings",
       "Sedans and SUVs for visiting clergy, guest speakers and individual airport transfers",
       "Experience coordinating recurring trips for weekly or seasonal congregational schedules",
       "Flat per-trip pricing confirmed before booking, with group discounts available for recurring bookings",
@@ -969,7 +969,7 @@ export const MARYLAND_BATCH12 = [
     ],
     vehicles: FLEET_ALL,
     faqs: [
-      { q: "Can you handle a choir trip or youth group retreat for our congregation?", a: "Yes. Mercedes Sprinter vans seat up to 14, and we run multiple vans together for larger groups, with one coordinated pickup and drop-off schedule." },
+      { q: "Can you handle a choir trip or youth group retreat for our congregation?", a: "Yes. Mercedes Sprinter vans seat up to 13, and we run multiple vans together for larger groups, with one coordinated pickup and drop-off schedule." },
       { q: "Do you provide airport pickups for visiting clergy or guest speakers?", a: "Yes. We provide the same flight-tracked, discreet pickup for visiting clergy and speakers that we provide any other professional traveler." },
       { q: "Can we set up a recurring arrangement for a weekly or seasonal trip?", a: "Yes. Standing arrangements are available for recurring congregational trips, so each one is simply confirmed rather than re-quoted from scratch." },
       { q: "Do you offer group discounts for recurring congregational bookings?", a: "Yes. Group and recurring-booking discounts are available — ask when you request a quote." },

@@ -29,8 +29,8 @@ const Services = () => {
     {
       icon: Users,
       title: 'Group Transportation Service',
-      description: 'Spacious Mercedes Sprinter vans for group transportation service. Perfect for corporate events, tours, or family gatherings with comfortable seating for up to 14 passengers.',
-      features: ['Up to 14 Passengers', 'Extra Luggage Space', 'Premium Comfort', 'Group Rates'],
+      description: 'Spacious Mercedes Sprinter vans for group transportation service. Perfect for corporate events, tours, or family gatherings with comfortable seating for up to 13 passengers.',
+      features: ['Up to 13 Passengers', 'Extra Luggage Space', 'Premium Comfort', 'Group Rates'],
       cta: 'Quote a Sprinter Van'
     },
     {

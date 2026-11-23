@@ -187,7 +187,7 @@ export const CONCERT_VENUES = [
     ],
     logistics: [
       'Jiffy Lube Live sits at 7800 Cellar Door Drive in Bristow, reached from I-66 via Route 29 or Prince William Parkway to Linton Hall Road. On show nights, police convert the surrounding roads to event traffic patterns, and the venue’s huge grass lots can take well over an hour to empty. Rideshare pickups are notoriously chaotic here, with surge pricing and drivers canceling rather than fighting the traffic. Our chauffeurs know the event-day road patterns and stage in positions that let you leave against the worst of the flow instead of sitting in the middle of it.',
-      'Trips run about 45 minutes from Washington DC and Tysons, an hour from Bethesda, and roughly 75 to 90 minutes from Baltimore or BWI depending on traffic. Book a one-way transfer, a round trip with post-show pickup, or hourly service if you want a pre-show dinner stop in Gainesville or Manassas. For lawn-seat groups, our SUVs and 14-passenger Sprinter vans swallow blankets, chairs, and coolers with room to spare — everyone rides together, and everyone gets dropped at their own door at the end of the night.',
+      'Trips run about 45 minutes from Washington DC and Tysons, an hour from Bethesda, and roughly 75 to 90 minutes from Baltimore or BWI depending on traffic. Book a one-way transfer, a round trip with post-show pickup, or hourly service if you want a pre-show dinner stop in Gainesville or Manassas. For lawn-seat groups, our SUVs and 13-passenger Sprinter vans swallow blankets, chairs, and coolers with room to spare — everyone rides together, and everyone gets dropped at their own door at the end of the night.',
     ],
     faqs: [
       {
@@ -565,7 +565,7 @@ export const CONCERT_VENUES = [
       },
       {
         q: 'Can you pick up a group for a show?',
-        a: 'Yes. Sedans and SUVs cover smaller groups, and our Sprinter vans seat up to 14 for a larger night out — everyone arrives and leaves together.',
+        a: 'Yes. Sedans and SUVs cover smaller groups, and our Sprinter vans seat up to 13 for a larger night out — everyone arrives and leaves together.',
       },
       {
         q: 'Do you serve the 9:30 Club from Maryland and Virginia?',
@@ -671,7 +671,7 @@ export const CONCERT_VENUES = [
       },
       {
         q: 'Can you take a group to a show at Rams Head Live?',
-        a: 'Yes. Sedans and SUVs cover smaller parties, and our Mercedes Sprinter vans seat up to 14 for a larger group night out.',
+        a: 'Yes. Sedans and SUVs cover smaller parties, and our Mercedes Sprinter vans seat up to 13 for a larger group night out.',
       },
       {
         q: 'How much does a limo to Rams Head Live cost?',

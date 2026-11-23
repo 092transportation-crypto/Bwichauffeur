@@ -54,7 +54,7 @@ For departures, build in extra time beyond the usual two-hour-domestic rule if y
 
 ### Who Books DCA Car Service
 
-DCA's traffic skews heavily business: Capitol Hill, K Street, and the Crystal City and Pentagon City corridors generate a steady run of same-day and early-morning trips, alongside leisure travelers who would rather land five minutes from a hotel than deal with a longer ride in from BWI or Dulles. Families and groups typically step up to a [Lincoln Navigator or GMC Yukon XL Denali](/luxury-fleet) for the extra luggage room, or a Mercedes Sprinter to keep a larger party together.
+DCA's traffic skews heavily business: Capitol Hill, K Street, and the Crystal City and Pentagon City corridors generate a steady run of same-day and early-morning trips, alongside leisure travelers who would rather land five minutes from a hotel than deal with a longer ride in from BWI or Dulles. Families and groups typically step up to a [Lincoln Navigator or Chevrolet Suburban](/luxury-fleet) for the extra luggage room, or a Mercedes Sprinter to keep a larger party together.
 
 ### Meet-and-Greet vs. Standard Curbside Pickup
 
@@ -99,7 +99,7 @@ Give us your flight number, terminal if you know it, and party size, and we will
       },
       {
         question: 'Can you handle a group or extra luggage at DCA?',
-        answer: 'Yes — a Lincoln Navigator or GMC Yukon XL Denali covers families with extra bags, and a Mercedes Sprinter keeps a larger group together in one vehicle.',
+        answer: 'Yes — a Lincoln Navigator or Chevrolet Suburban covers families with extra bags, and a Mercedes Sprinter keeps a larger group together in one vehicle.',
       },
     ],
     relatedPosts: [27, 369, 345],
@@ -156,7 +156,7 @@ Because a Dulles run from Baltimore or Annapolis covers real distance, a flat-ra
 
 ### Who Flies Through Dulles
 
-Dulles draws international travelers connecting through its wide-body hub, Northern Virginia business travelers for whom it is the closest major airport, and anyone booked on a long-haul West Coast or overseas nonstop that neither BWI nor DCA carries. Groups connecting internationally with a lot of luggage typically step up to a [Lincoln Navigator, GMC Yukon XL Denali, or Mercedes Sprinter](/luxury-fleet) rather than splitting across multiple sedans.
+Dulles draws international travelers connecting through its wide-body hub, Northern Virginia business travelers for whom it is the closest major airport, and anyone booked on a long-haul West Coast or overseas nonstop that neither BWI nor DCA carries. Groups connecting internationally with a lot of luggage typically step up to a [Lincoln Navigator, Chevrolet Suburban, or Mercedes Sprinter](/luxury-fleet) rather than splitting across multiple sedans.
 
 ### What Happens When an International Flight Is Delayed or Diverted
 
@@ -193,7 +193,7 @@ Give us your flight number and whether you are arriving internationally, and we 
       },
       {
         question: 'Can you handle an international arrival with a lot of luggage?',
-        answer: 'Yes — a Lincoln Navigator, GMC Yukon XL Denali, or Mercedes Sprinter handles a larger party and extra luggage from an international flight without splitting the group across vehicles.',
+        answer: 'Yes — a Lincoln Navigator, Chevrolet Suburban, or Mercedes Sprinter handles a larger party and extra luggage from an international flight without splitting the group across vehicles.',
       },
       {
         question: 'Is a flat rate to Dulles really fixed regardless of traffic?',
@@ -230,7 +230,7 @@ Your quote starts with the vehicle, the chauffeur, and the trip itself from pick
 
 ### Why the Vehicle Class You Choose Changes the Base Number
 
-A flat rate is not one single price across the board — it is a flat price for the specific vehicle class you book. A Mercedes E-Class sedan, a BMW 7 Series or S-Class, a Lincoln Navigator or GMC Yukon XL Denali, and a Mercedes Sprinter are each quoted differently, because they are different vehicles with different capacity and different operating costs. That is not a hidden fee; it is simply why two trips of the same distance can have two different flat rates if they are booked in different vehicle classes.
+A flat rate is not one single price across the board — it is a flat price for the specific vehicle class you book. A Mercedes E-Class sedan, a BMW 7 Series or S-Class, a Lincoln Navigator or Chevrolet Suburban, and a Mercedes Sprinter are each quoted differently, because they are different vehicles with different capacity and different operating costs. That is not a hidden fee; it is simply why two trips of the same distance can have two different flat rates if they are booked in different vehicle classes.
 
 ### Why Tolls and Parking Get Broken Out Separately
 
@@ -426,7 +426,7 @@ If part of the group is flying in through BWI, DCA, or IAD, plan their airport t
 
 ### Matching Vehicles to the Actual Group
 
-The fleet decision should follow the group, not the other way around: a Mercedes E-Class or BMW 7 Series for an individual executive, a [Lincoln Navigator or GMC Yukon XL Denali](/luxury-fleet) for a small leadership group of five or six, and a Mercedes Sprinter for a larger team that needs to arrive together. Splitting a 20-person group across several sedans usually costs more and creates more coordination problems than booking the right number of larger vehicles from the start.
+The fleet decision should follow the group, not the other way around: a Mercedes E-Class or BMW 7 Series for an individual executive, a [Lincoln Navigator or Chevrolet Suburban](/luxury-fleet) for a small leadership group of five or six, and a Mercedes Sprinter for a larger team that needs to arrive together. Splitting a 20-person group across several sedans usually costs more and creates more coordination problems than booking the right number of larger vehicles from the start.
 
 ### Accounting for a Mixed Local-and-Out-of-Town Group
 

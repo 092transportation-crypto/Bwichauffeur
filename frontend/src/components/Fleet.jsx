@@ -44,13 +44,13 @@ const Fleet = () => {
     {
       slug: 'luxury-suv',
       category: 'Luxury SUV',
-      name: 'GMC Yukon XL Denali 2023+ or similar',
-      image: '/images/chevy-suburban.webp',
+      name: 'Chevrolet Suburban 2023+ or similar',
+      image: '/fleet/chevrolet-suburban.webp',
       passengers: '5',
       luggage: '5',
       description:
-        'A full-size SUV with room for five riders and their luggage, popular for BWI pickups after long trips and for longer drives to DC, Northern Virginia or the Eastern Shore. GMC Yukon XL Denali or similar.',
-      alt: 'Black GMC Yukon XL Denali parked beside a private jet on an airport ramp'
+        'A full-size SUV with room for five riders and their luggage, popular for BWI pickups after long trips and for longer drives to DC, Northern Virginia or the Eastern Shore. Chevrolet Suburban or similar.',
+      alt: 'Black Chevrolet Suburban full-size SUV, front three-quarter view'
     },
     {
       slug: 'premium-suv',

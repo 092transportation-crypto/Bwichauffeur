@@ -185,7 +185,7 @@ If you are traveling from BWI, the trip runs north on I-695 or I-95 before picki
 
 ## Groups, Garden Clubs and Special Occasions
 
-Ladew is a favorite outing for garden clubs, church groups, retirement communities and visiting family. For groups, keeping everyone together on country roads is easier in one vehicle than in a convoy. Our Mercedes Sprinter vans seat up to 13 passengers, and a GMC Yukon XL Denali or Lincoln Navigator works well for a smaller family group. For a couple or a single traveler, a sedan is plenty.
+Ladew is a favorite outing for garden clubs, church groups, retirement communities and visiting family. For groups, keeping everyone together on country roads is easier in one vehicle than in a convoy. Our Mercedes Sprinter vans seat up to 13 passengers, and a Chevrolet Suburban or Lincoln Navigator works well for a smaller family group. For a couple or a single traveler, a sedan is plenty.
 
 Because Ladew is about an hour from most of the region, it is usually booked as an hourly, as-directed trip rather than a one-way ride. Our [Maryland hourly chauffeur service](/maryland-hourly-chauffeur-service) keeps the same vehicle and chauffeur with you all day, so lunch, an extra stop or a longer stroll does not require re-booking. If you are building a longer itinerary, our [private chauffeur day around the Inner Harbor and Fells Point](/blog/private-chauffeur-day-inner-harbor-fells-point-touring) is a good companion idea for another day of your visit.
 
@@ -285,7 +285,7 @@ Because the vehicle is already waiting, you are usually on your way while the ga
 
 ## Matinees, Holiday Programs and School Groups
 
-Matinees bring a different crowd: families, school groups and retirement communities. Weekday matinees sometimes overlap with university traffic, and holiday programs around December draw some of the biggest audiences of the year. For groups, one vehicle keeps everyone together: our Mercedes Sprinter vans seat up to 13 passengers, and a Lincoln Navigator or GMC Yukon XL Denali fits a smaller party with room for coats.
+Matinees bring a different crowd: families, school groups and retirement communities. Weekday matinees sometimes overlap with university traffic, and holiday programs around December draw some of the biggest audiences of the year. For groups, one vehicle keeps everyone together: our Mercedes Sprinter vans seat up to 13 passengers, and a Lincoln Navigator or Chevrolet Suburban fits a smaller party with room for coats.
 
 ## Combining the Symphony with Other Venues
 
@@ -744,7 +744,7 @@ Three museums is a lot of walking. With children, consider letting AVAM, with it
 
 ## Booking the Day
 
-With three stops and a lunch break, this is a classic hourly trip. Our [Maryland hourly chauffeur service](/maryland-hourly-chauffeur-service) keeps the same vehicle and chauffeur with you all day, so coats, shopping bags and museum-shop purchases stay in the car between stops. A sedan is ideal for a couple, and a Lincoln Navigator or GMC Yukon XL Denali works well for a family or small group.
+With three stops and a lunch break, this is a classic hourly trip. Our [Maryland hourly chauffeur service](/maryland-hourly-chauffeur-service) keeps the same vehicle and chauffeur with you all day, so coats, shopping bags and museum-shop purchases stay in the car between stops. A sedan is ideal for a couple, and a Lincoln Navigator or Chevrolet Suburban works well for a family or small group.
 
 When you are ready, [book online](/booking) or call 877-609-1919. Tell us which museums you would like to see and in what order, and we will plan the timing.
     `,
@@ -1725,7 +1725,7 @@ Even on an indoor day, the transitions are when everyone gets wet. Keep a small 
 
 These attractions are natural choices for families visiting Baltimore, grandparents in town for the weekend or travelers with a long layover at BWI. The Inner Harbor is typically about 15 to 20 minutes from BWI by car, traffic permitting.
 
-For larger families, a GMC Yukon XL Denali seats five and a Lincoln Navigator seats six, and our Mercedes Sprinter seats up to 13 for big groups or family reunions. If you are planning a broader day in the city, our guide to a [private chauffeur day around the Inner Harbor and Fells Point](/blog/private-chauffeur-day-inner-harbor-fells-point-touring) offers more ideas.
+For larger families, a Chevrolet Suburban seats five and a Lincoln Navigator seats six, and our Mercedes Sprinter seats up to 13 for big groups or family reunions. If you are planning a broader day in the city, our guide to a [private chauffeur day around the Inner Harbor and Fells Point](/blog/private-chauffeur-day-inner-harbor-fells-point-touring) offers more ideas.
 
 ## Leaving Before the Meltdown
 
@@ -1809,7 +1809,7 @@ That walk is the part that's hardest on older relatives and on parents managing 
 
 Thanksgiving weekend is when out-of-town family is in town, and the Festival of Trees is a natural outing for them. A few things to think about when you're hosting:
 
-- **One vehicle, one group.** Rather than splitting the family across two or three cars, a single larger vehicle keeps everyone together. A GMC Yukon XL seats five and a Lincoln Navigator seats six, while a Mercedes Sprinter carries up to thirteen passengers, enough for grandparents, parents and cousins in one trip. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page for details.
+- **One vehicle, one group.** Rather than splitting the family across two or three cars, a single larger vehicle keeps everyone together. A Chevrolet Suburban seats five and a Lincoln Navigator seats six, while a Mercedes Sprinter carries up to thirteen passengers, enough for grandparents, parents and cousins in one trip. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page for details.
 - **Pick up guests where they're staying.** If relatives are at a hotel near BWI or in Towson, the vehicle can collect them on the way.
 - **Combine with an airport run.** Relatives flying home on Sunday can go straight from the festival to BWI with their bags in the vehicle, which saves a trip back to the house. Airport drop-offs work well when there's a comfortable buffer before the flight.
 
@@ -1861,7 +1861,7 @@ You can [request your festival ride online](/booking) with your pickup addresses
       },
       {
         question: "What vehicle works for a big family group?",
-        answer: "A GMC Yukon XL seats five and a Lincoln Navigator seats six. For larger groups, a Mercedes Sprinter carries up to thirteen passengers, so grandparents, parents and children can travel together.",
+        answer: "A Chevrolet Suburban seats five and a Lincoln Navigator seats six. For larger groups, a Mercedes Sprinter carries up to thirteen passengers, so grandparents, parents and children can travel together.",
       },
       {
         question: "Can you take relatives to BWI after the festival?",
@@ -1907,7 +1907,7 @@ The trip from Annapolis to BWI usually runs north on I-97 and takes around half 
 
 ### Sharing a Ride With Classmates
 
-When several midshipmen are flying out of BWI within a couple of hours of each other, sharing one vehicle is often the simplest option. A GMC Yukon XL seats five and a Lincoln Navigator seats six, and a Mercedes Sprinter carries up to thirteen passengers with room for their bags. One pickup time keeps the group together, and the chauffeur can drop everyone at their airline's door at the terminal.
+When several midshipmen are flying out of BWI within a couple of hours of each other, sharing one vehicle is often the simplest option. A Chevrolet Suburban seats five and a Lincoln Navigator seats six, and a Mercedes Sprinter carries up to thirteen passengers with room for their bags. One pickup time keeps the group together, and the chauffeur can drop everyone at their airline's door at the terminal.
 
 ## Parents Booking From Out of State
 
@@ -1958,7 +1958,7 @@ Leave days book quickly because so many travelers want the same few hours. Reser
       },
       {
         question: "Can several midshipmen share one vehicle to BWI?",
-        answer: "Yes. A GMC Yukon XL seats five and a Lincoln Navigator seats six. A Mercedes Sprinter carries up to thirteen passengers with room for luggage, which suits a group flying out around the same time.",
+        answer: "Yes. A Chevrolet Suburban seats five and a Lincoln Navigator seats six. A Mercedes Sprinter carries up to thirteen passengers with room for luggage, which suits a group flying out around the same time.",
       },
       {
         question: "Can parents book the ride from out of state?",
@@ -2041,7 +2041,7 @@ Holiday travelers often underestimate how much space they'll need on the way to 
 
 - **Mercedes-Benz E-Class:** three passengers and about two standard suitcases. Good for one or two travelers with normal luggage.
 - **Lincoln Nautilus:** three passengers and up to four bags, a good step up for a couple with gifts.
-- **GMC Yukon XL:** five passengers with room for five bags.
+- **Chevrolet Suburban:** five passengers with room for five bags.
 - **Lincoln Navigator:** six passengers with room for five bags. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** up to thirteen passengers and a dedicated luggage area for large families or groups.
 
@@ -2068,7 +2068,7 @@ To reserve your ride, [book online](/booking) or call 877-609-1919 at any hour. 
       },
       {
         question: "Which vehicle should I book if I have lots of holiday luggage?",
-        answer: "A Lincoln Nautilus fits three passengers and up to four bags, a GMC Yukon XL fits five passengers and five bags, and a Lincoln Navigator fits six passengers and five bags. A Mercedes Sprinter has a dedicated luggage area for large groups.",
+        answer: "A Lincoln Nautilus fits three passengers and up to four bags, a Chevrolet Suburban fits five passengers and five bags, and a Lincoln Navigator fits six passengers and five bags. A Mercedes Sprinter has a dedicated luggage area for large groups.",
       },
       {
         question: "Should I ship gifts instead of flying with them?",
@@ -2127,7 +2127,7 @@ It helps to agree on that pickup point before kickoff. After the game, phone ser
 
 For many alumni, the Turkey Bowl is the one day of the year when the old class gets together. Groups often meet for breakfast before the game, watch together and head to a bar or someone's house afterward before splitting up for family dinners. One vehicle for the group keeps everyone together and means nobody has to drive after a celebratory toast.
 
-- A **GMC Yukon XL** seats five, and a **Lincoln Navigator** seats six.
+- A **Chevrolet Suburban** seats five, and a **Lincoln Navigator** seats six.
 - A **Mercedes Sprinter** carries up to thirteen passengers, a good fit for a reunion group or a family with several generations of alumni. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 - If the group is coming from several addresses, give us the pickup order and we'll set times so the last person isn't waiting at the curb while the first is still finding a hat.
 
@@ -2181,7 +2181,7 @@ You can [book your Turkey Bowl ride online](/booking) or call 877-609-1919 any h
       },
       {
         question: "What vehicle works for an alumni reunion group?",
-        answer: "A Mercedes Sprinter carries up to thirteen passengers, which suits a class reunion or a multigenerational family. A GMC Yukon XL seats five and a Lincoln Navigator seats six.",
+        answer: "A Mercedes Sprinter carries up to thirteen passengers, which suits a class reunion or a multigenerational family. A Chevrolet Suburban seats five and a Lincoln Navigator seats six.",
       },
       {
         question: "Can you pick up a relative at BWI on Thanksgiving morning and bring them to the game?",
@@ -2260,7 +2260,7 @@ Vacation trips usually mean more luggage than business trips. Here's how our fle
 
 - **Mercedes-Benz E-Class:** three passengers and about two standard suitcases.
 - **Lincoln Nautilus:** three passengers and up to four bags.
-- **GMC Yukon XL:** five passengers and five bags.
+- **Chevrolet Suburban:** five passengers and five bags.
 - **Lincoln Navigator:** six passengers and five bags.
 - **Mercedes Sprinter:** up to thirteen passengers with a dedicated luggage area, ideal for families or friends traveling together.
 
@@ -2297,7 +2297,7 @@ Book both directions when you book your flights. Sedan and SUV reservations can 
       },
       {
         question: "Which vehicle should I book for vacation luggage?",
-        answer: "A Lincoln Nautilus fits three passengers and four bags, a GMC Yukon XL five passengers and five bags, and a Lincoln Navigator six passengers and five bags. A Mercedes Sprinter suits larger groups.",
+        answer: "A Lincoln Nautilus fits three passengers and four bags, a Chevrolet Suburban five passengers and five bags, and a Lincoln Navigator six passengers and five bags. A Mercedes Sprinter suits larger groups.",
       },
     ],
     relatedPosts: [202, 318, 13],
@@ -2346,7 +2346,7 @@ The plunge itself takes a few minutes. The parts that take longer are getting in
 
 Many people plunge as part of a team: friends, co-workers, schools, clubs or community groups. Teams often meet up before the event, plunge together and celebrate afterward. One vehicle for the team keeps everyone together.
 
-- A **GMC Yukon XL** seats five, and a **Lincoln Navigator** seats six.
+- A **Chevrolet Suburban** seats five, and a **Lincoln Navigator** seats six.
 - A **Mercedes Sprinter** carries up to thirteen passengers and has room for bags, a good fit for a team or company group. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 - If team members are coming from different places, agree on a single meeting point, such as an office, school or park-and-ride, to keep the pickup simple.
 
@@ -2407,7 +2407,7 @@ You can [book online](/booking) or call 877-609-1919 any hour. Tell us your team
       },
       {
         question: "What vehicle works for a plunge team?",
-        answer: "A Mercedes Sprinter carries up to thirteen passengers with room for bags, which suits teams and company groups. A GMC Yukon XL seats five and a Lincoln Navigator six.",
+        answer: "A Mercedes Sprinter carries up to thirteen passengers with room for bags, which suits teams and company groups. A Chevrolet Suburban seats five and a Lincoln Navigator six.",
       },
       {
         question: "What should I bring to the Polar Bear Plunge?",
@@ -2600,7 +2600,7 @@ For families with young children, the biggest advantage of a chauffeured ride is
 ### Which Vehicle Fits Your Family
 
 - A **Lincoln Navigator** seats six with room for a stroller and bags, a good fit for a family of four or five.
-- A **GMC Yukon XL** seats five with plenty of cargo space.
+- A **Chevrolet Suburban** seats five with plenty of cargo space.
 - A **Mercedes Sprinter** carries up to thirteen passengers, ideal when grandparents, cousins or a group of families go together. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
 ## Make It a Day Downtown
@@ -2640,7 +2640,7 @@ You can [book online](/booking) or call 877-609-1919 any hour. Tell us your show
       },
       {
         question: "What vehicle works for a family group?",
-        answer: "A Lincoln Navigator seats six and a GMC Yukon XL five. For grandparents, cousins or several families together, a Mercedes Sprinter carries up to thirteen passengers.",
+        answer: "A Lincoln Navigator seats six and a Chevrolet Suburban five. For grandparents, cousins or several families together, a Mercedes Sprinter carries up to thirteen passengers.",
       },
     ],
     relatedPosts: [349, 317, 313],
@@ -2952,7 +2952,7 @@ Before you book any vehicle larger than an SUV, check with the Lights on the Bay
 Here's how our fleet fits different groups:
 
 - A **Lincoln Navigator** seats six and gives passengers a high seating position, which helps everyone see the lights through the windows.
-- A **GMC Yukon XL Denali** seats five with plenty of room for winter coats and blankets.
+- A **Chevrolet Suburban** seats five with plenty of room for winter coats and blankets.
 - A **Mercedes Sprinter** carries up to thirteen passengers, the natural choice for a larger family, a holiday party or a group of friends. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page for details. For groups larger than thirteen, we can send two or more Sprinters, subject to the organizer's vehicle rules.
 
 Higher seating in an SUV or Sprinter usually gives rear passengers a better view than a low car, which matters at a show you watch through the glass.
@@ -3201,7 +3201,7 @@ With hourly service, the vehicle stays with you all evening, so you can move bet
 The streets around 34th Street are tight, so the right vehicle balances group size with how easily it fits the neighborhood:
 
 - A **Mercedes-Benz E-Class** sedan seats three and is the easiest fit on narrow streets for a couple or a small group.
-- A **GMC Yukon XL Denali** seats five, with room for winter coats, strollers and shopping bags.
+- A **Chevrolet Suburban** seats five, with room for winter coats, strollers and shopping bags.
 - A **Lincoln Navigator** seats six, a good fit for a family with grandparents visiting for the holidays.
 - A **Mercedes Sprinter** carries up to thirteen passengers, the natural choice for an office outing, a big family or a group of friends. Because the block and the streets around it are narrow, a Sprinter usually drops off and picks up at a wider street nearby, so plan on a slightly longer walk. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page for details.
 
@@ -3318,7 +3318,7 @@ With hourly service, the vehicle stays with you for the whole night, so you can 
 Mount Vernon's streets are narrow and busy on event nights, so match the vehicle to your group:
 
 - A **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class** sedan seats three and is the easiest fit for a couple or a small group. See our [Business Sedan](/fleet/business-sedan) page.
-- A **GMC Yukon XL Denali** seats five, with room for winter coats and strollers.
+- A **Chevrolet Suburban** seats five, with room for winter coats and strollers.
 - A **Lincoln Navigator** seats six, a good choice for a family evening with grandparents or out-of-town guests.
 - A **Mercedes Sprinter** carries up to thirteen passengers, the natural fit for an office holiday outing or a large family. Because of the closures, a Sprinter usually drops off and picks up on a wider street a little farther from the squares. For larger groups, we can send two or more Sprinters.
 
@@ -3431,7 +3431,7 @@ Christmas travel often means more people and more bags than a normal trip: grand
 
 - A **Mercedes-Benz E-Class** sedan seats three, a good fit for one or two travelers with standard bags.
 - A **Lincoln Nautilus** seats three with a little more cargo room for winter coats and extra luggage.
-- A **GMC Yukon XL Denali** seats five and has an extended cargo area behind the third row, the usual step up for a family with full holiday luggage.
+- A **Chevrolet Suburban** seats five and has an extended cargo area behind the third row, the usual step up for a family with full holiday luggage.
 - A **Lincoln Navigator** seats six with luggage, a good fit for a larger family.
 - A **Mercedes Sprinter** carries up to thirteen passengers, the right choice when the whole extended family is landing at once. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
@@ -3544,7 +3544,7 @@ Skis and snowboards are long, ski boots are bulky, and winter clothing takes up 
 Here's how our fleet lines up for a ski trip, using the seating and luggage capacity listed for each vehicle:
 
 - A **Lincoln Nautilus** seats three with room for four bags, a fit for a couple or small group renting gear at the mountain.
-- A **GMC Yukon XL Denali** seats five with room for five bags, and its extended cargo area is the most common choice for a family bringing their own equipment. See our [Luxury SUV](/fleet/luxury-suv) page.
+- A **Chevrolet Suburban** seats five with room for five bags, and its extended cargo area is the most common choice for a family bringing their own equipment. See our [Luxury SUV](/fleet/luxury-suv) page.
 - A **Lincoln Navigator** seats six with room for five bags, good for a slightly larger group with moderate gear.
 - A **Mercedes Sprinter** carries up to thirteen passengers with room for thirteen bags, the right choice for a ski club, a church youth group or several families traveling together. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
 
@@ -3577,7 +3577,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us the resort, your g
       },
       {
         question: "Which vehicle fits skis and snowboards?",
-        answer: "The GMC Yukon XL Denali (5 passengers) and Lincoln Navigator (6) fit a family with gear, and the Mercedes Sprinter (13) suits larger groups. Tell us exactly what equipment you're bringing when you book.",
+        answer: "The Chevrolet Suburban (5 passengers) and Lincoln Navigator (6) fit a family with gear, and the Mercedes Sprinter (13) suits larger groups. Tell us exactly what equipment you're bringing when you book.",
       },
       {
         question: "What happens if it snows on the day of my ski trip?",
@@ -3652,7 +3652,7 @@ Tell us how many bags are going, including anything oversized like a guitar case
 
 - A **Mercedes-Benz E-Class** sedan seats three with room for two bags, a fit for one student traveling light.
 - A **Lincoln Nautilus** seats three with room for four bags, good for a student with a full semester's luggage.
-- A **GMC Yukon XL Denali** seats five with room for five bags, and a **Lincoln Navigator** seats six with room for five bags, both good for roommates or a few friends.
+- A **Chevrolet Suburban** seats five with room for five bags, and a **Lincoln Navigator** seats six with room for five bags, both good for roommates or a few friends.
 - A **Mercedes Sprinter** carries up to thirteen passengers with room for thirteen bags, the natural choice when a team, a club or a floor of friends is flying out the same morning.
 
 ## Sharing a Ride With Friends
@@ -3781,7 +3781,7 @@ With [hourly chauffeur service](/maryland-hourly-chauffeur-service), the vehicle
 Downtown Annapolis streets are narrow, so match the vehicle to your group:
 
 - A **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class** sedan seats three and is the easiest to maneuver downtown, good for a couple's evening out.
-- A **GMC Yukon XL Denali** seats five, with room for coats, blankets and shopping bags.
+- A **Chevrolet Suburban** seats five, with room for coats, blankets and shopping bags.
 - A **Lincoln Navigator** seats six, a good fit for a family or two couples. See our [Premium SUV](/fleet/premium-suv) page.
 - A **Mercedes Sprinter** carries up to thirteen passengers, a good choice for an office group, a family gathering or friends celebrating together. On a busy night it usually drops off and picks up on a wider street a short walk from the water.
 
@@ -3900,7 +3900,7 @@ A Longwood trip is long enough that comfort matters. Here's how our fleet matche
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good fit for a couple's evening or a small family.
 - **Lincoln Nautilus:** seats three with more cargo space, handy for coats, a stroller or holiday shopping bags.
-- **GMC Yukon XL Denali:** seats five, with room for everyone's winter layers.
+- **Chevrolet Suburban:** seats five, with room for everyone's winter layers.
 - **Lincoln Navigator:** seats six across three rows. A good choice when grandparents, parents and kids are all going. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, a popular choice for extended families, office outings and groups of friends. See our [Sprinter van service](/maryland-sprinter-van-service) page.
 
@@ -3953,7 +3953,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us your pickup addres
       },
       {
         question: "What vehicle is best for a family trip to Longwood?",
-        answer: "The Lincoln Navigator seats six and the GMC Yukon XL Denali seats five. For larger groups, the Mercedes Sprinter carries up to thirteen passengers. Car seats are available on request for young children.",
+        answer: "The Lincoln Navigator seats six and the Chevrolet Suburban seats five. For larger groups, the Mercedes Sprinter carries up to thirteen passengers. Car seats are available on request for young children.",
       },
     ],
     relatedPosts: [393, 405, 379],
@@ -4038,7 +4038,7 @@ Main Street is narrow, so match the vehicle to your group and your shopping list
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. The easiest vehicle to maneuver on narrow streets, and good for a couple or a small group.
 - **Lincoln Nautilus:** seats three with extra cargo space, useful when you expect a lot of bags.
-- **GMC Yukon XL Denali:** seats five, with plenty of room for packages and coats.
+- **Chevrolet Suburban:** seats five, with plenty of room for packages and coats.
 - **Lincoln Navigator:** seats six, a good fit for a family outing or two couples.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for an office outing, a book club or a group of friends. On busy evenings, it usually stops on a wider street a short walk from Main Street.
 
@@ -4142,7 +4142,7 @@ A single Mercedes Sprinter van keeps everyone together, from departure to the ri
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A comfortable choice for a couple or a small family on a long drive.
 - **Lincoln Nautilus:** seats three with extra cargo space.
-- **GMC Yukon XL Denali:** seats five, with room for winter coats and bags.
+- **Chevrolet Suburban:** seats five, with room for winter coats and bags.
 - **Lincoln Navigator:** seats six across three rows, a good fit for a family with grandparents. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the most common choice for church groups and larger families.
 
@@ -4272,7 +4272,7 @@ New York is outside our everyday local area, so this is booked as a long-distanc
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A comfortable choice for a couple or a small family with a few bags.
 - **Lincoln Nautilus:** seats three with more cargo room than a sedan.
-- **GMC Yukon XL Denali:** seats five, with plenty of space for suitcases and shopping bags.
+- **Chevrolet Suburban:** seats five, with plenty of space for suitcases and shopping bags.
 - **Lincoln Navigator:** seats six across three rows, a good fit for a larger family. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the right choice for a group of friends, an office outing or several families traveling together. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -4320,7 +4320,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us your group size, p
       },
       {
         question: "What vehicle works for a group of friends going to New York?",
-        answer: "The Mercedes Sprinter carries up to thirteen passengers with room for luggage. For smaller groups, the six-seat Lincoln Navigator or five-seat GMC Yukon XL Denali work well.",
+        answer: "The Mercedes Sprinter carries up to thirteen passengers with room for luggage. For smaller groups, the six-seat Lincoln Navigator or five-seat Chevrolet Suburban work well.",
       },
       {
         question: "Can you take us to Baltimore Penn Station or the BWI Rail Station instead?",
@@ -4388,7 +4388,7 @@ Driving to Winterfest yourself is an option, but a chauffeured trip has a few ad
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A comfortable ride for a couple.
 - **Lincoln Nautilus:** seats three, with extra cargo space for overnight bags.
-- **GMC Yukon XL Denali:** seats five, with room for luggage and winter coats.
+- **Chevrolet Suburban:** seats five, with room for luggage and winter coats.
 - **Lincoln Navigator:** seats six across three rows, a good fit for a family with grandparents. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for an extended family, a church group or a group of friends.
 
@@ -4494,7 +4494,7 @@ Hanukkah parties often run late, and December evenings in Maryland can be cold, 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A comfortable ride for a couple or a grandparent.
 - **Lincoln Nautilus:** seats three, with extra cargo space for gifts and luggage.
-- **GMC Yukon XL Denali:** seats five, a good fit for a family arriving together with suitcases.
+- **Chevrolet Suburban:** seats five, a good fit for a family arriving together with suitcases.
 - **Lincoln Navigator:** seats six across three rows.
 - **Mercedes Sprinter:** carries up to thirteen passengers, useful when you're bringing a large extended family from BWI to one home or taking a group to a community event.
 
@@ -4618,7 +4618,7 @@ Downtown Annapolis has tight streets, so match the vehicle to your group:
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, and easy to maneuver on narrow streets.
 - **Lincoln Nautilus:** seats three, with extra space for shopping bags.
-- **GMC Yukon XL Denali:** seats five, with plenty of room for packages and coats.
+- **Chevrolet Suburban:** seats five, with plenty of room for packages and coats.
 - **Lincoln Navigator:** seats six, a good fit for two couples or a family.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for an office outing or a group of friends. On a busy downtown evening, it may stop on a wider street a short walk from Main Street.
 
@@ -4730,7 +4730,7 @@ For non-airport pickups, 15 minutes of complimentary wait time is included. With
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. Good for a couple or a single household.
 - **Lincoln Nautilus:** seats three, a comfortable choice for short rides home.
-- **GMC Yukon XL Denali:** seats five, useful when one vehicle needs to drop off two couples.
+- **Chevrolet Suburban:** seats five, useful when one vehicle needs to drop off two couples.
 - **Lincoln Navigator:** seats six, a good fit for a larger household or two couples heading the same way.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the best choice for a parking-lot shuttle or taking several guests home in one trip.
 
@@ -4842,7 +4842,7 @@ For non-airport pickups, 15 minutes of complimentary wait time is included. With
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. Ideal for a couple's evening out.
 - **Lincoln Nautilus:** seats three, with extra room for shopping bags.
-- **GMC Yukon XL Denali:** seats five, a good fit for two couples.
+- **Chevrolet Suburban:** seats five, a good fit for two couples.
 - **Lincoln Navigator:** seats six across three rows, comfortable for a family or a group of friends.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for an office holiday outing or a big group dinner. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -4961,7 +4961,7 @@ Many families turn The Nutcracker into an annual tradition, with the same outing
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. Good for a parent and two children, or a couple.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, a good fit for a family of five.
+- **Chevrolet Suburban:** seats five, a good fit for a family of five.
 - **Lincoln Navigator:** seats six across three rows, a good fit for a family with grandparents.
 - **Mercedes Sprinter:** carries up to thirteen passengers, useful for a group of families or a dance school group. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -5076,7 +5076,7 @@ For a team or delegation visiting APL, we can coordinate vehicles from BWI or ar
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good fit for an executive or a pair of visitors.
 - **Lincoln Nautilus:** seats three, with extra cargo space for equipment cases.
-- **GMC Yukon XL Denali:** seats five, useful for a small team with luggage.
+- **Chevrolet Suburban:** seats five, useful for a small team with luggage.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the best choice for a delegation. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -5193,7 +5193,7 @@ The train from Baltimore Penn Station to Philadelphia is an option for a couple 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A comfortable ride for a couple.
 - **Lincoln Nautilus:** seats three, with extra room for shopping bags.
-- **GMC Yukon XL Denali:** seats five, a good fit for a family.
+- **Chevrolet Suburban:** seats five, a good fit for a family.
 - **Lincoln Navigator:** seats six across three rows. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for a group of friends, a church group or an office outing.
 
@@ -5306,7 +5306,7 @@ If family members are flying in for Christmas, we can pick them up at BWI and ta
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good fit for a couple or a grandparent.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five.
+- **Chevrolet Suburban:** seats five.
 - **Lincoln Navigator:** seats six across three rows, a good fit for a family with grandparents.
 - **Mercedes Sprinter:** carries up to thirteen passengers, useful for a large extended family attending together. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -5405,7 +5405,7 @@ For non-airport pickups, 15 minutes of complimentary wait time is included. With
 
 ## Choosing a Vehicle
 
-- **GMC Yukon XL Denali:** seats five, a good fit for a small group of friends.
+- **Chevrolet Suburban:** seats five, a good fit for a small group of friends.
 - **Lincoln Navigator:** seats six across three rows. See our [Premium SUV](/fleet/premium-suv) page.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the most popular choice for holiday bar crawls and office outings. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail, and our [Sprinter Executive](/fleet/sprinter-executive) page covers the upgraded interior many groups choose for a night out.
 - **For couples,** the **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class** seats three.
@@ -5524,7 +5524,7 @@ Many APG visits last several days. You can book each ride separately, or set up 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good fit for an executive or a pair of visitors.
 - **Lincoln Nautilus:** seats three, with extra space for equipment or luggage.
-- **GMC Yukon XL Denali:** seats five, useful for a small team.
+- **Chevrolet Suburban:** seats five, useful for a small team.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** carries up to thirteen passengers, the best choice for a delegation or a team visit. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -5630,7 +5630,7 @@ Many travelers come home after the holidays with more than they left with: gifts
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, with room for a few suitcases.
 - **Lincoln Nautilus:** seats three, with more cargo space than a sedan.
-- **GMC Yukon XL Denali:** seats five, with an extended cargo area for a family's luggage or ski gear.
+- **Chevrolet Suburban:** seats five, with an extended cargo area for a family's luggage or ski gear.
 - **Lincoln Navigator:** seats six across three rows.
 - **Mercedes Sprinter:** carries up to thirteen passengers with a dedicated luggage area, good for a large family or a group returning together.
 
@@ -5748,7 +5748,7 @@ For non-airport pickups, 15 minutes of complimentary wait time is included.
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good choice for a couple's dinner.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, a good fit for two couples.
+- **Chevrolet Suburban:** seats five, a good fit for two couples.
 - **Lincoln Navigator:** seats six across three rows, for a family or group of friends.
 - **Mercedes Sprinter:** carries up to thirteen passengers, good for a team dinner or a big group celebration. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
@@ -5862,7 +5862,7 @@ Winter weddings often draw guests who fly in for the holidays. If guests are arr
 
 - **BMW 7 Series / Mercedes S-Class:** seats three. A classic choice for the couple's getaway car.
 - **Mercedes-Benz E-Class:** seats three, for parents or grandparents.
-- **GMC Yukon XL Denali** (five passengers) or **Lincoln Navigator** (six passengers): good for the wedding party, with room for garment bags and coats.
+- **Chevrolet Suburban** (five passengers) or **Lincoln Navigator** (six passengers): good for the wedding party, with room for garment bags and coats.
 - **Mercedes Sprinter:** up to thirteen passengers, for the bridal party or a guest shuttle. Our [Sprinter van service](/maryland-sprinter-van-service) page has more detail.
 
 ## Booking Tips for a Winter Wedding
@@ -5944,7 +5944,7 @@ Many attendees stay at hotels near the convention center, so a common pattern is
 Exhibitors usually have the longest days: early move-in, long show hours and teardown at the end. A few tips:
 
 - **Book early-morning pickups for move-in days**, especially if you're carrying sample cases, banners or display materials that fit in a vehicle. (Large freight goes through the show's official logistics provider.)
-- **Use an SUV for luggage-heavy trips.** The GMC Yukon XL Denali and Lincoln Navigator have plenty of cargo room.
+- **Use an SUV for luggage-heavy trips.** The Chevrolet Suburban and Lincoln Navigator have plenty of cargo room.
 - **Move the booth team together.** A Mercedes Sprinter carries up to thirteen passengers, so the whole booth staff can ride from the hotel or airport at the same time. See our [Sprinter van service](/maryland-sprinter-van-service) page.
 
 ## Hosting Clients During a Show
@@ -5963,7 +5963,7 @@ The Washington Auto Show is typically held in late January. It draws families an
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. Good for executives and speakers.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, with extra cargo space.
+- **Chevrolet Suburban:** seats five, with extra cargo space.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers for booth teams, delegations and client groups.
 
@@ -6054,7 +6054,7 @@ Session is a popular time for school groups and student government trips to see 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three. A good choice for an executive, lobbyist or speaker.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a small delegation.
+- **Chevrolet Suburban:** seats five, for a small delegation.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for advocacy groups, associations and student delegations.
 
@@ -6139,7 +6139,7 @@ Not every great night out requires a drive into DC. Baltimore's [Meyerhoff Symph
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a couple or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for two couples or a family.
+- **Chevrolet Suburban:** seats five, for two couples or a family.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a group outing, a holiday office trip or an extended family.
 
@@ -6221,7 +6221,7 @@ For airport pickups, we track your flight, with 45 minutes of free wait time for
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a solo traveler or a couple.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, with more room for holiday luggage.
+- **Chevrolet Suburban:** seats five, with more room for holiday luggage.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a large family or group arriving on the same train.
 
@@ -6252,7 +6252,7 @@ You can [book online](/booking) or call 877-609-1919. Send us the train number, 
       },
       {
         question: "Which vehicle is best for holiday luggage?",
-        answer: "The GMC Yukon XL Denali and Lincoln Navigator have more room for luggage. For a large group, the Mercedes Sprinter carries up to thirteen passengers.",
+        answer: "The Chevrolet Suburban and Lincoln Navigator have more room for luggage. For a large group, the Mercedes Sprinter carries up to thirteen passengers.",
       },
     ],
     relatedPosts: [319, 370, 378],
@@ -6308,7 +6308,7 @@ If you're visiting Baltimore, BWI Marshall is about 15 to 20 minutes from downto
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a date night or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for two couples.
+- **Chevrolet Suburban:** seats five, for two couples.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a book club, theater group or office outing.
 
@@ -6396,7 +6396,7 @@ If you're flying in, we can pick you up at BWI Marshall and head straight to Get
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a couple or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a family.
+- **Chevrolet Suburban:** seats five, for a family.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a school group, history club, church group or family reunion.
 
@@ -6482,7 +6482,7 @@ If you're flying in, we can pick you up at BWI Marshall and head straight west. 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a couple or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a family with hiking gear.
+- **Chevrolet Suburban:** seats five, for a family with hiking gear.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a school group, scout troop, hiking club or family reunion.
 
@@ -6570,7 +6570,7 @@ If you're flying in, we can pick you up at BWI Marshall and head straight to the
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a couple or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a family.
+- **Chevrolet Suburban:** seats five, for a family.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for a school group, history club, church group or family reunion.
 
@@ -6656,7 +6656,7 @@ Shopping trips need cargo space as much as seats, so plan for the bags you'll be
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for one or two shoppers with a moderate list.
 - **Lincoln Nautilus:** seats three, with more cargo room than a sedan.
-- **GMC Yukon XL Denali:** seats five, with a large cargo area for a serious haul.
+- **Chevrolet Suburban:** seats five, with a large cargo area for a serious haul.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for an office outing, a church group or a big family shopping day.
 
@@ -6681,7 +6681,7 @@ You can [book online](/booking) or call 877-609-1919. Tell us your pickup addres
       },
       {
         question: "Which vehicle has the most room for shopping bags?",
-        answer: "The GMC Yukon XL Denali and Lincoln Navigator have the most cargo room among our SUVs. For a larger group, the Mercedes Sprinter carries up to thirteen passengers.",
+        answer: "The Chevrolet Suburban and Lincoln Navigator have the most cargo room among our SUVs. For a larger group, the Mercedes Sprinter carries up to thirteen passengers.",
       },
       {
         question: "Is the week after Christmas a good time to go?",
@@ -6739,7 +6739,7 @@ If out-of-town family is arriving by train for the holidays, our [Union Station 
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three, for a date night or a small party.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a family of four or five.
+- **Chevrolet Suburban:** seats five, for a family of four or five.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for an extended family, school group or office outing.
 
@@ -6821,7 +6821,7 @@ If you're building a holiday lights night closer to home, our [holiday lights to
 
 - **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** seats three.
 - **Lincoln Nautilus:** seats three.
-- **GMC Yukon XL Denali:** seats five, for a family of four or five.
+- **Chevrolet Suburban:** seats five, for a family of four or five.
 - **Lincoln Navigator:** seats six.
 - **Mercedes Sprinter:** up to thirteen passengers, for an extended family, scout troop or church group.
 

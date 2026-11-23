@@ -5,8 +5,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -55,7 +55,7 @@ export const MARYLAND_BATCH6 = [
       {
         h2: "Weddings, retirements and St. Mary's County events",
         paragraphs: [
-          "St. Mary's County weddings often combine a waterfront ceremony near the Patuxent or Potomac rivers with a reception elsewhere in the county, and military retirement and change-of-command events at the base add their own guest-shuttle logistics. A 14-passenger Sprinter keeps a wedding party or a group of visiting family together for the day, and sedans or our stretch limousine handle the honored guests. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "St. Mary's County weddings often combine a waterfront ceremony near the Patuxent or Potomac rivers with a reception elsewhere in the county, and military retirement and change-of-command events at the base add their own guest-shuttle logistics. A 13-passenger Sprinter keeps a wedding party or a group of visiting family together for the day, and sedans or our stretch limousine handle the honored guests. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
     ],
@@ -121,7 +121,7 @@ export const MARYLAND_BATCH6 = [
       {
         h2: "Weddings and events on Breton Bay",
         paragraphs: [
-          "Leonardtown's waterfront venues on Breton Bay and the farms and historic properties nearby host weddings that often combine a ceremony at one location with a reception at another a short drive away. A 14-passenger Sprinter keeps the wedding party moving between both without anyone navigating rural roads in formal wear, and our stretch limousine is a popular choice for the couple. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
+          "Leonardtown's waterfront venues on Breton Bay and the farms and historic properties nearby host weddings that often combine a ceremony at one location with a reception at another a short drive away. A 13-passenger Sprinter keeps the wedding party moving between both without anyone navigating rural roads in formal wear, and our stretch limousine is a popular choice for the couple. Special-event and Sprinter bookings may be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
     ],
@@ -153,19 +153,19 @@ export const MARYLAND_BATCH6 = [
     badge: "Maryland Service",
     h1: "Maryland Sprinter Van & Group Transportation",
     metaTitle: "Maryland Sprinter Van Rental | BWI Chauffeur",
-    metaDescription: "Chauffeured Mercedes Sprinter vans across Maryland for weddings, corporate groups & airport runs. Seats up to 14. Call 877-609-1919.",
+    metaDescription: "Chauffeured Mercedes Sprinter vans across Maryland for weddings, corporate groups & airport runs. Seats up to 13. Call 877-609-1919.",
     stats: [
-      { label: "Capacity", value: "Up to 14 passengers" },
+      { label: "Capacity", value: "Up to 13 passengers" },
       { label: "Coverage", value: "Maryland, DC, N. Virginia & Delaware" },
       { label: "Pricing", value: "Flat rate or hourly" },
       { label: "Availability", value: "24 / 7" },
     ],
     intro: [
-      "A Mercedes Sprinter van is the right call whenever a group needs to move as one unit instead of splitting across several rideshares. BWI Chauffeur operates Sprinter vans in shuttle, executive and limo-style configurations, seating up to 14 passengers with room for luggage, golf bags, wedding décor or AV equipment, and a single professional chauffeur who already knows the destination.",
+      "A Mercedes Sprinter van is the right call whenever a group needs to move as one unit instead of splitting across several rideshares. BWI Chauffeur operates Sprinter vans in shuttle, executive and limo-style configurations, seating up to 13 passengers with room for luggage, golf bags, wedding décor or AV equipment, and a single professional chauffeur who already knows the destination.",
       "Sprinter bookings work as a flat-rate transfer for a single pickup and drop-off, or hourly for a day that includes several stops. Either way, the rate and the vehicle are confirmed before you book, and the van arrives detailed and ready rather than assembled at the last minute from whatever is available.",
     ],
     highlights: [
-      "Seats up to 14 passengers with luggage, golf bags or equipment room to spare",
+      "Seats up to 13 passengers with luggage, golf bags or equipment room to spare",
       "Shuttle, executive and limo-style Sprinter configurations available",
       "One chauffeur and one vehicle for the whole group — no splitting across multiple cars",
       "Flat-rate transfers or hourly as-directed service for multi-stop days",
@@ -200,7 +200,7 @@ export const MARYLAND_BATCH6 = [
     ],
     vehicles: FLEET_ALL,
     faqs: [
-      { q: "How many people fit in a Sprinter van?", a: "Our Mercedes Sprinter vans seat up to 14 passengers, depending on configuration, with room for luggage, golf bags or equipment. Tell us your group size and we will confirm the right layout." },
+      { q: "How many people fit in a Sprinter van?", a: "Our Mercedes Sprinter vans seat up to 13 passengers, depending on configuration, with room for luggage, golf bags or equipment. Tell us your group size and we will confirm the right layout." },
       { q: "Can I book a Sprinter for just an airport transfer?", a: "Yes. A Sprinter works as a flat-rate, point-to-point transfer the same way a sedan does — you do not need an hourly booking unless your day includes multiple stops." },
       { q: "What is the difference between shuttle, executive and limo-style Sprinters?", a: "Shuttle configuration maximizes seating for group transfers, executive configuration offers more legroom and amenities for corporate travel, and limo-style adds lounge seating for celebrations. We will recommend the best fit for your group and occasion." },
       { q: "Can the Sprinter make several stops in one booking?", a: "Yes, with an hourly as-directed booking. The chauffeur and vehicle stay with your group for the full block of time, adding, dropping or reordering stops as the day requires." },
@@ -487,7 +487,7 @@ export const MARYLAND_BATCH6 = [
       { q: "What vehicle is typical for a Sweet 16 or quinceañera?", a: "The stretch limousine is the most common choice for the honoree, often paired with a Sprinter van for the court or extended family. We will recommend a combination based on your group size." },
       { q: "Can you coordinate an exact arrival time for the grand entrance?", a: "Yes. We work with the family or event planner to time the arrival precisely with the music and announcement, and we plan backward from that moment through any earlier stops." },
       { q: "Do you serve both the religious ceremony and the reception?", a: "Yes. Many quinceañera bookings include a stop at the ceremony before the reception, plus a photo session — we plan the full route and timing in advance." },
-      { q: "Can the whole court ride together?", a: "Yes, in a Sprinter van that seats up to 14, so the damas and chambelanes travel as a group rather than splitting across multiple cars." },
+      { q: "Can the whole court ride together?", a: "Yes, in a Sprinter van that seats up to 13, so the damas and chambelanes travel as a group rather than splitting across multiple cars." },
       { q: "How far in advance should we book for prom or quinceañera season?", a: "As early as possible — spring is the busiest season for Sweet 16s, quinceañeras and proms together, and limousines are the first vehicles to sell out." },
     ],
     related: [

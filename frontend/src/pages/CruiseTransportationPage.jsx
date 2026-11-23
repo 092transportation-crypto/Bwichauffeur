@@ -22,7 +22,7 @@ const cruiseFaqs = [
   },
   {
     q: 'Can you take our whole group to the port?',
-    a: 'Yes. Our Mercedes Sprinter vans fit up to 14 passengers. Families and groups travel together at one flat rate.',
+    a: 'Yes. Our Mercedes Sprinter vans fit up to 13 passengers. Families and groups travel together at one flat rate.',
   },
   {
     q: 'Should I book a round trip?',

@@ -4,8 +4,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with beach or golf luggage" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with beach or golf luggage" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -54,7 +54,7 @@ export const MARYLAND_BATCH3 = [
       {
         h2: "Weddings, proms and celebrations in Harford County",
         paragraphs: [
-          "Harford County wedding weekends tend to spread out: a hotel block near I-95, a ceremony at a historic property such as the Liriodendron Mansion or Rockfield Manor, and a reception somewhere else again. A 14-passenger Sprinter moves the wedding party between all three without anyone watching a map, and a sedan or limousine handles the couple. Prom season for the Bel Air area high schools fills limousines early, so spring Saturdays are worth reserving well ahead. Special-event and Sprinter bookings can be cancelled free of charge up to 12 hours before pickup.",
+          "Harford County wedding weekends tend to spread out: a hotel block near I-95, a ceremony at a historic property such as the Liriodendron Mansion or Rockfield Manor, and a reception somewhere else again. A 13-passenger Sprinter moves the wedding party between all three without anyone watching a map, and a sedan or limousine handles the couple. Prom season for the Bel Air area high schools fills limousines early, so spring Saturdays are worth reserving well ahead. Special-event and Sprinter bookings can be cancelled free of charge up to 12 hours before pickup.",
         ],
       },
     ],
@@ -114,7 +114,7 @@ export const MARYLAND_BATCH3 = [
       {
         h2: "Ripken Stadium and tournament weeks",
         paragraphs: [
-          "The ballpark complex just off I-95 is home to the Aberdeen IronBirds and to the Ripken Experience youth fields, which fill area hotels through the summer tournament season. Teams typically arrive in waves at BWI or PHL with equipment bags that do not fit a standard rideshare. A 14-passenger Sprinter, or a Sprinter plus a Suburban for gear, moves a squad and its coaches in one trip. We also run families to dinner in Havre de Grace or Bel Air and down to Baltimore's Inner Harbor on off days, on an hourly booking so the vehicle stays with the group.",
+          "The ballpark complex just off I-95 is home to the Aberdeen IronBirds and to the Ripken Experience youth fields, which fill area hotels through the summer tournament season. Teams typically arrive in waves at BWI or PHL with equipment bags that do not fit a standard rideshare. A 13-passenger Sprinter, or a Sprinter plus a Suburban for gear, moves a squad and its coaches in one trip. We also run families to dinner in Havre de Grace or Bel Air and down to Baltimore's Inner Harbor on off days, on an hourly booking so the vehicle stays with the group.",
         ],
       },
       {
@@ -128,7 +128,7 @@ export const MARYLAND_BATCH3 = [
     faqs: [
       { q: "Can your chauffeur drive onto Aberdeen Proving Ground?", a: "Access is decided by the installation, not by us. Many visitors are dropped at the visitor center or at offices outside the gate. Tell dispatch where your meeting is and whether you have a sponsor or credential, and we will plan the drop-off point accordingly." },
       { q: "Which airport is better from Aberdeen, BWI or PHL?", a: "BWI is usually somewhat closer in time, but PHL is a realistic option straight up I-95 and sometimes has the better flight. We quote both as flat rates so you can decide on the whole trip." },
-      { q: "Do you handle youth baseball teams at the Ripken complex?", a: "Yes. Sprinter vans seat up to 14, and we pair them with SUVs for equipment when needed. Larger groups travel in several coordinated vehicles that arrive together." },
+      { q: "Do you handle youth baseball teams at the Ripken complex?", a: "Yes. Sprinter vans seat up to 13, and we pair them with SUVs for equipment when needed. Larger groups travel in several coordinated vehicles that arrive together." },
       { q: "Do you provide receipts suitable for government or corporate expense reports?", a: "Yes. Every ride is receipted with the fare confirmed in advance, and companies with regular APG travel can set up an account with consolidated billing." },
       { q: "Can you meet me at the Aberdeen train station?", a: "Yes. Give us your train number and arrival time and the chauffeur will be at the station on US-40 when you step off. Station pickups include 15 minutes of complimentary wait." },
     ],
@@ -194,7 +194,7 @@ export const MARYLAND_BATCH3 = [
     vehicles: FLEET_ALL,
     faqs: [
       { q: "Is Havre de Grace closer to BWI or Philadelphia airport?", a: "They are comparable. BWI is generally a little quicker, but the difference is small enough that flight times and fares usually decide it. We serve both and will quote each as a flat rate." },
-      { q: "Can you shuttle wedding guests between hotels near I-95 and a venue downtown?", a: "Yes. A 14-passenger Sprinter running scheduled loops is the usual setup, with additional vehicles for larger guest counts. We build the schedule around your ceremony and reception times." },
+      { q: "Can you shuttle wedding guests between hotels near I-95 and a venue downtown?", a: "Yes. A 13-passenger Sprinter running scheduled loops is the usual setup, with additional vehicles for larger guest counts. We build the schedule around your ceremony and reception times." },
       { q: "Do you have room for golf bags?", a: "Yes. The Chevrolet Suburban and Lincoln Navigator carry a foursome's clubs with seats in use, and Sprinter vans handle larger outings." },
       { q: "How is pricing set for a full day in Havre de Grace?", a: "Multi-stop days are booked hourly with a minimum, and point-to-point transfers are flat rate. Both are confirmed before you book and neither is subject to surge pricing. Call 877-609-1919 for a quote." },
       { q: "Do you serve Perryville and Port Deposit across the river?", a: "Yes. We cover the Cecil County side of the Susquehanna as well, along with Aberdeen, Bel Air and the rest of Harford County." },
@@ -325,7 +325,7 @@ export const MARYLAND_BATCH3 = [
     faqs: [
       { q: "How long does it take to get from Hunt Valley to BWI?", a: "Generally 35 to 55 minutes depending on traffic. We choose between the Beltway and the Jones Falls Expressway through downtown based on live conditions at the time of your trip." },
       { q: "Do you set up corporate accounts for Hunt Valley companies?", a: "Yes. Accounts include consolidated billing, itemized receipts and the ability for assistants or travel managers to book on behalf of visitors. Rates are confirmed in advance with no surge pricing." },
-      { q: "Can you take a group to the Hunt Cup or Shawan Downs?", a: "Yes. SUVs seat six and Sprinter vans carry up to 14. Check the event's own rules about vehicle passes and parking areas when you buy tickets, and share them with dispatch so we can plan the drop-off." },
+      { q: "Can you take a group to the Hunt Cup or Shawan Downs?", a: "Yes. SUVs seat six and Sprinter vans carry up to 13. Check the event's own rules about vehicle passes and parking areas when you buy tickets, and share them with dispatch so we can plan the drop-off." },
       { q: "Do you serve Cockeysville, Sparks and Hereford?", a: "Yes. We cover the whole I-83 corridor north of Towson, along with Timonium, Lutherville and Phoenix." },
       { q: "Can I book same-day service?", a: "Often, yes. Dispatch runs 24/7 and same-day requests are accepted whenever a vehicle is available. Booking the day before guarantees your preferred vehicle class." },
     ],
@@ -392,7 +392,7 @@ export const MARYLAND_BATCH3 = [
       { q: "How much does a ride from Reisterstown to BWI cost?", a: "The fare is a flat rate based on your address and vehicle class, confirmed before you book and never surged. Call 877-609-1919 or request a quote online for the exact amount." },
       { q: "How long does the trip to BWI take?", a: "Usually 35 to 55 minutes depending on traffic, using I-795 and the Baltimore Beltway. Dispatch will suggest a pickup time based on your flight." },
       { q: "Do you serve Glyndon, Upperco and Boring?", a: "Yes. We cover Reisterstown, Glyndon and the rural communities along MD-30 and MD-128, as well as Owings Mills and Pikesville closer in." },
-      { q: "Can I reserve a limousine for prom?", a: "Yes. Stretch limousines seat eight and Sprinter vans carry up to 14. Spring Saturdays fill early, so reserve as soon as your group is set. Special-event bookings can be cancelled free up to 12 hours before pickup." },
+      { q: "Can I reserve a limousine for prom?", a: "Yes. Stretch limousines seat eight and Sprinter vans carry up to 13. Spring Saturdays fill early, so reserve as soon as your group is set. Special-event bookings can be cancelled free up to 12 hours before pickup." },
       { q: "Will the chauffeur wait during a medical appointment?", a: "Yes. Book hourly as-directed service and the chauffeur stays on site and is ready when you are, with no need to call for a second car." },
     ],
     related: [
@@ -429,7 +429,7 @@ export const MARYLAND_BATCH3 = [
       "Routing via the ICC (MD-200) to avoid the Georgia Avenue crawl toward the Beltway",
       "Evening service to Olney Theatre Center and dinner before the show",
       "Patient and family transportation to MedStar Montgomery Medical Center and downtown specialists",
-      "SUVs with car seats on request for family trips; Sprinters for groups up to 14",
+      "SUVs with car seats on request for family trips; Sprinters for groups up to 13",
       "Maryland PSC Carrier No. 6325, commercially insured, background-checked chauffeurs",
     ],
     sections: [
@@ -494,7 +494,7 @@ export const MARYLAND_BATCH3 = [
       "Airport transfers between St. Michaels and BWI, Reagan National or Dulles at a confirmed flat rate",
       "Guest shuttles linking Easton hotels, St. Michaels inns and waterfront wedding venues",
       "Pickup timing built around Bay Bridge conditions, especially summer Fridays and Sundays",
-      "Sedans for couples, Suburbans and Navigators for families, 14-passenger Sprinters for wedding parties",
+      "Sedans for couples, Suburbans and Navigators for families, 13-passenger Sprinters for wedding parties",
       "Flight tracking with 45 minutes of free wait on domestic arrivals, 60 on international",
       "Operating since 2014 under Maryland PSC Carrier No. 6325, with 24/7 dispatch",
     ],
@@ -652,7 +652,7 @@ export const MARYLAND_BATCH3 = [
     vehicles: FLEET_ALL,
     faqs: [
       { q: "How far is Cambridge from BWI Airport?", a: "Expect roughly 90 minutes to two hours by US-50 and the Bay Bridge, depending on traffic. Summer beach traffic is the main factor, and we set pickup times with that in mind." },
-      { q: "Can you move a conference group from the airport to the Hyatt Regency Chesapeake Bay?", a: "Yes. Send dispatch your arrival manifest and we will group travelers into SUVs and 14-passenger Sprinters by landing time, with flight tracking on every arrival." },
+      { q: "Can you move a conference group from the airport to the Hyatt Regency Chesapeake Bay?", a: "Yes. Send dispatch your arrival manifest and we will group travelers into SUVs and 13-passenger Sprinters by landing time, with flight tracking on every arrival." },
       { q: "How is pricing handled for groups?", a: "Each vehicle is quoted at a flat rate for transfers or an hourly rate for shuttles, confirmed before you book. There is no surge pricing. Call 877-609-1919 for a group quote." },
       { q: "Do you offer wedding shuttles in Cambridge?", a: "Yes. We run scheduled loops between the resort, downtown accommodations and your venue, and provide a separate sedan or stretch limousine for the couple." },
       { q: "Which other Eastern Shore towns do you serve?", a: "Easton, St. Michaels, Oxford, Kent Island, Salisbury and Ocean City, along with the rest of Dorchester and Talbot counties." },
@@ -691,7 +691,7 @@ export const MARYLAND_BATCH3 = [
       "Front-entrance drop-off on Russell Street and a return pickup on your schedule, including the small hours",
       "No one in the group has to stay sober to drive home",
       "Flat-rate or hourly pricing with no surge on fight nights, game days or holiday weekends",
-      "Stretch limousines and 14-passenger Sprinters for birthdays, bachelor and bachelorette parties",
+      "Stretch limousines and 13-passenger Sprinters for birthdays, bachelor and bachelorette parties",
       "Easy combinations with Ravens and Orioles games, Topgolf next door and Federal Hill restaurants",
       "Licensed, background-checked chauffeurs, Maryland PSC Carrier No. 6325",
     ],
@@ -721,7 +721,7 @@ export const MARYLAND_BATCH3 = [
       { q: "How much does transportation to the casino cost?", a: "One-way transfers are flat rate by vehicle and pickup address. If you want the car to wait or make additional stops, we quote hourly with a minimum. Prices are confirmed before you book and never surge. Call 877-609-1919." },
       { q: "Can you pick us up very late at night?", a: "Yes. Dispatch is staffed 24/7. You can schedule a return time in advance or book hourly so the chauffeur is ready whenever you are." },
       { q: "Can we combine the casino with a Ravens or Orioles game?", a: "Yes, and many clients do. The stadiums are within walking distance, and using the casino as the meeting point keeps your pickup out of the heaviest post-game traffic." },
-      { q: "What size groups can you carry?", a: "Sedans seat three, SUVs six, stretch limousines eight and Sprinter vans up to 14. Larger parties travel in several vehicles coordinated to arrive together." },
+      { q: "What size groups can you carry?", a: "Sedans seat three, SUVs six, stretch limousines eight and Sprinter vans up to 13. Larger parties travel in several vehicles coordinated to arrive together." },
     ],
     related: [
       { label: "M&T Bank Stadium Transportation", to: "/mt-bank-stadium-transportation" },
@@ -786,7 +786,7 @@ export const MARYLAND_BATCH3 = [
       { q: "Where will the chauffeur drop us at the Hippodrome?", a: "On Eutaw Street at the theatre entrance whenever traffic control allows, or at the nearest corner if the block is restricted. After the show your chauffeur contacts you to confirm the exact pickup point." },
       { q: "Should I book flat rate or hourly for a show?", a: "If you are going straight to the theatre and straight home, two flat-rate transfers usually make sense. If you are adding dinner or drinks, hourly service keeps one chauffeur with you all evening. We will quote both. Call 877-609-1919." },
       { q: "What if the performance runs long?", a: "Your chauffeur stages near the theatre ahead of the scheduled end time and waits until you come out. On hourly bookings the clock simply continues at the agreed rate; nothing surges." },
-      { q: "Can you bring a group?", a: "Yes. Sprinter vans carry up to 14 and are popular with theatre clubs, school groups and office outings. Larger groups ride in multiple coordinated vehicles." },
+      { q: "Can you bring a group?", a: "Yes. Sprinter vans carry up to 13 and are popular with theatre clubs, school groups and office outings. Larger groups ride in multiple coordinated vehicles." },
       { q: "How far ahead should I reserve?", a: "A few days is normally enough for sedans and SUVs. For opening weekends of major tours and for Sprinter vans, booking a couple of weeks ahead is sensible." },
     ],
     related: [
@@ -852,7 +852,7 @@ export const MARYLAND_BATCH3 = [
       { q: "How much does a ride to Live! Casino cost?", a: "It depends on your pickup address and vehicle. We quote a flat rate for transfers or an hourly rate if you want the car to stay, both confirmed before you book with no surge pricing. Call 877-609-1919." },
       { q: "Can you pick us up after a show at The HALL at Live!?", a: "Yes. Your chauffeur stages nearby before the scheduled end and contacts you to confirm the pickup door, so you are not searching a parking garage for your ride." },
       { q: "Do you serve guests staying overnight at the hotel?", a: "Yes. We regularly provide arrival and departure transfers for hotel guests, including early-morning rides to BWI, DCA and Dulles." },
-      { q: "Can you take a large party?", a: "Yes. Stretch limousines seat eight, Sprinter vans carry up to 14 and larger groups travel in several coordinated vehicles." },
+      { q: "Can you take a large party?", a: "Yes. Stretch limousines seat eight, Sprinter vans carry up to 13 and larger groups travel in several coordinated vehicles." },
     ],
     related: [
       { label: "Horseshoe Casino Baltimore Transportation", to: "/horseshoe-casino-baltimore-transportation" },
@@ -887,7 +887,7 @@ export const MARYLAND_BATCH3 = [
     highlights: [
       "Game-day drop-off and a pre-arranged pickup point, agreed with your chauffeur before you go in",
       "Hourly bookings that keep the vehicle on site for tailgating and a prompt departure",
-      "14-passenger Sprinter vans for groups, stretch limousines for birthdays and client entertainment",
+      "13-passenger Sprinter vans for groups, stretch limousines for birthdays and client entertainment",
       "No surge pricing after the final whistle",
       "Pickups across Maryland, DC and Northern Virginia, including hotels and sports bars",
       "24/7 dispatch, Maryland PSC Carrier No. 6325, commercially insured vehicles",
@@ -968,7 +968,7 @@ export const MARYLAND_BATCH3 = [
       {
         h2: "For meeting and event planners",
         paragraphs: [
-          "Send us your arrival manifest and we will sort attendees by landing time and terminal into sedans, SUVs and 14-passenger Sprinters, so VIPs get a private car and teams ride together. During the event we can run hotel loops for properties that are not within walking distance, and evening shuttles to receptions in Harbor East, Fells Point or Federal Hill. Planners get a single dispatch contact, real-time updates when flights slip and one consolidated invoice. Sprinter and event reservations may be cancelled without charge up to 12 hours before pickup, sedans and SUVs up to 3 hours.",
+          "Send us your arrival manifest and we will sort attendees by landing time and terminal into sedans, SUVs and 13-passenger Sprinters, so VIPs get a private car and teams ride together. During the event we can run hotel loops for properties that are not within walking distance, and evening shuttles to receptions in Harbor East, Fells Point or Federal Hill. Planners get a single dispatch contact, real-time updates when flights slip and one consolidated invoice. Sprinter and event reservations may be cancelled without charge up to 12 hours before pickup, sedans and SUVs up to 3 hours.",
         ],
       },
       {
@@ -1154,7 +1154,7 @@ export const MARYLAND_BATCH3 = [
       "Ceremonies are concentrated in a few weeks of May and early June, with smaller winter commencements in December, and vehicles for those dates are reserved early. Rates are flat for transfers and hourly for wait-and-return service, always confirmed before you book.",
     ],
     highlights: [
-      "14-passenger Sprinter vans that keep three generations in one vehicle",
+      "13-passenger Sprinter vans that keep three generations in one vehicle",
       "Drop-off near the venue entrance, helpful for older relatives and anyone with limited mobility",
       "Airport and hotel pickups for family flying into BWI, Reagan National or Dulles",
       "Hourly bookings that cover the ceremony, photographs and the celebration dinner",
@@ -1184,7 +1184,7 @@ export const MARYLAND_BATCH3 = [
     vehicles: FLEET_ALL,
     faqs: [
       { q: "How much does graduation transportation cost?", a: "Transfers are flat rate by vehicle and address, and wait-and-return service is hourly with a minimum. The price is confirmed before you book and does not surge on commencement weekends. Call 877-609-1919 for a quote." },
-      { q: "How many people fit in one vehicle?", a: "Sedans seat three, the Lincoln Navigator and Chevrolet Suburban seat six, stretch limousines eight and Mercedes Sprinter vans up to 14. Larger families use two vehicles that travel together." },
+      { q: "How many people fit in one vehicle?", a: "Sedans seat three, the Lincoln Navigator seats six, the Chevrolet Suburban five, stretch limousines eight and Mercedes Sprinter vans up to 13. Larger families use two vehicles that travel together." },
       { q: "How early should we book for May graduations?", a: "As soon as the ceremony date is published. Sprinter vans are the first vehicles to sell out in May, and Naval Academy Commissioning Week is in especially high demand." },
       { q: "Can the chauffeur wait during the ceremony?", a: "Yes. With an hourly booking the chauffeur stages nearby and meets you at an agreed point afterward, then continues to your restaurant or party." },
       { q: "Can you collect relatives from the airport as well?", a: "Yes. We serve BWI, DCA, IAD and PHL with flight tracking and complimentary wait time of 45 minutes on domestic arrivals and 60 on international, and can take guests directly to their hotel or to campus." },

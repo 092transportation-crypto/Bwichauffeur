@@ -15,7 +15,7 @@ const FleetPage = () => {
     <>
       <Helmet>
         <title>Luxury Fleet | Mercedes, BMW, Navigator & Sprinters</title>
-        <meta name="description" content="Mercedes-Benz sedans, BMW 7 Series, Lincoln Navigator SUVs & 14-passenger Sprinter vans — flat rates, late-model, insured. Call 877-609-1919 to book." />
+        <meta name="description" content="Mercedes-Benz sedans, BMW 7 Series, Lincoln Navigator SUVs & 13-passenger Sprinter vans — flat rates, late-model, insured. Call 877-609-1919 to book." />
         <link rel="canonical" href="https://www.bwichauffeur.com/luxury-fleet" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -126,7 +126,7 @@ const FleetPage = () => {
             Families and small groups of 3–5 with multiple suitcases usually do best in a Lincoln
             Nautilus or Lincoln Navigator — the Navigator's third row also works well for golf
             clubs, car seats, or a stroller alongside the luggage. For wedding parties, airport
-            groups, or corporate shuttles of 7–14 people, our Mercedes Sprinter vans keep everyone
+            groups, or corporate shuttles of 7–13 people, our Mercedes Sprinter vans keep everyone
             together in one vehicle at one flat rate, instead of splitting into two or three cars.
           </p>
           <p className="text-gray-300 leading-relaxed">

@@ -8,8 +8,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -57,7 +57,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Weddings, hospital visits and corporate travel",
         paragraphs: [
-          "Wheaton's event halls and nearby Olney and Kensington venues host a steady calendar of weddings and celebrations, and a 14-passenger Sprinter keeps a wedding party or family group together instead of splitting across several cars. For patients and families visiting Holy Cross Hospital, we run quiet, punctual sedan transfers timed around appointment schedules, and for the Georgia Avenue business corridor we set up standing corporate accounts with consolidated billing.",
+          "Wheaton's event halls and nearby Olney and Kensington venues host a steady calendar of weddings and celebrations, and a 13-passenger Sprinter keeps a wedding party or family group together instead of splitting across several cars. For patients and families visiting Holy Cross Hospital, we run quiet, punctual sedan transfers timed around appointment schedules, and for the Georgia Avenue business corridor we set up standing corporate accounts with consolidated billing.",
         ],
       },
     ],
@@ -199,7 +199,7 @@ export const MARYLAND_BATCH8 = [
       { q: "Can you handle a pickup from Northwest Stadium after a game?", a: "Yes. We run regular game-day and concert transportation to and from Northwest Stadium, with a confirmed pickup time and spot so your group does not have to find parking or drive home late." },
       { q: "How far is Landover from BWI Airport?", a: "About 22 miles, typically 30 to 35 minutes via the Capital Beltway and the BW Parkway, depending on traffic." },
       { q: "Do you serve the business parks along Brightseat and Landover Road?", a: "Yes. We regularly serve Landover's office and distribution parks for employee transportation and executive airport transfers." },
-      { q: "Can I book a Sprinter van for a group heading to a game or concert?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for Northwest Stadium events, keeping a group together instead of splitting into multiple cars." },
+      { q: "Can I book a Sprinter van for a group heading to a game or concert?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for Northwest Stadium events, keeping a group together instead of splitting into multiple cars." },
     ],
     related: [
       { label: "Northwest Stadium Transportation", to: "/northwest-stadium-transportation" },
@@ -255,7 +255,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Bayfront weddings and weekend groups",
         paragraphs: [
-          "North Beach's boardwalk venues and nearby waterfront properties host a steady calendar of weddings, rehearsal dinners and family weekends, and a 14-passenger Sprinter keeps a wedding party or reunion group together for the whole visit instead of splitting across several cars. See our Chesapeake Bay events transportation guide for how we typically handle a full bayfront wedding weekend.",
+          "North Beach's boardwalk venues and nearby waterfront properties host a steady calendar of weddings, rehearsal dinners and family weekends, and a 13-passenger Sprinter keeps a wedding party or reunion group together for the whole visit instead of splitting across several cars. See our Chesapeake Bay events transportation guide for how we typically handle a full bayfront wedding weekend.",
         ],
       },
       {
@@ -271,7 +271,7 @@ export const MARYLAND_BATCH8 = [
       { q: "How long is the drive from North Beach to BWI Airport?", a: "Typically 55 to 65 minutes via Route 4, the Beltway and the BW Parkway, depending on traffic — about 40 miles." },
       { q: "Do you serve Chesapeake Beach as well as North Beach?", a: "Yes. We cover both bayfront towns, with the quote based on your exact pickup address." },
       { q: "Can you handle a bayfront wedding weekend with multiple pickups?", a: "Yes. We regularly coordinate wedding-weekend transportation around North Beach, including rehearsal dinners, the ceremony, and airport transfers for out-of-town guests." },
-      { q: "Can you provide a Sprinter van for a family reunion on the bay?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for North Beach family reunions and weekend groups sharing a rental property." },
+      { q: "Can you provide a Sprinter van for a family reunion on the bay?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for North Beach family reunions and weekend groups sharing a rental property." },
     ],
     related: [
       { label: "Prince Frederick Limo Service", to: "/limo-service-prince-frederick-md" },
@@ -399,7 +399,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Weddings and corporate travel in South Carroll",
         paragraphs: [
-          "Eldersburg's growing population and nearby event venues host a steady calendar of weddings and family celebrations, and a 14-passenger Sprinter van keeps a wedding party or reunion group together for the day. For the South Carroll business community, we also run standing corporate accounts with consolidated billing for recurring airport and client travel.",
+          "Eldersburg's growing population and nearby event venues host a steady calendar of weddings and family celebrations, and a 13-passenger Sprinter van keeps a wedding party or reunion group together for the day. For the South Carroll business community, we also run standing corporate accounts with consolidated billing for recurring airport and client travel.",
         ],
       },
       {
@@ -414,7 +414,7 @@ export const MARYLAND_BATCH8 = [
       { q: "How much is a car service from Eldersburg to BWI?", a: "It is a single flat rate based on your pickup address and vehicle choice, confirmed before you book. Call 877-609-1919 or request a quote online for the exact figure." },
       { q: "How long does the drive from Eldersburg to BWI take?", a: "Typically 45 to 55 minutes via MD-32, I-795 and the BW Parkway, depending on traffic. We back-time pickups from your flight." },
       { q: "Do you serve the Freedom District and Liberty Reservoir area?", a: "Yes. We cover all of Eldersburg and South Carroll, including the Freedom District corridor and the streets around Liberty Reservoir, with the quote based on your exact address." },
-      { q: "Can you provide a Sprinter van for a wedding or family reunion?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for Eldersburg weddings and reunions, keeping the whole group together instead of splitting across multiple cars." },
+      { q: "Can you provide a Sprinter van for a wedding or family reunion?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for Eldersburg weddings and reunions, keeping the whole group together instead of splitting across multiple cars." },
       { q: "Do you offer corporate accounts for South Carroll businesses?", a: "Yes. We set up standing accounts with consolidated billing for companies in and around Eldersburg with recurring airport or client travel." },
     ],
     related: [
@@ -543,7 +543,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Washington College travel and Eastern Shore weddings",
         paragraphs: [
-          "Families moving students in and out for Washington College's semester and graduation schedule rely on us for reliable airport-to-campus transfers, and the town's waterfront venues and farm estates host a steady calendar of weddings throughout the warmer months. A 14-passenger Sprinter keeps a wedding party or visiting family together for the whole weekend.",
+          "Families moving students in and out for Washington College's semester and graduation schedule rely on us for reliable airport-to-campus transfers, and the town's waterfront venues and farm estates host a steady calendar of weddings throughout the warmer months. A 13-passenger Sprinter keeps a wedding party or visiting family together for the whole weekend.",
         ],
       },
       {
@@ -615,7 +615,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Farm weddings and Eastern Shore events",
         paragraphs: [
-          "Centreville's horse farms and converted barn venues host a steady calendar of weddings and showers, and a 14-passenger Sprinter keeps a wedding party or family group together on roads where a rideshare driver is unlikely to be familiar with the turn-off. We also serve the business community around the courthouse with standing corporate accounts.",
+          "Centreville's horse farms and converted barn venues host a steady calendar of weddings and showers, and a 13-passenger Sprinter keeps a wedding party or family group together on roads where a rideshare driver is unlikely to be familiar with the turn-off. We also serve the business community around the courthouse with standing corporate accounts.",
         ],
       },
       {
@@ -831,7 +831,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Boardwalk nights and group beach weekends",
         paragraphs: [
-          "Rehoboth's compact downtown makes a night out easy on foot, but it often ends later than planned — a scheduled late-night pickup is simpler and more reliable than hoping a rideshare is nearby on a packed summer weekend. For bachelorette trips, family reunions and shared rental-house groups, a 14-passenger Sprinter keeps everyone moving together rather than splitting into separate cars on different schedules.",
+          "Rehoboth's compact downtown makes a night out easy on foot, but it often ends later than planned — a scheduled late-night pickup is simpler and more reliable than hoping a rideshare is nearby on a packed summer weekend. For bachelorette trips, family reunions and shared rental-house groups, a 13-passenger Sprinter keeps everyone moving together rather than splitting into separate cars on different schedules.",
         ],
       },
     ],
@@ -1035,7 +1035,7 @@ export const MARYLAND_BATCH8 = [
       {
         h2: "Move-in, parents' weekend and graduation",
         paragraphs: [
-          "University of Delaware's semester calendar brings a predictable surge of family travel to Newark several times a year, and a 14-passenger Sprinter is often the most practical way to move a family and a car's worth of belongings between the airport and a dorm or apartment without multiple trips. We recommend booking move-in and graduation weekends a few weeks ahead given the campus-wide demand on those specific dates.",
+          "University of Delaware's semester calendar brings a predictable surge of family travel to Newark several times a year, and a 13-passenger Sprinter is often the most practical way to move a family and a car's worth of belongings between the airport and a dorm or apartment without multiple trips. We recommend booking move-in and graduation weekends a few weeks ahead given the campus-wide demand on those specific dates.",
         ],
       },
       {
@@ -1056,7 +1056,7 @@ export const MARYLAND_BATCH8 = [
       { q: "How much is a car service from BWI to Newark, DE?", a: "It is a single flat rate based on vehicle type and your exact pickup and drop-off addresses, confirmed before you book. Call 877-609-1919 for the exact figure." },
       { q: "Do you run transportation for University of Delaware move-in and graduation?", a: "Yes. We regularly handle move-in, parents' weekend and graduation transportation for UD families, and recommend booking a few weeks ahead for those specific dates." },
       { q: "How long is the drive from Newark to Philadelphia International?", a: "Typically 45 to 60 minutes via I-95, depending on traffic — about 40 miles." },
-      { q: "Can you provide a Sprinter van for a family move-in trip?", a: "Yes. Our 14-passenger Sprinter vans are a common booking for UD move-in weekends, moving a family and their belongings in one trip." },
+      { q: "Can you provide a Sprinter van for a family move-in trip?", a: "Yes. Our 13-passenger Sprinter vans are a common booking for UD move-in weekends, moving a family and their belongings in one trip." },
       { q: "Do you serve businesses near the Newark I-95 corridor?", a: "Yes. We set up standing corporate accounts with consolidated billing for companies in Newark's business parks and distribution centers." },
     ],
     related: [

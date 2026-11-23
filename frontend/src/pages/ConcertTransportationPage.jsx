@@ -16,7 +16,7 @@ const concertFaqs = [
   },
   {
     q: 'Can you handle a group going to a concert together?',
-    a: 'Yes. Our Mercedes Sprinter vans seat up to 14 passengers, and we can run multiple vehicles for larger parties. Everyone leaves together, arrives together, and nobody has to be the designated driver.',
+    a: 'Yes. Our Mercedes Sprinter vans seat up to 13 passengers, and we can run multiple vehicles for larger parties. Everyone leaves together, arrives together, and nobody has to be the designated driver.',
   },
   {
     q: 'How far in advance should I book concert transportation?',
@@ -354,7 +354,7 @@ const ConcertTransportationPage = () => {
                 {
                   icon: Users,
                   title: 'Whole-Group Rides',
-                  description: 'Sedans for date night, Navigators for friends, Sprinter vans for up to 14. Everyone rides together.',
+                  description: 'Sedans for date night, Navigators for friends, Sprinter vans for up to 13. Everyone rides together.',
                 },
                 {
                   icon: Shield,

@@ -26,7 +26,7 @@ export const BWI_ROUTES = [
     service_details: [
       'Pickup zone: BWI Concourse Level (or curb-side if luggage is light)',
       'Drop-off: any D.C. address — hotels, offices, residences, government buildings',
-      'Vehicles: Mercedes E/S-Class, BMW 7 Series, Lincoln Navigator, Chevrolet Suburban, Mercedes Sprinter (up to 14 pax)',
+      'Vehicles: Mercedes E/S-Class, BMW 7 Series, Lincoln Navigator, Chevrolet Suburban, Mercedes Sprinter (up to 13 pax)',
       'Reverse trip: D.C. to BWI bookings monitored by departure flight time, with buffer for TSA',
       'Ideal for: government travelers, federal contractors, lobbyists, conference attendees, embassy guests',
     ],
@@ -78,7 +78,7 @@ export const BWI_ROUTES = [
     service_details: [
       'Pickup zone: BWI Concourse Level, curbside, or pre-arranged meet-and-greet at baggage claim',
       'Drop-off: USNA gates, Maryland State House, Westin Annapolis, Hilton, City Dock, B&Bs, private residences, marina pickups',
-      'Vehicles: Mercedes E/S-Class, BMW 7 Series, Lincoln Navigator, Chevrolet Suburban, Sprinter Van for groups up to 14',
+      'Vehicles: Mercedes E/S-Class, BMW 7 Series, Lincoln Navigator, Chevrolet Suburban, Sprinter Van for groups up to 13',
       'Pricing: one flat rate by vehicle class, tolls and gratuity included — confirmed before you book, never surged',
       'Common occasions: Commissioning Week, USNA family weekends, Annapolis Boat Show transfers, Maryland General Assembly session visits, weddings at Annapolis waterfront venues',
       'Round-trip discounts when a same-day Annapolis-to-BWI return is booked together',
@@ -722,7 +722,7 @@ export const BWI_ROUTES = [
     service_details: [
       'Pickup zone: BWI arrivals curb or in-terminal meet-and-greet with a name placard',
       'Drop-off: all Pasadena communities — Lake Shore, Riviera Beach, Green Haven, Chelsea Beach, Compass Pointe, waterfront residences',
-      'Vehicles: luxury sedans for couples, Navigator and Suburban SUVs for families, Sprinter van for groups up to 14',
+      'Vehicles: luxury sedans for couples, Navigator and Suburban SUVs for families, Sprinter van for groups up to 13',
       'Reverse trips: Pasadena to BWI with departure monitoring, plus round-trip scheduling for vacations',
       'Ideal for: returning vacationers, waterfront homeowners, golf outings, and family celebrations on the Magothy',
     ],
@@ -1001,7 +1001,7 @@ export const BWI_ROUTES = [
       },
       {
         q: 'Can you move an airline crew or project team to a Linthicum hotel?',
-        a: 'Yes — crew and team transfers are daily work on this route. Our Sprinter vans carry up to 14 people with full luggage, we stage at the terminal on your schedule, and corporate accounts can consolidate every transfer onto a single monthly invoice.',
+        a: 'Yes — crew and team transfers are daily work on this route. Our Sprinter vans carry up to 13 people with full luggage, we stage at the terminal on your schedule, and corporate accounts can consolidate every transfer onto a single monthly invoice.',
       },
       {
         q: 'Do you run trips from Linthicum hotels back to BWI?',
@@ -1025,7 +1025,7 @@ export const BWI_ROUTES = [
     why_choose: [
       'Ten minutes door-to-door to Live! Casino & Hotel, Arundel Mills, and the Arundel Preserve district',
       'Event-ready service for concerts and shows at The Hall at Live! — arrive and depart without parking-garage chaos',
-      'Group-friendly Sprinter vans for casino nights, shopping trips, and team events up to 14 passengers',
+      'Group-friendly Sprinter vans for casino nights, shopping trips, and team events up to 13 passengers',
       'Flat quoted rate with gratuity included — no surge when a show lets out or a conference wraps',
       'Cyber-corridor corporate service with billing accounts for the defense and tech firms around MD-100 and MD-295',
     ],
@@ -1034,7 +1034,7 @@ export const BWI_ROUTES = [
     service_details: [
       'Pickup zone: BWI arrivals curb, ground transportation lane, or in-terminal meet-and-greet',
       'Drop-off: Live! Casino & Hotel, Arundel Mills Mall, The Hall at Live!, Arundel Preserve, Dorsey Road corridor offices, residences',
-      'Vehicles: luxury sedans, Lincoln Navigator and Suburban SUVs, Sprinter van for groups up to 14',
+      'Vehicles: luxury sedans, Lincoln Navigator and Suburban SUVs, Sprinter van for groups up to 13',
       'Event service: scheduled return pickups after concerts, shows, and casino evenings',
       'Ideal for: casino and concert guests, conference attendees, cyber-corridor professionals, and Hanover residents',
     ],
@@ -1049,7 +1049,7 @@ export const BWI_ROUTES = [
       },
       {
         q: 'Can you pick our group up after a concert at The Hall?',
-        a: 'Yes — schedule the return when you book and your chauffeur is staged in the designated pickup area before the encore ends. Groups up to 14 fit in one Sprinter, so nobody splits up or waits in the post-show rideshare crowd.',
+        a: 'Yes — schedule the return when you book and your chauffeur is staged in the designated pickup area before the encore ends. Groups up to 13 fit in one Sprinter, so nobody splits up or waits in the post-show rideshare crowd.',
       },
       {
         q: 'Do you serve the businesses in Arundel Preserve and on Dorsey Road?',
@@ -1161,7 +1161,7 @@ export const BWI_ROUTES = [
       },
       {
         q: 'Can you handle a group arriving for a sailing weekend?',
-        a: 'Easily. Our Suburbans and Sprinter vans carry up to 14 passengers with duffels, sail bags, and provisions, and we can run multiple pickups from different BWI arrivals into one Edgewater drop. Give us the flight numbers and we will choreograph the rest.',
+        a: 'Easily. Our Suburbans and Sprinter vans carry up to 13 passengers with duffels, sail bags, and provisions, and we can run multiple pickups from different BWI arrivals into one Edgewater drop. Give us the flight numbers and we will choreograph the rest.',
       },
     ],
     nearby_links: ['bwi-to-annapolis', 'bwi-to-crofton-md', 'bwi-to-pasadena-md'],

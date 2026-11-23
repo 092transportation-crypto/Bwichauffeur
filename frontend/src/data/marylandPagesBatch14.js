@@ -26,8 +26,8 @@
 const ECLASS = { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" };
 const BMW7 = { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" };
 const ESCALADE = { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" };
-const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage or gear" };
-const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" };
+const SUBURBAN = { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage or gear" };
+const SPRINTER = { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" };
 const STRETCH = { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" };
 
 const FLEET_ALL = [ECLASS, BMW7, ESCALADE, SUBURBAN, SPRINTER, STRETCH];
@@ -853,7 +853,7 @@ export const MARYLAND_BATCH14 = [
     ],
     intro: [
       "Frederick's weddings split between its walkable historic downtown, with its church spires and Carroll Creek Linear Park backdrop, and the vineyard and farm venues scattered across Frederick County's rolling countryside. BWI Chauffeur handles both, with chauffeurs who know downtown's limited event-weekend parking as well as the back roads to the county's rural wedding venues.",
-      "A 14-passenger Sprinter keeps a wedding party together for downtown portraits along Carroll Creek without circling for parking, and sedans and SUVs carry guests between a historic-district ceremony and a vineyard or farm reception.",
+      "A 13-passenger Sprinter keeps a wedding party together for downtown portraits along Carroll Creek without circling for parking, and sedans and SUVs carry guests between a historic-district ceremony and a vineyard or farm reception.",
     ],
     highlights: [
       "Chauffeurs who know downtown Frederick's event-weekend street closures and parking patterns",
@@ -920,7 +920,7 @@ export const MARYLAND_BATCH14 = [
     ],
     intro: [
       "Silver Spring's weddings range from downtown venues near the AFI Silver Theatre and Ellsworth Place to houses of worship and banquet halls scattered through the surrounding Montgomery County neighborhoods. BWI Chauffeur handles both, with chauffeurs who know downtown's parking garages and one-way streets as well as the routes to the area's banquet and reception venues.",
-      "A 14-passenger Sprinter keeps a wedding party together for downtown photos without splitting across multiple cars, and sedans and SUVs move guests comfortably between a ceremony and a reception venue elsewhere in Montgomery County.",
+      "A 13-passenger Sprinter keeps a wedding party together for downtown photos without splitting across multiple cars, and sedans and SUVs move guests comfortably between a ceremony and a reception venue elsewhere in Montgomery County.",
     ],
     highlights: [
       "Chauffeurs who know downtown Silver Spring's parking garages and one-way street pattern",

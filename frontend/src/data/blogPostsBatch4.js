@@ -213,7 +213,7 @@ Milestone birthdays tend to scale in ambition with the number — a 30th is ofte
 
 ### Start with the Guest List, Not the Venue
 
-Before you book a restaurant or a bar crawl, figure out your group size. Six or fewer fits comfortably in a sedan or SUV. Eight to fourteen calls for a [Sprinter van](/blog/group-transportation-bwi-airport) — one vehicle, one pickup time, everyone shows up together instead of trickling in across three rideshare cars that got split up by the app.
+Before you book a restaurant or a bar crawl, figure out your group size. Six or fewer fits comfortably in a sedan or SUV. Eight to thirteen calls for a [Sprinter van](/blog/group-transportation-bwi-airport) — one vehicle, one pickup time, everyone shows up together instead of trickling in across three rideshare cars that got split up by the app.
 
 ### Multi-Stop Nights Are Where This Pays Off Most
 
@@ -248,7 +248,7 @@ The actual point of hiring a chauffeur for a birthday night is simple: everyone 
 [Book your celebration transportation](/booking) with pickup, stops, and an estimated return time, or call **877-609-1919** to talk through a multi-stop itinerary for your group.
 `,
     faqs: [
-      { question: 'How many people fit in one vehicle for a birthday night out?', answer: 'A sedan or SUV comfortably fits up to five or six; groups of eight to fourteen should book a Sprinter van so everyone travels together in one vehicle.' },
+      { question: 'How many people fit in one vehicle for a birthday night out?', answer: 'A sedan or SUV comfortably fits up to five or six; groups of eight to thirteen should book a Sprinter van so everyone travels together in one vehicle.' },
       { question: 'Can the chauffeur wait between multiple stops in one night?', answer: 'Yes — book hourly, as-directed service and the vehicle stays with your group between dinner, a bar, and any additional stops, rather than requiring a new ride request each time.' },
       { question: 'Can you help coordinate a surprise party pickup?', answer: 'Yes. Tell dispatch it is a surprise when you book and we will time the pickup and arrival discreetly around your plan.' },
     ],
@@ -291,7 +291,7 @@ An evening reservation caps the day cleanly — the chauffeur times the final pi
 
 ### Groups and Visiting Family
 
-Hosting out-of-town family or a visiting client is where an hourly day tour earns its keep most. Instead of caravanning two or three cars between stops, everyone rides together, and the day reads as a hosted experience rather than a logistics exercise. For larger groups, a [Sprinter van](/blog/group-transportation-bwi-airport) keeps up to fourteen people moving as one.
+Hosting out-of-town family or a visiting client is where an hourly day tour earns its keep most. Instead of caravanning two or three cars between stops, everyone rides together, and the day reads as a hosted experience rather than a logistics exercise. For larger groups, a [Sprinter van](/blog/group-transportation-bwi-airport) keeps up to thirteen people moving as one.
 
 ### Combining It With an Airport Arrival
 
@@ -394,7 +394,7 @@ Whether your day is a single vehicle for two people or a small group of a dozen 
     content: `
 ## The Group Should Move as One Unit, All Night
 
-A bachelor or bachelorette party in Baltimore is rarely one stop. Dinner in Harbor East, drinks in Fells Point, maybe a rooftop after that — a real night has a route, and a route with a group of eight to fourteen people is exactly the scenario where a reserved chauffeur beats individual rideshare requests every time.
+A bachelor or bachelorette party in Baltimore is rarely one stop. Dinner in Harbor East, drinks in Fells Point, maybe a rooftop after that — a real night has a route, and a route with a group of eight to thirteen people is exactly the scenario where a reserved chauffeur beats individual rideshare requests every time.
 
 Baltimore's nightlife neighborhoods each bring something different to a celebration route. Harbor East leans upscale dinner-and-cocktails; Fells Point has the highest concentration of bars packed into a walkable historic footprint; Federal Hill mixes rooftop bars with a younger late-night scene. Plenty of groups build a night that touches two of the three, which is exactly the kind of route an hourly booking is built to handle without a second thought about how the group gets from one neighborhood to the next.
 
@@ -714,7 +714,7 @@ Holiday party planning tends to land on an office manager's desk alongside a doz
 
 ### Start With Headcount, Not Guesswork
 
-Before booking anything, get a real headcount from RSVPs, not the total employee count. A [Sprinter van](/blog/group-transportation-bwi-airport) seats up to fourteen comfortably; larger parties typically need multiple Sprinters running a loop rather than one oversized vehicle that is hard to load and unload efficiently at a single venue entrance.
+Before booking anything, get a real headcount from RSVPs, not the total employee count. A [Sprinter van](/blog/group-transportation-bwi-airport) seats up to thirteen comfortably; larger parties typically need multiple Sprinters running a loop rather than one oversized vehicle that is hard to load and unload efficiently at a single venue entrance.
 
 ### One Pickup Point Beats Many
 
@@ -782,7 +782,7 @@ A Mercedes E-Class or comparable sedan covers the majority of solo and two-passe
 
 A Lincoln Navigator or Chevrolet Suburban is the right call for a family of four with luggage, a small executive group, or any sedan-sized party carrying more bags than a sedan trunk comfortably holds. It is also the standard choice when the occasion itself calls for more presence — client pickups, a milestone celebration, an SUV's more commanding curb arrival.
 
-### Sprinter Van: Eight to Fourteen Passengers
+### Sprinter Van: Eight to Thirteen Passengers
 
 Past five or six people, stop trying to make a sedan or SUV work and book a [Sprinter van](/blog/group-transportation-bwi-airport). It is the only vehicle class built for real group logistics — wedding parties, corporate shuttles, bachelor and bachelorette groups, family reunions flying in together — and it is almost always more cost-effective than splitting a group across two smaller vehicles.
 

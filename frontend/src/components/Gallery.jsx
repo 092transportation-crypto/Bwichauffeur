@@ -15,9 +15,9 @@ const photos = [
     caption: 'S-Class night pickup at a BWI airport hotel'
   },
   {
-    src: '/images/gallery/escalade-harbor-east.webp',
-    alt: 'Black Cadillac Escalade parked on a brick plaza outside a glass office building at Harbor East, Baltimore',
-    caption: 'Navigator L at Harbor East, Baltimore'
+    src: '/images/mercedes-sprinter.webp',
+    alt: 'Front view of a black Mercedes-Benz Sprinter executive van parked in a lot lined with trees',
+    caption: 'Sprinter Executive ready for a group pickup'
   },
   {
     src: '/images/gallery/yukon-denali-washington-dc.webp',
