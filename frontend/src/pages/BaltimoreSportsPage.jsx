@@ -32,7 +32,6 @@ const BaltimoreSportsPage = () => {
       <Helmet>
         <title>Baltimore Sports Event Limo | Ravens & Orioles Games</title>
         <meta name="description" content="Ride to Ravens games at M&T Bank Stadium and Orioles games at Camden Yards in style. Reliable luxury transportation for Baltimore sports fans." />
-        <meta name="keywords" content="Baltimore Ravens transportation, Orioles game day shuttle, M&T Bank Stadium limo, Camden Yards chauffeur, Baltimore sports transportation, NFL game transportation, MLB game shuttle, Ravens tailgate transportation" />
         <link rel="canonical" href="https://www.bwichauffeur.com/baltimore-sports-transportation" />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -78,7 +77,7 @@ const BaltimoreSportsPage = () => {
           <div className="absolute inset-0">
             <img
               src="https://images.unsplash.com/photo-1611706314453-9e1a6706b1a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxCYWx0aW1vcmUlMjBSYXZlbnMlMjBORkwlMjBmb290YmFsbCUyMHN0YWRpdW18ZW58MHx8fHwxNzY5MTI2MzYxfDA&ixlib=rb-4.1.0&q=70&w=1600&auto=format"
-              alt="M&T Bank Stadium Baltimore Ravens Game Day Transportation - BWI Chauffeur Private Car Service for NFL Football Games in Maryland"
+              alt="Aerial view looking straight down on the Ravens field and blue seats at M&T Bank Stadium"
               loading="eager"
               fetchpriority="high"
               decoding="async"
@@ -156,7 +155,7 @@ const BaltimoreSportsPage = () => {
               <div className="relative">
                 <img
                   src="/images/stock/pexels-128457.webp"
-                  alt="Baltimore Ravens NFL Game Day Luxury Transportation - Professional Chauffeur Service to M&T Bank Stadium Maryland"
+                  alt="Panoramic view of a packed football stadium during a game"
                   loading="lazy"
                   decoding="async"
                   className="rounded-2xl shadow-2xl shadow-purple-900/30"
@@ -177,7 +176,7 @@ const BaltimoreSportsPage = () => {
               <div className="order-2 lg:order-1 relative">
                 <img
                   src="/images/stock/pexels-569848.webp"
-                  alt="Camden Yards Oriole Park Baltimore - BWI Chauffeur Private Car Service for Orioles Baseball Games and Sports Events"
+                  alt="Aerial view of Oriole Park at Camden Yards and the B&O Warehouse in Baltimore"
                   loading="lazy"
                   decoding="async"
                   className="rounded-2xl shadow-2xl shadow-orange-900/30"

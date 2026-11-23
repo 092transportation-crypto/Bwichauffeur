@@ -34,10 +34,23 @@ const HomePage = () => {
           {JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'LocalBusiness',
+            '@id': 'https://www.bwichauffeur.com',
             name: 'BWI Chauffeur',
+            description:
+              'Flat-rate, flight-tracked chauffeur service for BWI Marshall Airport, Baltimore, Annapolis, Columbia and the rest of Maryland, DC, Virginia and Delaware.',
             url: 'https://www.bwichauffeur.com/',
             telephone: '+1-877-609-1919',
-            image: 'https://www.bwichauffeur.com/logo.jpeg',
+            email: 'info@bwichauffeur.com',
+            image: 'https://www.bwichauffeur.com/images/bmw-7series.webp',
+            logo: 'https://www.bwichauffeur.com/logo.jpeg',
+            openingHours: 'Mo-Su 00:00-23:59',
+            geo: { '@type': 'GeoCoordinates', latitude: 39.1115, longitude: -76.8517 },
+            sameAs: [
+              'https://www.facebook.com/share/19oFQPdPwv/',
+              'https://x.com/BwiChauffeur',
+              'https://www.youtube.com/@bwichauffeur',
+              'https://www.linkedin.com/in/bwi-chauffeur-5078a03a7',
+            ],
             address: {
               '@type': 'PostalAddress',
               streetAddress: '9836 Lyon Ave',

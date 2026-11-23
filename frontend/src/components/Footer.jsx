@@ -12,9 +12,9 @@ const Footer = () => {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10 flex flex-col md:flex-row items-center justify-between gap-5">
           <div className="text-center md:text-left">
-            <h3 className="text-black text-2xl md:text-3xl font-bold tracking-tight">
+            <p className="text-black text-2xl md:text-3xl font-bold tracking-tight">
               Ready for your next ride?
-            </h3>
+            </p>
             <p className="text-black/80 text-sm md:text-base mt-1">
               Flat-rate. Flight tracked. Real chauffeur — 24/7 across Maryland, DC &amp; Virginia.
             </p>
@@ -46,7 +46,7 @@ const Footer = () => {
             <Link to="/" className="flex items-center space-x-3 mb-6">
               <img
                 src="/logo.jpeg"
-                alt="BWI Chauffeur Service Logo - Luxury Airport Transportation Maryland DC Virginia"
+                alt="BWI Chauffeur logo"
                 width="48"
                 height="48"
                 loading="lazy"
@@ -82,7 +82,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-6">Quick Links</h3>
+            <p className="text-white font-bold text-lg mb-6">Quick Links</p>
             <ul className="space-y-3">
               <li><Link to="/" className="text-gray-400 hover:text-[#D4AF37] transition-colors">Home</Link></li>
               <li><Link to="/about" className="text-gray-400 hover:text-[#D4AF37] transition-colors">About Us</Link></li>
@@ -99,7 +99,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-6">Our Services</h3>
+            <p className="text-white font-bold text-lg mb-6">Our Services</p>
             <ul className="space-y-3">
               <li><Link to="/bwi-airport-car-service" className="text-gray-400 hover:text-[#D4AF37] transition-colors">BWI Airport Car Service</Link></li>
               <li><Link to="/maryland-corporate-car-service" className="text-gray-400 hover:text-[#D4AF37] transition-colors">Baltimore Corporate Car Service</Link></li>
@@ -112,7 +112,7 @@ const Footer = () => {
 
           {/* Resources & Contact */}
           <div>
-            <h3 className="text-white font-bold text-lg mb-6">Resources</h3>
+            <p className="text-white font-bold text-lg mb-6">Resources</p>
             <ul className="space-y-3 mb-6">
               <li><Link to="/blog/bwi-airport-transportation-guide-terminals-pickup" className="text-gray-400 hover:text-[#D4AF37] transition-colors">BWI Airport Guide</Link></li>
               <li><Link to="/blog/corporate-transportation-solutions-maryland-businesses" className="text-gray-400 hover:text-[#D4AF37] transition-colors">Corporate Solutions</Link></li>
@@ -124,7 +124,7 @@ const Footer = () => {
               <li><Link to="/privacy-policy" className="text-gray-400 hover:text-[#D4AF37] transition-colors">Privacy Policy</Link></li>
               <li><Link to="/terms-conditions" className="text-gray-400 hover:text-[#D4AF37] transition-colors">Terms & Conditions</Link></li>
             </ul>
-            <h3 className="text-white font-bold text-lg mb-4">Contact</h3>
+            <p className="text-white font-bold text-lg mb-4">Contact</p>
             <div className="space-y-3">
               <a href="tel:+18776091919" className="flex items-center space-x-3 text-gray-400 hover:text-[#D4AF37] transition-colors">
                 <Phone className="h-5 w-5 text-[#D4AF37]" />
@@ -148,7 +148,7 @@ const Footer = () => {
 
         {/* Popular BWI Routes */}
         <div className="mt-12 pt-8 border-t border-gray-800">
-          <h3 className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Popular BWI Airport Routes</h3>
+          <p className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Popular BWI Airport Routes</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link to="/bwi-to-washington-dc" className="text-gray-500 hover:text-[#D4AF37] transition-colors">BWI to Washington DC</Link>
             <Link to="/bwi-to-annapolis" className="text-gray-500 hover:text-[#D4AF37] transition-colors">BWI to Annapolis</Link>
@@ -165,7 +165,7 @@ const Footer = () => {
 
         {/* Popular Service Areas */}
         <div className="mt-12 pt-8 border-t border-gray-800">
-          <h3 className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Popular Service Areas</h3>
+          <p className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Popular Service Areas</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link to="/limo-service-baltimore-md" className="text-gray-500 hover:text-[#D4AF37] transition-colors">Limo Service Baltimore</Link>
             <Link to="/limo-service-columbia-md" className="text-gray-500 hover:text-[#D4AF37] transition-colors">Limo Service Columbia</Link>
@@ -184,7 +184,7 @@ const Footer = () => {
 
         {/* Travel Guides */}
         <div className="mt-12 pt-8 border-t border-gray-800">
-          <h3 className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Travel Guides</h3>
+          <p className="text-white font-bold text-sm mb-4 uppercase tracking-wider">Travel Guides</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <Link to="/what-to-expect-from-your-chauffeur-airport-etiquette-guide" className="text-gray-500 hover:text-[#D4AF37] transition-colors">First-Time Chauffeur Etiquette Guide</Link>
             <Link to="/bwi-airport-lounges-and-amenities-guide" className="text-gray-500 hover:text-[#D4AF37] transition-colors">BWI Lounges &amp; Amenities Guide</Link>

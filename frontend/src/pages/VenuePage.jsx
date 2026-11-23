@@ -40,7 +40,6 @@ const VenuePage = ({ venue }) => {
       <Helmet>
         <title>{venue.metaTitle}</title>
         <meta name="description" content={venue.metaDescription} />
-        <meta name="keywords" content={venue.keywords} />
         <link rel="canonical" href={`https://www.bwichauffeur.com/${venue.slug}`} />
         <script type="application/ld+json">
           {JSON.stringify({

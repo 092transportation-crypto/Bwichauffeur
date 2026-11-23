@@ -58,7 +58,7 @@ const Navbar = () => {
           <Link to="/" className="flex items-center space-x-3">
             <img
               src="/logo.jpeg"
-              alt="BWI Chauffeur Service Logo - Premier Private Car Service for Maryland, DC, and Virginia"
+              alt="BWI Chauffeur logo"
               width="56"
               height="56"
               loading="eager"
