@@ -587,8 +587,8 @@ export const CONCERT_VENUES = [
       'Chauffeured transportation to EagleBank Arena at George Mason University in Fairfax, VA. Concerts, graduations & Patriots games. 877-609-1919.',
     keywords:
       'EagleBank Arena transportation, EagleBank Arena limo service, George Mason University arena car service, Fairfax VA concert limo, GMU graduation transportation, EagleBank Arena chauffeur',
-    heroImage: '/images/stock/pexels-128457.webp',
-    heroAlt: 'EagleBank Arena Fairfax Virginia Transportation - BWI Chauffeur Car Service to George Mason University Events',
+    heroImage: '/images/gallery/mercedes-s-class-westin-bwi.webp',
+    heroAlt: 'Black Mercedes-Benz S-Class waiting under a hotel entrance at night',
     heroTagline:
       'Concerts, Patriots basketball, and commencement crowds all fill the same Fairfax campus arena. A chauffeured ride skips the Ox Road backup after the final buzzer.',
     stats: [

@@ -56,12 +56,12 @@ const Fleet = () => {
       slug: 'premium-suv',
       category: 'Premium SUV',
       name: 'Lincoln Navigator 2026+ or similar',
-      image: '/images/cadillac-escalade.webp',
+      image: '/images/lincoln-navigator.webp',
       passengers: '6',
       luggage: '5',
       description:
         'Our flagship SUV for six riders, booked for executive arrivals at BWI, wedding parties in Annapolis and anyone who wants a bigger cabin with first-class finish. Lincoln Navigator or similar.',
-      alt: 'Black full-size luxury SUV parked on a brick plaza outside an office building'
+      alt: 'Black Lincoln Navigator full-size SUV, front three-quarter view'
     },
     {
       slug: 'sprinter-shuttle',
