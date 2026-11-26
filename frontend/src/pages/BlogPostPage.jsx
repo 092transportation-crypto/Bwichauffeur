@@ -394,7 +394,7 @@ const BlogPostPage = ({ guideSlug }) => {
         <div className="relative h-96 rounded-2xl overflow-hidden mb-8">
           <img
             src={post.image}
-            alt={post.title}
+            alt={post.imageAlt || post.title}
             loading="eager"
             fetchpriority="high"
             decoding="async"
