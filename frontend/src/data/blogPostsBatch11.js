@@ -802,4 +802,206 @@ You can [book online](/booking) or call 877-609-1919. Tell us your group size, t
       },
     ],
   },
+
+  // ---------------------------------------------------------- 2026-12-01 (live, added 2026-12-01)
+  // December gaps, checked against every slug/title in all blog, guide,
+  // airport, route, city and marylandPages files on main (incl. scheduled
+  // posts through Dec 21) and the unmerged holiday-blog / wip branches: no
+  // post covered the Army-Navy Game trip or December winter commencement.
+  // Verified: Army-Navy Game Sat Dec 12, 2026 at MetLife Stadium (usna.edu
+  // events page); Towson winter ceremonies Dec 16-17, 2026 at SECU Arena and
+  // UMBC Dec 18, 2026 at Chesapeake Employers Insurance Arena (school
+  // commencement pages). Vehicles follow fleetDetails.js; policies follow
+  // pageFaqs.js; no prices.
+  {
+    id: 446,
+    slug: 'army-navy-game-2026-metlife-stadium-trip-from-baltimore-annapolis',
+    title: 'The 2026 Army-Navy Game at MetLife Stadium: Planning the Trip From Baltimore and Annapolis',
+    seoTitle: 'Army-Navy Game Car Service From Baltimore | BWI Chauffeur',
+    seoDescription: 'The 2026 Army-Navy Game is Dec. 12 at MetLife Stadium in New Jersey. How Navy fans in Baltimore and Annapolis can plan a group ride up and home. Call 877-609-1919.',
+    excerpt: 'This year the Army-Navy Game moves to MetLife Stadium in New Jersey, a long way from Annapolis. Here is how Navy families and fans around Baltimore can plan the trip, from choosing a vehicle to getting home after a late game.',
+    date: '2026-12-01',
+    author: 'BWI Chauffeur Team',
+    category: 'Events & Festivals',
+    image: '/images/mercedes-sprinter.webp',
+    content: `
+## The Game Heads to New Jersey This Year
+
+The Army-Navy Game is one of the oldest rivalries in college football, and for Annapolis it is the biggest Saturday of the season. **In 2026 the game is on Saturday, December 12, at MetLife Stadium in East Rutherford, New Jersey**, home of the Giants and Jets. The Naval Academy's own events calendar lists the game for that afternoon. Check the official kickoff time and broadcast schedule before you plan the day, because television sets the exact start.
+
+For fans in Annapolis, Baltimore and the rest of Maryland, that means a long trip north instead of a short drive. The route usually runs up I-95 through Delaware and onto the New Jersey Turnpike. From Baltimore it is typically a drive of three hours or more each way, and longer from Annapolis, depending on traffic and stops. On a big game day, with tens of thousands of fans heading to the same stadium, the last few miles can be the slowest.
+
+## Why Groups Choose a Chauffeured Ride
+
+Many Navy fans travel to the game as a group: parents of midshipmen, alumni classmates, friends who watch every year, or a company outing. Driving yourselves works, but it comes with real trade-offs:
+
+- **Someone has to drive both ways.** After a cold afternoon in the stands and a late finish, a three-hour drive home is the hardest part of the day.
+- **Stadium parking and traffic.** Large stadium lots take time to get into and even longer to clear after the game.
+- **Splitting the group.** Two or three cars means coordinating stops, tolls and parking passes for each one.
+
+A single vehicle keeps everyone together, lets the whole group enjoy the day, and puts a professional chauffeur behind the wheel for the late drive home.
+
+## Choosing a Vehicle
+
+Pick the vehicle by headcount and by how much you are bringing. Winter coats, blankets and a cooler take up more room than you expect.
+
+- **Chevrolet Suburban:** up to five passengers, with cargo space behind the third row. See our [Luxury SUV](/fleet/luxury-suv) page.
+- **Lincoln Navigator:** up to six passengers. See our [Premium SUV](/fleet/premium-suv) page.
+- **Mercedes Sprinter:** up to thirteen passengers, with room to stand up and move around on a long ride. It is the most popular choice for a group of families or classmates. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
+
+If your group is larger than thirteen, we can send more than one vehicle and plan the pickups so everyone arrives together.
+
+## How a Game-Day Trip Works
+
+East Rutherford is outside our everyday local area, so this is booked as a long-distance trip. Most groups plan it one of two ways.
+
+### Same-Day Round Trip
+
+The group meets at one pickup point, such as a home in Annapolis, a hotel near BWI or a park-and-ride, and leaves early enough to arrive with time to spare before kickoff. The chauffeur waits for the group and drives everyone home after the game. It is a long day for everyone, so we will talk through the timing with you before you book.
+
+### Overnight Stay
+
+Some fans make a weekend of it, staying in New Jersey or New York on Saturday night and heading home on Sunday. In that case we can drop you at your hotel before the game and pick you up for the return trip on your schedule.
+
+Our [guide to long-distance car service trips](/blog/what-to-pack-and-expect-on-a-long-distance-car-service-trip) explains what to expect on a ride of several hours, including stops along the way.
+
+## Planning Tips for Game Day
+
+- **Check the stadium's rules first.** MetLife Stadium publishes its own bag policy, parking rules and drop-off and pickup locations. Read them before the day, so everyone knows what they can bring.
+- **Arrive early for the pregame traditions.** The march-on of the Brigade of Midshipmen and the Corps of Cadets before kickoff is part of what makes the day special.
+- **Dress for a cold December afternoon.** Layers, hats, gloves and a blanket make a long game much more comfortable.
+- **Agree on a meeting point after the game.** Phone service can be slow when a stadium empties, so pick a spot and a time before you go in, and save your chauffeur's number.
+- **Plan food for the ride home.** Pack snacks or plan a stop, because restaurants near the stadium are crowded after the game.
+
+## Navy Football Closer to Home
+
+The Army-Navy Game is the season's finale, but Navy plays its regular home games in Annapolis. For those Saturdays, our [Navy-Marine Corps Memorial Stadium transportation page](/navy-marine-corps-stadium-transportation) covers getting to and from the stadium. Midshipmen heading home for winter leave after the game can see our guide to [Naval Academy leave travel through BWI](/blog/naval-academy-midshipmen-thanksgiving-winter-leave-bwi-travel).
+
+## Booking Your Army-Navy Trip
+
+Larger vehicles book up first for big game days, so reserve once your group and tickets are set. Sprinter and special-event bookings can be cancelled free of charge up to 12 hours before pickup, and sedan and SUV reservations up to 3 hours before. Dispatch is staffed 24 hours a day, every day of the year.
+
+You can [book online](/booking) or call 877-609-1919. Tell us how many people are going, where you want to be picked up, and whether you plan to come home the same night, and we will quote the trip before you book.
+    `,
+    faqs: [
+      {
+        question: 'When and where is the 2026 Army-Navy Game?',
+        answer: 'The 2026 Army-Navy Game is on Saturday, December 12, at MetLife Stadium in East Rutherford, New Jersey. Check the official kickoff time before you plan your departure, because the broadcast schedule sets the exact start.',
+      },
+      {
+        question: 'How long is the drive from Baltimore to MetLife Stadium?',
+        answer: 'From Baltimore it is usually three hours or more each way, and longer from Annapolis. Game-day traffic near the stadium can add more time, so plan to leave early.',
+      },
+      {
+        question: 'Can the chauffeur wait during the game and drive us home the same night?',
+        answer: 'Yes. Many groups book a same-day round trip, with the chauffeur waiting through the game and driving everyone home afterward. We will talk through the timing with you before you book, since it is a long day.',
+      },
+      {
+        question: 'What is the largest vehicle you have for a group?',
+        answer: 'The Mercedes Sprinter seats up to thirteen passengers. For a larger group, we can send more than one vehicle and coordinate the pickups.',
+      },
+      {
+        question: 'How much does an Army-Navy Game trip cost?',
+        answer: 'It depends on the vehicle, the pickup location and whether you come home the same day or stay overnight. Call 877-609-1919 with your plans and we will quote the trip before you book.',
+      },
+    ],
+  },
+
+  {
+    id: 447,
+    slug: 'december-winter-commencement-family-travel-bwi-towson-umbc',
+    title: 'December Graduation in Maryland: Getting Family From BWI to Winter Commencement',
+    seoTitle: 'Winter Commencement Car Service From BWI | BWI Chauffeur',
+    seoDescription: 'Flying into BWI for a December graduation at Towson, UMBC or another Maryland school? How to plan airport pickups, ceremony-day rides and dinner after. 24/7.',
+    excerpt: 'Winter commencement brings graduates\' families into BWI from all over the country in mid-December, just as holiday travel picks up. Here is how to plan the airport pickup, the ceremony day and the celebration dinner.',
+    date: '2026-12-01',
+    author: 'BWI Chauffeur Team',
+    category: 'Family Travel',
+    image: '/images/blog/scenario-airport-pickup-2.webp',
+    content: `
+## Winter Commencement Season in Maryland
+
+Spring gets most of the attention, but many Maryland universities also hold commencement in December for students who finish in the fall semester. For families, a winter ceremony comes with its own challenges: it falls in the middle of the holiday travel season, the weather can change quickly, and relatives often fly in from out of state for just a day or two.
+
+In 2026, two of the Baltimore area's largest winter ceremonies are:
+
+- **Towson University**, with three winter ceremonies on **Wednesday, December 16** and **Thursday, December 17** at SECU Arena on the Towson campus.
+- **UMBC**, with its undergraduate and graduate ceremonies on **Friday, December 18** at the Chesapeake Employers Insurance Arena on campus.
+
+Not every school holds a December ceremony. Some recognize winter graduates at the spring ceremony instead, and individual colleges and departments may hold their own events. Check your graduate's commencement website for the exact time, ticket rules and guest information.
+
+## Getting Family In From BWI
+
+For out-of-town relatives, the trip usually starts at BWI. Holiday travel is already building in mid-December, so flights are fuller and the arrivals curb is busier than usual.
+
+A scheduled pickup takes the guesswork out of the arrival. Your chauffeur tracks the flight, and airport pickups include 45 minutes of complimentary waiting on domestic arrivals and 60 minutes on international arrivals, timed from touchdown. If grandparents or other relatives are arriving on their own, give us their flight details and phone number along with yours, and we will keep you updated. Our [BWI arrival pickup page](/bwi-airport-arrival-pickup) explains how meeting your chauffeur works.
+
+Many families stay at a hotel near BWI or near campus for the ceremony. If your relatives are staying near the airport, see our page on [BWI airport hotel transfers](/bwi-airport-hotel-transfers).
+
+## Planning the Ceremony Day
+
+Commencement day has more moving parts than most families expect.
+
+### The Graduate Usually Arrives First
+
+Graduates are typically asked to arrive well before guests to line up and get ready. That often means two trips: one for the graduate and one for the family. Plan the timing around the school's instructions, not the ceremony start time.
+
+### Arena Drop-Off and Pickup
+
+Campus parking fills quickly on commencement days, and several ceremonies may run back to back. A drop-off close to the arena entrance saves older relatives a long walk in the cold. If your graduate's ceremony is at Towson, our [SECU Arena transportation page](/secu-arena-towson-transportation) covers getting to and from the arena.
+
+### Tickets and Guest Rules
+
+Ticket rules vary by school. Some require a ticket for every guest, including small children, and some issue mobile tickets only. Sort out tickets before the day, so no one is stuck at the door.
+
+## After the Ceremony
+
+Most families celebrate with a lunch or dinner after the ceremony. Restaurants near campus and in downtown Baltimore get busy on commencement days in the middle of the holiday season, so reserve a table early.
+
+If you plan to go from the ceremony to a restaurant and then back to a hotel, hourly service keeps the same vehicle and chauffeur with you for the afternoon. Our [hourly vs. point-to-point guide](/blog/hourly-chauffeur-vs-point-to-point-which-do-you-need) explains when hourly makes sense.
+
+Because winter commencement falls right before the holidays, many relatives fly home the next morning, or the graduate heads home with them. Book the return ride to BWI at the same time as the arrival, so the whole trip is planned at once.
+
+## Choosing a Vehicle
+
+- **Mercedes-Benz E-Class** or **BMW 7 Series / Mercedes S-Class:** up to three passengers, for parents or a couple of guests.
+- **Chevrolet Suburban:** up to five passengers, with room for luggage. See our [Luxury SUV](/fleet/luxury-suv) page.
+- **Lincoln Navigator:** up to six passengers.
+- **Mercedes Sprinter:** up to thirteen passengers, for a large family group arriving together. See our [Sprinter Shuttle](/fleet/sprinter-shuttle) page.
+
+Car seats are available on request. Tell us the children's ages when you book.
+
+## Spring Graduation and Other Campus Events
+
+If you are planning ahead for a spring ceremony, our [Maryland graduation transportation page](/maryland-graduation-limo) covers May and June commencements. For family weekends and other campus visits, see our guide to [university event transportation at Loyola, Towson and UMBC](/blog/university-event-transportation-loyola-towson-umbc).
+
+## Booking Your Graduation Rides
+
+Non-airport pickups include 15 minutes of complimentary waiting time. Sedan and SUV reservations can be cancelled free of charge up to 3 hours before pickup, and Sprinter and special-event bookings up to 12 hours before. Dispatch is staffed 24 hours a day, every day of the year.
+
+You can [book online](/booking) or call 877-609-1919. Send us the flight details, the ceremony time and location, and your dinner plans, and we will plan every ride of the weekend.
+    `,
+    faqs: [
+      {
+        question: 'When are the 2026 winter commencement ceremonies at Towson and UMBC?',
+        answer: 'Towson University holds three winter ceremonies on December 16 and 17, 2026, at SECU Arena. UMBC holds its undergraduate and graduate ceremonies on December 18, 2026. Check the school\'s commencement website for the latest times and guest rules.',
+      },
+      {
+        question: 'Can you pick up relatives at BWI if I cannot be there?',
+        answer: 'Yes. Give us their flight details and phone number along with yours. Your chauffeur tracks the flight, and we will keep you updated when they are picked up and dropped off.',
+      },
+      {
+        question: 'How much waiting time is included for airport pickups?',
+        answer: 'Airport pickups include 45 minutes of complimentary waiting on domestic arrivals and 60 minutes on international arrivals, timed from touchdown. Non-airport pickups include 15 minutes.',
+      },
+      {
+        question: 'Should I book separate rides for the graduate and the family?',
+        answer: 'Often, yes. Graduates are usually asked to arrive well before guests, so a separate earlier ride for the graduate keeps everyone else from waiting for hours. Hourly service is another option if you want one vehicle for the whole day.',
+      },
+      {
+        question: 'Which vehicle works for a large family group?',
+        answer: 'The Mercedes Sprinter seats up to thirteen passengers, and the Lincoln Navigator seats up to six. For a smaller group, the Chevrolet Suburban seats up to five with room for luggage.',
+      },
+    ],
+  },
 ];
