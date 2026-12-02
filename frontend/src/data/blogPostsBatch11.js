@@ -879,7 +879,7 @@ The Army-Navy Game is the season's finale, but Navy plays its regular home games
 
 ## Booking Your Army-Navy Trip
 
-Larger vehicles book up first for big game days, so reserve once your group and tickets are set. Sprinter and special-event bookings can be cancelled free of charge up to 12 hours before pickup, and sedan and SUV reservations up to 3 hours before. Dispatch is staffed 24 hours a day, every day of the year.
+Larger vehicles book up first for big game days, so reserve once your group and tickets are set. Cancellation terms are listed in our [terms and conditions](/terms-conditions). Dispatch is staffed 24 hours a day, every day of the year.
 
 You can [book online](/booking) or call 877-609-1919. Tell us how many people are going, where you want to be picked up, and whether you plan to come home the same night, and we will quote the trip before you book.
     `,
@@ -977,7 +977,7 @@ If you are planning ahead for a spring ceremony, our [Maryland graduation transp
 
 ## Booking Your Graduation Rides
 
-Non-airport pickups include 15 minutes of complimentary waiting time. Sedan and SUV reservations can be cancelled free of charge up to 3 hours before pickup, and Sprinter and special-event bookings up to 12 hours before. Dispatch is staffed 24 hours a day, every day of the year.
+Non-airport pickups include 15 minutes of complimentary waiting time. Cancellation terms are listed in our [terms and conditions](/terms-conditions). Dispatch is staffed 24 hours a day, every day of the year.
 
 You can [book online](/booking) or call 877-609-1919. Send us the flight details, the ceremony time and location, and your dinner plans, and we will plan every ride of the weekend.
     `,
