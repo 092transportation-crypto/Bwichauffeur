@@ -24,7 +24,8 @@ const BlogPostPage = ({ guideSlug }) => {
   const currentIndex = collection.findIndex(p => p.slug === slug);
   const nextPost = currentIndex < collection.length - 1 ? collection[currentIndex + 1] : null;
   const prevPost = currentIndex > 0 ? collection[currentIndex - 1] : null;
-  const postFaqs = post ? ensureFiveFaqs(post.faqs, { slug, keys: ['question', 'answer'] }) : [];
+  // HQ autopilot posts (post.hq) keep exactly the FAQs HQ wrote, even none.
+  const postFaqs = post ? (post.hq ? post.faqs || [] : ensureFiveFaqs(post.faqs, { slug, keys: ['question', 'answer'] })) : [];
 
   // Always show up to 3 related posts. Use the post's curated relatedPosts,
   // then backfill with other posts (newest first) to guarantee at least 3.

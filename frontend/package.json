@@ -25,7 +25,7 @@
   },
   "scripts": {
     "start": "craco start",
-    "prebuild": "node scripts/syncScheduledSitemap.js",
+    "prebuild": "node scripts/fetchHqBlogPosts.js && node scripts/syncScheduledSitemap.js",
     "build": "craco build",
     "postbuild": "node scripts/prerender.js",
     "test": "craco test"

@@ -9,7 +9,9 @@
  * cutoff before every build:
  *   - a scheduled post that is now live and missing from the sitemap is added
  *     (lastmod = its date, so the entry is identical on every later rebuild);
- *   - a scheduled post that is not live yet is removed if someone listed it.
+ *   - a scheduled post that is not live yet is removed if someone listed it;
+ *   - every post published from HQ (src/data/blogPostsHq.js) is added the
+ *     same way (lastmod = its date).
  * Every other URL, and its lastmod, is left exactly as committed. With no
  * scheduled posts the file is not touched. Idempotent.
  */
@@ -29,10 +31,15 @@ function main() {
 
   const scheduled = [
     ...ALL_BLOG_POSTS.filter((p) => p && p.scheduled === true).map((p) => ({ p, loc: `${ORIGIN}/blog/${p.slug}` })),
+    // Posts published from HQ (src/data/blogPostsHq.js, fetched by
+    // scripts/fetchHqBlogPosts.js) are never scheduled but are not in the
+    // hand-maintained sitemap either: isPublished() is true for them, so they
+    // are added below with lastmod = their date, like a scheduled post on its day.
+    ...ALL_BLOG_POSTS.filter((p) => p && p.hq === true && p.scheduled !== true).map((p) => ({ p, loc: `${ORIGIN}/blog/${p.slug}` })),
     ...ALL_GUIDES.filter((p) => p && p.scheduled === true).map((p) => ({ p, loc: `${ORIGIN}/${p.slug}` })),
   ];
   if (!scheduled.length) {
-    console.log("[sitemap-schedule] no scheduled posts; sitemap unchanged.");
+    console.log("[sitemap-schedule] no scheduled or HQ posts; sitemap unchanged.");
     return;
   }
 

@@ -11,6 +11,7 @@ import { BLOG_POSTS_BATCH9 } from './blogPostsBatch9';
 import { BLOG_POSTS_BATCH10 } from './blogPostsBatch10';
 import { BLOG_POSTS_BATCH11 } from './blogPostsBatch11';
 import { BLOG_POSTS_BATCH12 } from './blogPostsBatch12';
+import { HQ_BLOG_POSTS } from './blogPostsHq';
 import { isPublished } from '../lib/publishSchedule';
 
 // Every post, including ones scheduled for a future date. Only tooling that
@@ -3738,6 +3739,9 @@ Opening a corporate account is a ten-minute conversation: your routes, your volu
   ...BLOG_POSTS_BATCH10,
   ...BLOG_POSTS_BATCH11,
   ...BLOG_POSTS_BATCH12,
+  // Posts published from HQ (fetched at build time by
+  // scripts/fetchHqBlogPosts.js into blogPostsHq.js), newest last.
+  ...HQ_BLOG_POSTS,
 ];
 
 // Live posts only: scheduled posts (date after the build cutoff) are hidden

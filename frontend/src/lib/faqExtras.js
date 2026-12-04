@@ -35,6 +35,8 @@ const hash = (s) => [...String(s || '')].reduce((h, c) => (h * 31 + c.charCodeAt
 
 // keys: [questionKey, answerKey] used by the page's FAQ objects.
 export const ensureFiveFaqs = (faqs, { slug = '', name = '', keys = ['q', 'a'] } = {}) => {
+  // HQ autopilot posts keep exactly the FAQs HQ wrote (owner rule: no cancellation/gratuity specifics).
+  if ((faqs || []).some((f) => f && f.hq)) return [...faqs];
   const [qk, ak] = keys;
   const out = [...(faqs || [])];
   const start = hash(slug) % POOL.length;
